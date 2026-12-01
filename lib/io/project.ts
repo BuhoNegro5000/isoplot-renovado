@@ -1,5 +1,6 @@
 import {CONSTANTS,ENGINE_VERSION} from '../science/ages.ts'
 import {positive,finite} from '../science/math.ts'
+import catalog from '../../engine/catalog.json' with {type:'json'}
 export function canonical(value:unknown):string {
   if(value===null)return 'null'
   if(typeof value==='number'){finite(value);return JSON.stringify(value)}
@@ -24,9 +25,20 @@ export async function deserializeProject(text:string):Promise<ProjectEnvelope> {
   const {sha256,...payload}=raw
   if(await digest(canonical(payload))!==sha256)throw new Error('La huella del proyecto no coincide: archivo alterado o incompleto')
   if(raw.engineVersion!==ENGINE_VERSION||canonical(raw.constants)!==canonical(CONSTANTS))throw new Error('Versión de motor o constantes diferente: se requiere una migración explícita')
-  const p=raw.project as {id?:unknown;name?:unknown;datasets?:unknown;created_at?:unknown;updated_at?:unknown}
+  const p=raw.project as {id?:unknown;name?:unknown;datasets?:unknown;created_at?:unknown;updated_at?:unknown;laboratoryTables?:unknown}
   if(!p||typeof p.id!=='string'||!p.id||typeof p.name!=='string'||!p.name.trim()||!Array.isArray(p.datasets))throw new Error('Proyecto inválido')
   if(!Number.isFinite(Date.parse(String(p.created_at)))||!Number.isFinite(Date.parse(String(p.updated_at))))throw new Error('Fechas de proyecto inválidas')
+  if(p.laboratoryTables!==undefined){
+    if(!Array.isArray(p.laboratoryTables))throw new Error('Tablas de laboratorio inválidas')
+    const tableIds=new Set<string>()
+    for(const table of p.laboratoryTables){
+      const method=catalog.find(m=>m.id===table?.request?.method),format=method?.formats.find(f=>f.id===table?.request?.format)
+      if(!table||typeof table.id!=='string'||!table.id||tableIds.has(table.id)||typeof table.name!=='string'||!method||!format||!table.request.options||typeof table.request.options!=='object'||!Array.isArray(table.request.data)||table.request.data.length<method.minRows||table.request.data.length>20000)throw new Error('Tabla de laboratorio incompatible o incompleta')
+      tableIds.add(table.id)
+      for(const row of table.request.data){if(!Array.isArray(row)||row.length!==format.columns.length||row.some(v=>typeof v!=='number'||!Number.isFinite(v)))throw new Error('Matriz de laboratorio inválida')}
+      if(table.request.customConstants!==undefined&&(!Array.isArray(table.request.customConstants)||table.request.customConstants.some((c:{nuclide?:unknown;value?:unknown;sigma?:unknown})=>!c||typeof c.nuclide!=='string'||typeof c.value!=='number'||!Number.isFinite(c.value)||c.value<=0||typeof c.sigma!=='number'||!Number.isFinite(c.sigma)||c.sigma<0)))throw new Error('Constantes de laboratorio inválidas')
+    }
+  }
   const ids=new Set<string>()
   for(const d of p.datasets as {id:string;name:string;system_type:string;data_points:{id:string;value_x:number;value_y:number;uncertainty_x:number;uncertainty_y:number;correlation?:number;excluded?:boolean;exclusionReason?:string}[]}[]){
     if(typeof d.id!=='string'||ids.has(d.id)||typeof d.name!=='string'||!Array.isArray(d.data_points)||!['U-Pb','Ar-Ar','Rb-Sr','Sm-Nd','Re-Os','Lu-Hf','Th-U'].includes(d.system_type))throw new Error('Dataset inválido o duplicado')

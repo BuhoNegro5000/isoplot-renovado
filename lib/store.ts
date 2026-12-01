@@ -1,6 +1,7 @@
 import { create } from 'zustand'
 import { persist, createJSONStorage } from 'zustand/middleware'
 import {projectStorage} from './storage'
+import type {LaboratoryTable} from './engine-types'
 
 export interface DataPoint {
   id: string
@@ -42,6 +43,7 @@ export interface Project {
   updated_at: Date
   history?: {at:string;action:string;datasetId?:string;details?:string}[]
   runs?: unknown[]
+  laboratoryTables?: LaboratoryTable[]
 }
 
 interface AppStore {

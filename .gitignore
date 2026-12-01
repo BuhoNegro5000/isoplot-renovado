@@ -11,6 +11,8 @@ node_modules/
 .vercel
 dist/
 out/
+runtime/
+.engine-cache/
 test-results/
 playwright-report/
 *.tsbuildinfo

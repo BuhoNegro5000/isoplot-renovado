@@ -1,6 +1,6 @@
 {
   "name": "isoplot-renovado",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "scripts": {
     "dev": "next dev --turbo",
@@ -11,7 +11,10 @@
     "typecheck": "tsc --noEmit",
     "desktop": "electron .",
     "desktop:build": "npm run build && electron-builder --win portable --x64",
-    "test:desktop": "node scripts/desktop-smoke.cjs"
+    "test:desktop": "node scripts/desktop-smoke.cjs",
+    "prepare:engine": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/prepare-engine.ps1",
+    "test:engine": "node scripts/test-engine.cjs",
+    "test:engine:golden": "node scripts/test-engine-golden.cjs"
   },
   "dependencies": {},
   "devDependencies": {
@@ -84,7 +87,7 @@
       "@types/react-dom": "19.2.3"
     }
   },
-  "description": "AplicaciÃƒÂ³n independiente de anÃƒÂ¡lisis isotÃƒÂ³pico con trazabilidad",
+  "description": "Aplicación independiente de análisis isotópico con trazabilidad",
   "main": "desktop/main.cjs",
   "engines": {
     "node": ">=22.12"
@@ -96,7 +99,10 @@
     "files": [
       "out/**/*",
       "desktop/**/*",
-      "package.json"
+      "package.json",
+      "engine/catalog.json",
+      "LICENSE",
+      "NOTICE"
     ],
     "directories": {
       "output": "dist"
@@ -110,9 +116,25 @@
     "portable": {
       "artifactName": "ISOPLOT-${version}-Windows-x64.exe"
     },
-    "npmRebuild": false
+    "npmRebuild": false,
+    "extraResources": [
+      {
+        "from": "runtime/R",
+        "to": "R",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "engine",
+        "to": "engine",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ]
   },
   "author": "ISOPLOT Renovado contributors",
-  "license": "UNLICENSED",
+  "license": "GPL-3.0-only",
   "type": "module"
 }

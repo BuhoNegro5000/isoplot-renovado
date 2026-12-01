@@ -5,6 +5,7 @@ import { useAppStore, DEFAULT_METADATA, type Dataset, type DataPoint } from '@/l
 import ProjectFiles from '@/components/ProjectFiles'
 import DatasetConventions from '@/components/DatasetConventions'
 import MethodCatalog from '@/components/MethodCatalog'
+import Laboratory from '@/components/Laboratory'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
@@ -106,7 +107,7 @@ export default function ProjectPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <ProjectFiles project={project} dataset={currentDataset}/>
         <Tabs value={activeTab} onValueChange={setActiveTab} className="space-y-6">
-          <TabsList className="grid w-full max-w-5xl grid-cols-7">
+          <TabsList className="grid w-full max-w-6xl grid-cols-8">
             <TabsTrigger value="datasets">Datasets</TabsTrigger>
             <TabsTrigger value="data">Datos</TabsTrigger>
             <TabsTrigger value="concordia">Concordia</TabsTrigger>
@@ -114,6 +115,7 @@ export default function ProjectPage() {
             <TabsTrigger value="arar">Ar-Ar</TabsTrigger>
             <TabsTrigger value="statistics">Estadísticas</TabsTrigger>
             <TabsTrigger value="catalog">Métodos</TabsTrigger>
+            <TabsTrigger value="laboratory">Laboratorio</TabsTrigger>
           </TabsList>
 
           {/* Datasets Tab */}
@@ -308,6 +310,7 @@ export default function ProjectPage() {
             )}
           </TabsContent>
           <TabsContent value="catalog"><MethodCatalog/></TabsContent>
+          <TabsContent value="laboratory"><Laboratory project={project}/></TabsContent>
         </Tabs>
       </div>
     </main>

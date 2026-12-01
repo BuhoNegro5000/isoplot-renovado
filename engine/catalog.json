@@ -1,0 +1,5738 @@
+[
+  {
+    "id": "iso-rb-sr",
+    "label": "Isócrona Rb-Sr",
+    "worker": "isochron",
+    "system": "Rb-Sr",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "Normal: padre/normalizador, error, radiogénico/normalizador, error, rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: razones según IsoplotR formato 2",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inverse",
+        "label": "Representación inversa",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "iso-sm-nd",
+    "label": "Isócrona Sm-Nd",
+    "worker": "isochron",
+    "system": "Sm-Nd",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "Normal: padre/normalizador, error, radiogénico/normalizador, error, rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: razones según IsoplotR formato 2",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inverse",
+        "label": "Representación inversa",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "iso-re-os",
+    "label": "Isócrona Re-Os",
+    "worker": "isochron",
+    "system": "Re-Os",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "Normal: padre/normalizador, error, radiogénico/normalizador, error, rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: razones según IsoplotR formato 2",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inverse",
+        "label": "Representación inversa",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "iso-lu-hf",
+    "label": "Isócrona Lu-Hf",
+    "worker": "isochron",
+    "system": "Lu-Hf",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "Normal: padre/normalizador, error, radiogénico/normalizador, error, rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: razones según IsoplotR formato 2",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inverse",
+        "label": "Representación inversa",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "iso-pb-pb",
+    "label": "Isócrona Pb-Pb",
+    "worker": "isochron",
+    "system": "Pb-Pb",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "Normal: padre/normalizador, error, radiogénico/normalizador, error, rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: razones según IsoplotR formato 2",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inverse",
+        "label": "Representación inversa",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "iso-th-pb",
+    "label": "Isócrona Th-Pb",
+    "worker": "isochron",
+    "system": "Th-Pb",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "Normal: padre/normalizador, error, radiogénico/normalizador, error, rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: razones según IsoplotR formato 2",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inverse",
+        "label": "Representación inversa",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "iso-k-ca",
+    "label": "Isócrona K-Ca",
+    "worker": "isochron",
+    "system": "K-Ca",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "Normal: padre/normalizador, error, radiogénico/normalizador, error, rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: razones según IsoplotR formato 2",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inverse",
+        "label": "Representación inversa",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "iso-arar",
+    "label": "Isócrona Ar-Ar normal/inversa",
+    "worker": "isochron",
+    "system": "Ar-Ar",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "normal",
+        "columns": [
+          "Ar39Ar36",
+          "sX",
+          "Ar40Ar36",
+          "sY",
+          "rho",
+          "Gas39Ar"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "inverse",
+        "columns": [
+          "Ar39Ar40",
+          "sX",
+          "Ar36Ar40",
+          "sY",
+          "rho",
+          "Gas39Ar"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "J",
+        "label": "Factor J",
+        "type": "number",
+        "default": 0.001,
+        "min": 1e-12,
+        "max": 100,
+        "integer": false
+      },
+      {
+        "id": "sigmaJ",
+        "label": "Error J (1σ absoluto)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1,
+        "integer": false
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inverse",
+        "label": "Gráfico inverso",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "concordia-age",
+    "label": "Edad Concordia, MSWD y probabilidad",
+    "worker": "concordia",
+    "system": "U-Pb",
+    "formats": [
+      {
+        "id": "Wetherill",
+        "label": "Wetherill",
+        "columns": [
+          "Pb207U235",
+          "sX",
+          "Pb206U238",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "Tera-Wasserburg",
+        "label": "Tera-Wasserburg",
+        "columns": [
+          "U238Pb206",
+          "sX",
+          "Pb207Pb206",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "plotType",
+        "label": "Gráfico: 1=Wetherill; 2=Tera-Wasserburg",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "discordia",
+    "label": "Discordia e interceptos con incertidumbre",
+    "worker": "discordia",
+    "system": "U-Pb",
+    "formats": [
+      {
+        "id": "Wetherill",
+        "label": "Wetherill",
+        "columns": [
+          "Pb207U235",
+          "sX",
+          "Pb206U238",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "Tera-Wasserburg",
+        "label": "Tera-Wasserburg",
+        "columns": [
+          "U238Pb206",
+          "sX",
+          "Pb207Pb206",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "plotType",
+        "label": "Gráfico: 1=Wetherill; 2=Tera-Wasserburg",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "total-pbu",
+    "label": "Isócrona 3D Total Pb/U",
+    "worker": "isochron",
+    "system": "U-Pb",
+    "formats": [
+      {
+        "id": "Total-Pb-U-3D",
+        "label": "Total-Pb-U-3D",
+        "columns": [
+          "U238Pb206",
+          "sX",
+          "Pb207Pb206",
+          "sY",
+          "Pb204Pb206",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 5
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "thu-isochron",
+    "label": "Series U-Th: isócronas 2D/3D",
+    "worker": "isochron",
+    "system": "Th-U",
+    "formats": [
+      {
+        "id": "Rosholt-3D",
+        "label": "Rosholt-3D",
+        "columns": [
+          "Th232U238",
+          "sX",
+          "U234U238",
+          "sY",
+          "Th230U238",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 2
+      },
+      {
+        "id": "Osmond-3D",
+        "label": "Osmond-3D",
+        "columns": [
+          "U238Th232",
+          "sX",
+          "U234Th232",
+          "sY",
+          "Th230Th232",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 1
+      },
+      {
+        "id": "Equilibrio-2D",
+        "label": "Equilibrio-2D",
+        "columns": [
+          "Th232U238",
+          "sX",
+          "Th230U238",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 4
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "thu-evolution",
+    "label": "Curvas de evolución Th-U",
+    "worker": "evolution",
+    "system": "Th-U",
+    "formats": [
+      {
+        "id": "Rosholt-3D",
+        "label": "Rosholt-3D",
+        "columns": [
+          "Th232U238",
+          "sX",
+          "U234U238",
+          "sY",
+          "Th230U238",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 2
+      },
+      {
+        "id": "Osmond-3D",
+        "label": "Osmond-3D",
+        "columns": [
+          "U238Th232",
+          "sX",
+          "U234Th232",
+          "sY",
+          "Th230Th232",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 1
+      },
+      {
+        "id": "Equilibrio-2D",
+        "label": "Equilibrio-2D",
+        "columns": [
+          "Th232U238",
+          "sX",
+          "Th230U238",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 4
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "fit",
+        "label": "Calcular ajuste de isócrona",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "thu-individual",
+    "label": "Edades individuales Th-U y 234U inicial",
+    "worker": "ages",
+    "system": "Th-U",
+    "formats": [
+      {
+        "id": "Rosholt-3D",
+        "label": "Rosholt-3D",
+        "columns": [
+          "Th232U238",
+          "sX",
+          "U234U238",
+          "sY",
+          "Th230U238",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 2
+      },
+      {
+        "id": "Osmond-3D",
+        "label": "Osmond-3D",
+        "columns": [
+          "U238Th232",
+          "sX",
+          "U234Th232",
+          "sY",
+          "Th230Th232",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 1
+      },
+      {
+        "id": "Equilibrio-2D",
+        "label": "Equilibrio-2D",
+        "columns": [
+          "Th232U238",
+          "sX",
+          "Th230U238",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 4
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "regression",
+    "label": "Regresión XY modelos 1, 2 y 3",
+    "worker": "regression",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-rho",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "line3d",
+    "label": "Regresión lineal 3D de Ludwig-Titterington",
+    "worker": "line3d",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-Z-sZ-rhos",
+        "label": "X-sX-Y-sY-Z-sZ-rhos",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "Z",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "plane3d",
+    "label": "Regresión planar 3D",
+    "worker": "legacy-plane",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-Z-sZ-rhos",
+        "label": "X-sX-Y-sY-Z-sZ-rhos",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "Z",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 4,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "xy-mean",
+    "label": "Media X-Y correlacionada",
+    "worker": "legacy-xymean",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-rho",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "weighted-mean",
+    "label": "Media ponderada y dispersión externa",
+    "worker": "weighted",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valor-error",
+        "label": "valor-error",
+        "columns": [
+          "Valor",
+          "sigma"
+        ],
+        "errors": [
+          1
+        ],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 2,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "externalScatter",
+        "label": "Dispersión externa",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "reject",
+        "label": "Rechazo automático explícito de atípicos",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "median",
+    "label": "Mediana e intervalo binomial",
+    "worker": "legacy-median",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valores",
+        "label": "valores",
+        "columns": [
+          "Valor"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "biweight",
+    "label": "Media robusta Biweight de Tukey",
+    "worker": "legacy-biweight",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valores",
+        "label": "valores",
+        "columns": [
+          "Valor"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "tuning",
+        "label": "Tuning (6 o 9)",
+        "type": "number",
+        "default": 9,
+        "min": 6,
+        "max": 9,
+        "integer": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "theil",
+    "label": "Regresión robusta Theil-Sen y bootstrap",
+    "worker": "legacy-theil",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "XY",
+        "label": "XY",
+        "columns": [
+          "X",
+          "Y"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "trials",
+        "label": "Número de ensayos",
+        "type": "number",
+        "default": 2000,
+        "min": 100,
+        "max": 20000,
+        "integer": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "siegel",
+    "label": "Regresión robusta Siegel y bootstrap",
+    "worker": "legacy-siegel",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "XY",
+        "label": "XY",
+        "columns": [
+          "X",
+          "Y"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "trials",
+        "label": "Número de ensayos",
+        "type": "number",
+        "default": 2000,
+        "min": 100,
+        "max": 20000,
+        "integer": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "arar-spectrum",
+    "label": "Espectro Ar-Ar: meseta con calibración J",
+    "worker": "ararspectrum",
+    "system": "Ar-Ar",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "normal",
+        "columns": [
+          "Ar39Ar36",
+          "sX",
+          "Ar40Ar36",
+          "sY",
+          "rho",
+          "Gas39Ar"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "inverse",
+        "columns": [
+          "Ar39Ar40",
+          "sX",
+          "Ar36Ar40",
+          "sY",
+          "rho",
+          "Gas39Ar"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "J",
+        "label": "Factor J",
+        "type": "number",
+        "default": 0.001,
+        "min": 1e-12,
+        "max": 100,
+        "integer": false
+      },
+      {
+        "id": "sigmaJ",
+        "label": "Error J (1σ absoluto)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1,
+        "integer": false
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "i2i",
+        "label": "Componente atrapado estimado por isócrona",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "plateau-classic",
+    "label": "Meseta Ar-Ar: criterios clásicos",
+    "worker": "legacy-plateau",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "gas-edad-error",
+        "label": "gas-edad-error",
+        "columns": [
+          "Gas39Ar",
+          "Edad",
+          "sigmaEdad"
+        ],
+        "errors": [
+          2
+        ],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "minGas",
+        "label": "Fracción mínima de 39Ar",
+        "type": "number",
+        "default": 0.6,
+        "min": 0.3,
+        "max": 0.99,
+        "integer": false
+      },
+      {
+        "id": "minProbability",
+        "label": "Probabilidad mínima",
+        "type": "number",
+        "default": 0.05,
+        "min": 0.001,
+        "max": 0.5,
+        "integer": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "spectrum-reference",
+    "label": "Espectro de edades: meseta IsoplotR",
+    "worker": "spectrum",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "gas-edad-error",
+        "label": "gas-edad-error",
+        "columns": [
+          "Gas39Ar",
+          "Edad",
+          "sigmaEdad"
+        ],
+        "errors": [
+          2
+        ],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "externalScatter",
+        "label": "Dispersión externa",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "density",
+    "label": "Densidad gaussiana e histograma",
+    "worker": "density",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valor-error",
+        "label": "valor-error",
+        "columns": [
+          "Valor",
+          "sigma"
+        ],
+        "errors": [
+          1
+        ],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 2,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "probability",
+    "label": "Probabilidad normal linealizada",
+    "worker": "probability",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valores",
+        "label": "valores",
+        "columns": [
+          "Valor"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "mixtures",
+    "label": "Mezclas de edades gaussianas (Sambridge-Compston)",
+    "worker": "mixtures",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valor-error",
+        "label": "valor-error",
+        "columns": [
+          "Valor",
+          "sigma"
+        ],
+        "errors": [
+          1
+        ],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 6,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "components",
+        "label": "Poblaciones",
+        "type": "number",
+        "default": 2,
+        "min": 1,
+        "max": 5,
+        "integer": true
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "tuffzirc",
+    "label": "TuffZirc: extractor de edades de zircon",
+    "worker": "legacy-tuffzirc",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valor-error",
+        "label": "valor-error",
+        "columns": [
+          "Valor",
+          "sigma"
+        ],
+        "errors": [
+          1
+        ],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 8,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "minGroup",
+        "label": "Grupo mínimo coherente",
+        "type": "number",
+        "default": 5,
+        "min": 5,
+        "max": 100,
+        "integer": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "youngest",
+    "label": "Zircon detrítico más joven y límites MC",
+    "worker": "legacy-youngest",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valor-error",
+        "label": "valor-error",
+        "columns": [
+          "Valor",
+          "sigma"
+        ],
+        "errors": [
+          1
+        ],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "trials",
+        "label": "Número de ensayos",
+        "type": "number",
+        "default": 2000,
+        "min": 100,
+        "max": 20000,
+        "integer": true
+      },
+      {
+        "id": "rank",
+        "label": "Orden del zircon más joven",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 100,
+        "integer": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "strata",
+    "label": "Edades estratigráficas restringidas",
+    "worker": "legacy-strata",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valor-error",
+        "label": "valor-error",
+        "columns": [
+          "Valor",
+          "sigma"
+        ],
+        "errors": [
+          1
+        ],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 2,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "trials",
+        "label": "Número de ensayos",
+        "type": "number",
+        "default": 2000,
+        "min": 100,
+        "max": 20000,
+        "integer": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "strata-u",
+    "label": "Estratigrafía Th-U con razones correlacionadas",
+    "worker": "legacy-strataU",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "ThU-ratios",
+        "label": "ThU-ratios",
+        "columns": [
+          "Th230U238",
+          "sX",
+          "U234U238",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 2,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "trials",
+        "label": "Número de ensayos",
+        "type": "number",
+        "default": 2000,
+        "min": 100,
+        "max": 20000,
+        "integer": true
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+  },
+  {
+    "id": "utility-Age7corr",
+    "label": "Utilidad Age7corr",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Age7corr",
+        "label": "Age7corr",
+        "columns": [
+          "TotPb6U8",
+          "TotPb76",
+          "Comm76"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "Age7corr"
+  },
+  {
+    "id": "utility-Age8Corr",
+    "label": "Utilidad Age8Corr",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Age8Corr",
+        "label": "Age8Corr",
+        "columns": [
+          "TotPb6U8",
+          "TotPb8Th2",
+          "Th2U8",
+          "CommPb68"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "Age8Corr"
+  },
+  {
+    "id": "utility-AgeEr7Corr",
+    "label": "Utilidad AgeEr7Corr",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgeEr7Corr",
+        "label": "AgeEr7Corr",
+        "columns": [
+          "AgeMa",
+          "TotPb6U8",
+          "sTotPb6U8",
+          "TotPb76",
+          "sTotPb76",
+          "CommPb76",
+          "sCommPb76"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "AgeEr7Corr"
+  },
+  {
+    "id": "utility-AgeEr8Corr",
+    "label": "Utilidad AgeEr8Corr",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgeEr8Corr",
+        "label": "AgeEr8Corr",
+        "columns": [
+          "AgeMa",
+          "TotPb6U8",
+          "sTotPb6U8",
+          "TotPb8Th2",
+          "sTotPb8Th2",
+          "Th2U8",
+          "sTh2U8",
+          "CommPb68",
+          "sCommPb68"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "AgeEr8Corr"
+  },
+  {
+    "id": "utility-AgeErPb76",
+    "label": "Utilidad AgeErPb76",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgeErPb76",
+        "label": "AgeErPb76",
+        "columns": [
+          "Pb76rad",
+          "sPb76"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "AgeErPb76"
+  },
+  {
+    "id": "utility-AgePb6U8",
+    "label": "Utilidad AgePb6U8",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgePb6U8",
+        "label": "AgePb6U8",
+        "columns": [
+          "Pb6U8"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "AgePb6U8"
+  },
+  {
+    "id": "utility-AgePb76",
+    "label": "Utilidad AgePb76",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgePb76",
+        "label": "AgePb76",
+        "columns": [
+          "Pb76rad"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "AgePb76"
+  },
+  {
+    "id": "utility-AgePb7U5",
+    "label": "Utilidad AgePb7U5",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgePb7U5",
+        "label": "AgePb7U5",
+        "columns": [
+          "Pb7U5"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "AgePb7U5"
+  },
+  {
+    "id": "utility-AgePb8Th2",
+    "label": "Utilidad AgePb8Th2",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgePb8Th2",
+        "label": "AgePb8Th2",
+        "columns": [
+          "Pb8Th2"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "AgePb8Th2"
+  },
+  {
+    "id": "utility-Concordia",
+    "label": "Utilidad Concordia",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Concordia",
+        "label": "Concordia",
+        "columns": [
+          "Pb7U5",
+          "sX",
+          "Pb6U8",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "Concordia"
+  },
+  {
+    "id": "utility-ConcordiaTW",
+    "label": "Utilidad ConcordiaTW",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "ConcordiaTW",
+        "label": "ConcordiaTW",
+        "columns": [
+          "U8Pb6",
+          "sX",
+          "Pb76",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "ConcordiaTW"
+  },
+  {
+    "id": "utility-ConvertConc",
+    "label": "Utilidad ConvertConc",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "ConvertConc",
+        "label": "ConvertConc",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "ConvertConc"
+  },
+  {
+    "id": "utility-DisEq68age",
+    "label": "Utilidad DisEq68age",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "DisEq68age",
+        "label": "DisEq68age",
+        "columns": [
+          "Pb206U238",
+          "init234238ar",
+          "init230238ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "DisEq68age"
+  },
+  {
+    "id": "utility-DisEq68ratio",
+    "label": "Utilidad DisEq68ratio",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "DisEq68ratio",
+        "label": "DisEq68ratio",
+        "columns": [
+          "AgeMa",
+          "init234238ar",
+          "init230238ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "DisEq68ratio"
+  },
+  {
+    "id": "utility-DisEq75age",
+    "label": "Utilidad DisEq75age",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "DisEq75age",
+        "label": "DisEq75age",
+        "columns": [
+          "Pb207U235",
+          "init231235ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "DisEq75age"
+  },
+  {
+    "id": "utility-DisEq75ratio",
+    "label": "Utilidad DisEq75ratio",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "DisEq75ratio",
+        "label": "DisEq75ratio",
+        "columns": [
+          "AgeMa",
+          "init231235ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "DisEq75ratio"
+  },
+  {
+    "id": "utility-DisEq76ratio",
+    "label": "Utilidad DisEq76ratio",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "DisEq76ratio",
+        "label": "DisEq76ratio",
+        "columns": [
+          "AgeMa",
+          "init234238ar",
+          "init230238ar",
+          "init231235ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "DisEq76ratio"
+  },
+  {
+    "id": "utility-DisEqPbPbAge",
+    "label": "Utilidad DisEqPbPbAge",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "DisEqPbPbAge",
+        "label": "DisEqPbPbAge",
+        "columns": [
+          "R76",
+          "init234238ar",
+          "init230238ar",
+          "init231235ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "DisEqPbPbAge"
+  },
+  {
+    "id": "utility-La232",
+    "label": "Utilidad La232",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "La232",
+        "label": "La232",
+        "columns": [
+          "unused"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "La232"
+  },
+  {
+    "id": "utility-La235",
+    "label": "Utilidad La235",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "La235",
+        "label": "La235",
+        "columns": [
+          "unused"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "La235"
+  },
+  {
+    "id": "utility-La238",
+    "label": "Utilidad La238",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "La238",
+        "label": "La238",
+        "columns": [
+          "unused"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "La238"
+  },
+  {
+    "id": "utility-Pb76",
+    "label": "Utilidad Pb76",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Pb76",
+        "label": "Pb76",
+        "columns": [
+          "AgeMa"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "Pb76"
+  },
+  {
+    "id": "utility-SingleStagePbMu",
+    "label": "Utilidad SingleStagePbMu",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "SingleStagePbMu",
+        "label": "SingleStagePbMu",
+        "columns": [
+          "Pb206Pb204",
+          "Pb207Pb204"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "SingleStagePbMu"
+  },
+  {
+    "id": "utility-SingleStagePbR",
+    "label": "Utilidad SingleStagePbR",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "SingleStagePbR",
+        "label": "SingleStagePbR",
+        "columns": [
+          "AgeMa",
+          "WhichRatio"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "SingleStagePbR"
+  },
+  {
+    "id": "utility-SingleStagePbT",
+    "label": "Utilidad SingleStagePbT",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "SingleStagePbT",
+        "label": "SingleStagePbT",
+        "columns": [
+          "Pb206Pb204",
+          "Pb207Pb204"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "SingleStagePbT"
+  },
+  {
+    "id": "utility-U238U235",
+    "label": "Utilidad U238U235",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "U238U235",
+        "label": "U238U235",
+        "columns": [
+          "unused"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "U238U235"
+  },
+  {
+    "id": "utility-AlphaMS",
+    "label": "Utilidad AlphaMS",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AlphaMS",
+        "label": "AlphaMS",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "Z",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "AlphaMS"
+  },
+  {
+    "id": "utility-CorrThU",
+    "label": "Utilidad CorrThU",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "CorrThU",
+        "label": "CorrThU",
+        "columns": [
+          "d232238",
+          "sd232238",
+          "d230238",
+          "sd230238",
+          "d234238",
+          "sd234238",
+          "drhoXY",
+          "drhoXZ",
+          "drhoYZ",
+          "s232238",
+          "ss232238",
+          "s230238",
+          "ss230238",
+          "s234238",
+          "ss234238",
+          "srhoXY",
+          "srhoXZ",
+          "srhoYZ"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "CorrThU"
+  },
+  {
+    "id": "utility-InitU234U238",
+    "label": "Utilidad InitU234U238",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "InitU234U238",
+        "label": "InitU234U238",
+        "columns": [
+          "AgeKyr",
+          "U234U238ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "InitU234U238"
+  },
+  {
+    "id": "utility-Th230238ar",
+    "label": "Utilidad Th230238ar",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Th230238ar",
+        "label": "Th230238ar",
+        "columns": [
+          "AgeKyr",
+          "InitialU234U238ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "Th230238ar"
+  },
+  {
+    "id": "utility-Th230Age",
+    "label": "Utilidad Th230Age",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Th230Age",
+        "label": "Th230Age",
+        "columns": [
+          "Th230U238ar",
+          "U234U238ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "Th230Age"
+  },
+  {
+    "id": "utility-Th230AgeAndInitial",
+    "label": "Utilidad Th230AgeAndInitial",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Th230AgeAndInitial",
+        "label": "Th230AgeAndInitial",
+        "columns": [
+          "Th230U238",
+          "sTh230U238",
+          "U234U238",
+          "sU234U238",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "Th230AgeAndInitial"
+  },
+  {
+    "id": "utility-U234age",
+    "label": "Utilidad U234age",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "U234age",
+        "label": "U234age",
+        "columns": [
+          "U234U238ar",
+          "InitialAR"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "U234age"
+  },
+  {
+    "id": "utility-U234U238ar",
+    "label": "Utilidad U234U238ar",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "U234U238ar",
+        "label": "U234U238ar",
+        "columns": [
+          "AgeKyr",
+          "InitialU234U238ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "U234U238ar"
+  },
+  {
+    "id": "utility-Lambda",
+    "label": "Utilidad Lambda",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Lambda",
+        "label": "Lambda",
+        "columns": [
+          "NuclideMass"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "Lambda"
+  },
+  {
+    "id": "utility-HalfLife",
+    "label": "Utilidad HalfLife",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "HalfLife",
+        "label": "HalfLife",
+        "columns": [
+          "NuclideMass"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "HalfLife"
+  },
+  {
+    "id": "utility-ModelAge",
+    "label": "Utilidad ModelAge",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "ModelAge",
+        "label": "ModelAge",
+        "columns": [
+          "RockParent",
+          "RockRad",
+          "Mtype",
+          "SourceParent",
+          "SourceRad"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "ModelAge"
+  },
+  {
+    "id": "utility-Biweight",
+    "label": "Utilidad Biweight",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Biweight",
+        "label": "Biweight",
+        "columns": [
+          "Value"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "Biweight"
+  },
+  {
+    "id": "utility-ChiSquare",
+    "label": "Utilidad ChiSquare",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "ChiSquare",
+        "label": "ChiSquare",
+        "columns": [
+          "MSWD",
+          "DegFree"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "ChiSquare"
+  },
+  {
+    "id": "utility-GaussCorr",
+    "label": "Utilidad GaussCorr",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "GaussCorr",
+        "label": "GaussCorr",
+        "columns": [
+          "X",
+          "SigmaX",
+          "Y",
+          "SigmaY",
+          "RhoXY"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "GaussCorr"
+  },
+  {
+    "id": "utility-Gaussian",
+    "label": "Utilidad Gaussian",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Gaussian",
+        "label": "Gaussian",
+        "columns": [
+          "Mean",
+          "Sigma"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "Gaussian"
+  },
+  {
+    "id": "utility-MAD",
+    "label": "Utilidad MAD",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "MAD",
+        "label": "MAD",
+        "columns": [
+          "Value"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "MAD"
+  },
+  {
+    "id": "utility-StudentsT",
+    "label": "Utilidad StudentsT",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "StudentsT",
+        "label": "StudentsT",
+        "columns": [
+          "DegFree"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "StudentsT"
+  },
+  {
+    "id": "utility-WtdAv",
+    "label": "Utilidad WtdAv",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "WtdAv",
+        "label": "WtdAv",
+        "columns": [
+          "Value",
+          "sigma"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "WtdAv"
+  },
+  {
+    "id": "utility-xyWtdAv",
+    "label": "Utilidad xyWtdAv",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "xyWtdAv",
+        "label": "xyWtdAv",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "xyWtdAv"
+  },
+  {
+    "id": "utility-YorkSlope",
+    "label": "Utilidad YorkSlope",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "YorkSlope",
+        "label": "YorkSlope",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "YorkSlope"
+  },
+  {
+    "id": "utility-YorkSloperErr95",
+    "label": "Utilidad YorkSloperErr95",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "YorkSloperErr95",
+        "label": "YorkSloperErr95",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "YorkSloperErr95"
+  },
+  {
+    "id": "utility-YorkInter",
+    "label": "Utilidad YorkInter",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "YorkInter",
+        "label": "YorkInter",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "YorkInter"
+  },
+  {
+    "id": "utility-YorkInterErr95",
+    "label": "Utilidad YorkInterErr95",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "YorkInterErr95",
+        "label": "YorkInterErr95",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "YorkInterErr95"
+  },
+  {
+    "id": "utility-YorkMSWD",
+    "label": "Utilidad YorkMSWD",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "YorkMSWD",
+        "label": "YorkMSWD",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "YorkMSWD"
+  },
+  {
+    "id": "utility-YorkProb",
+    "label": "Utilidad YorkProb",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "YorkProb",
+        "label": "YorkProb",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "YorkProb"
+  },
+  {
+    "id": "utility-Drnd",
+    "label": "Utilidad Drnd",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Drnd",
+        "label": "Drnd",
+        "columns": [
+          "Number",
+          "SigFigs"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "Drnd"
+  },
+  {
+    "id": "utility-Ernd",
+    "label": "Utilidad Ernd",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Ernd",
+        "label": "Ernd",
+        "columns": [
+          "Value",
+          "PlusOrMinus"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
+    "utility": "Ernd"
+  },
+  {
+    "id": "iso-u238",
+    "label": "Isócrona 238U-Pb normalizada a 204Pb",
+    "worker": "legacy-iso238",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-rho",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "U238Pb204",
+          "sX",
+          "Pb206Pb204",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      }
+    ],
+    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+  },
+  {
+    "id": "iso-u235",
+    "label": "Isócrona 235U-Pb normalizada a 204Pb",
+    "worker": "legacy-iso235",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-rho",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "U235Pb204",
+          "sX",
+          "Pb207Pb204",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      }
+    ],
+    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+  },
+  {
+    "id": "pb208-pb206",
+    "label": "Regresión 208Pb-206Pb",
+    "worker": "regression",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-rho",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "Pb206Pb204",
+          "sX",
+          "Pb208Pb204",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      }
+    ],
+    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+  },
+  {
+    "id": "plane-concordia",
+    "label": "Concordia planar 3D e interceptos",
+    "worker": "legacy-planeConcordia",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-Z-sZ-rhos",
+        "label": "X-sX-Y-sY-Z-sZ-rhos",
+        "columns": [
+          "U238Pb206",
+          "sX",
+          "Pb207Pb206",
+          "sY",
+          "Pb204Pb206",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 4,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      }
+    ],
+    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+  },
+  {
+    "id": "plateauchron",
+    "label": "Ar-Ar PlateauChron (meseta-isócrona)",
+    "worker": "legacy-plateauchron",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "gas-normal",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "Gas39Ar",
+          "Ar39Ar36",
+          "sX",
+          "Ar40Ar36",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          2,
+          4
+        ],
+        "correlations": [
+          5
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "J",
+        "label": "Factor J",
+        "type": "number",
+        "default": 0.001,
+        "min": 1e-12,
+        "max": 100,
+        "integer": false
+      },
+      {
+        "id": "sigmaJ",
+        "label": "Error J absoluto (1σ)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1,
+        "integer": false
+      },
+      {
+        "id": "minGas",
+        "label": "Fracción mínima de 39Ar",
+        "type": "number",
+        "default": 0.6,
+        "min": 0.3,
+        "max": 0.99,
+        "integer": false
+      },
+      {
+        "id": "minProbability",
+        "label": "Probabilidad mínima",
+        "type": "number",
+        "default": 0.05,
+        "min": 0.001,
+        "max": 0.5,
+        "integer": false
+      }
+    ],
+    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+  },
+  {
+    "id": "growth-pb",
+    "label": "Curvas de crecimiento Pb común de una etapa",
+    "worker": "legacy-growth",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "edades",
+        "label": "Edades de los puntos (Ma)",
+        "columns": [
+          "AgeMa"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      }
+    ],
+    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+  },
+  {
+    "id": "mc-regression",
+    "label": "Regresión XY con errores Monte Carlo",
+    "worker": "legacy-mcRegression",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-rho",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "trials",
+        "label": "Ensayos Monte Carlo",
+        "type": "number",
+        "default": 1000,
+        "min": 100,
+        "max": 20000,
+        "integer": true
+      }
+    ],
+    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+  },
+  {
+    "id": "mc-concordia",
+    "label": "Interceptos Concordia con errores Monte Carlo",
+    "worker": "legacy-mcConcordia",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-rho",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "trials",
+        "label": "Ensayos Monte Carlo",
+        "type": "number",
+        "default": 1000,
+        "min": 100,
+        "max": 20000,
+        "integer": true
+      }
+    ],
+    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+  },
+  {
+    "id": "algebraic-curve",
+    "label": "Curva algebraica y paramétrica sobre datos",
+    "worker": "legacy-curve",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "xy",
+        "label": "Puntos X,Y",
+        "columns": [
+          "X",
+          "Y"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "expressionX",
+        "label": "X(t)",
+        "type": "expression",
+        "default": "t"
+      },
+      {
+        "id": "expressionY",
+        "label": "Y(t)",
+        "type": "expression",
+        "default": "exp(t)"
+      },
+      {
+        "id": "minT",
+        "label": "t inicial",
+        "type": "number",
+        "default": 0,
+        "min": -1000000.0,
+        "max": 1000000.0,
+        "integer": false
+      },
+      {
+        "id": "maxT",
+        "label": "t final",
+        "type": "number",
+        "default": 2,
+        "min": -1000000.0,
+        "max": 1000000.0,
+        "integer": false
+      }
+    ],
+    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+  }
+]

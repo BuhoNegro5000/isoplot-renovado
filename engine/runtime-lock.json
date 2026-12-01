@@ -1,0 +1,6 @@
+{
+  "R": {"version":"4.6.2","url":"https://cran.r-project.org/bin/windows/base/R-4.6.2-win.exe","sha256":"b0b0053baa1963b6d8a28c9642d50107ef9ce2f41c8b9a90e952846c8918b38a"},
+  "extractor": {"version":"1.9","url":"https://github.com/dscharrer/innoextract/releases/download/1.9/innoextract-1.9-windows.zip","sha256":"6989342c9b026a00a72a38f23b62a8e6a22cc5de69805cf47d68ac2fec993065"},
+  "IsoplotR": {"version":"7.2","url":"https://cran.r-project.org/bin/windows/contrib/4.6/IsoplotR_7.2.zip","sha256":"2de017c97555d71392bfe612a53e5259d126c0f50cd80620c3f608de65e747a2"},
+  "sources": ["https://cran.r-project.org/src/base/R-4/R-4.6.2.tar.gz","https://cran.r-project.org/src/contrib/IsoplotR_7.2.tar.gz","https://cran.r-project.org/src/contrib/MASS_7.3-66.tar.gz"]
+}

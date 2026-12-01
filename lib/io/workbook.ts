@@ -9,6 +9,14 @@ export function readWorkbook(bytes:ArrayBuffer):SheetData[] {
     return {name,rows:XLSX.utils.sheet_to_json<unknown[]>(sheet,{header:1,raw:true,defval:null,blankrows:true}),formulaCells,uncachedFormulaCells}
   })
 }
+export function exportAnalysisWorkbook(name:string,columns:string[],data:number[][],run:unknown):ArrayBuffer {
+  const wb=XLSX.utils.book_new()
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet([columns,...data]),'Entrada')
+  const text=JSON.stringify(run),parts=Array.from({length:Math.ceil(text.length/30000)},(_,i)=>[i+1,text.slice(i*30000,(i+1)*30000)])
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet([['Parte JSON','Análisis y trazabilidad'],...parts]),'Resultado')
+  wb.Props={Title:name,Subject:'ISOPLOT: entrada explícita y resultado trazable'}
+  return XLSX.write(wb,{type:'array',bookType:'xlsx',compression:true}) as ArrayBuffer
+}
 export function exportWorkbook(dataset:{name:string;system_type:string;data_points:{id:string;value_x:number;value_y:number;uncertainty_x:number;uncertainty_y:number;correlation?:number;sourceRow?:number;excluded?:boolean;exclusionReason?:string}[];metadata?:unknown},runs:unknown[]=[]):ArrayBuffer {
   const wb=XLSX.utils.book_new()
   const table=[['id','X','Y','sigma_X','sigma_Y','rho','source_row','excluded','exclusion_reason'],...dataset.data_points.map(p=>[p.id,p.value_x,p.value_y,p.uncertainty_x,p.uncertainty_y,p.correlation??0,p.sourceRow??null,p.excluded??false,p.exclusionReason??''])]
