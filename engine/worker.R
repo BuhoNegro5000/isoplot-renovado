@@ -1,6 +1,7 @@
 # ISOPLOT desktop engine. Numerical backend: IsoplotR 7.2 (GPL-3).
 # Requests contain numeric CSV and a restricted TSV option dictionary; no user code is evaluated.
-options(warn=1,digits=17)
+# Plot labels use readable precision; json_encode below always emits 17 digits.
+options(warn=1,digits=7)
 suppressPackageStartupMessages(library(IsoplotR))
 args <- commandArgs(trailingOnly=TRUE)
 job <- normalizePath(args[1],mustWork=TRUE)

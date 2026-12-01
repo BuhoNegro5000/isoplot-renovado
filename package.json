@@ -114,6 +114,7 @@
       "signAndEditExecutable": false
     },
     "portable": {
+      "useZip": true,
       "artifactName": "ISOPLOT-${version}-Windows-x64.exe"
     },
     "npmRebuild": false,
