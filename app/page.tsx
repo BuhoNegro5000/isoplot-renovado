@@ -1,13 +1,13 @@
 'use client'
 
 import { useState, useEffect } from 'react'
+import ProjectFiles from '@/components/ProjectFiles'
 import { useAppStore, type Project } from '@/lib/store'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
 import { Plus, BarChart3, Trash2, Edit2 } from 'lucide-react'
 import Link from 'next/link'
-import { v4 as uuidv4 } from 'uuid'
 
 export default function DashboardPage() {
   const [isClient, setIsClient] = useState(false)
@@ -25,7 +25,7 @@ export default function DashboardPage() {
     e.preventDefault()
     if (projectName.trim()) {
       const newProject: Project = {
-        id: uuidv4(),
+        id: crypto.randomUUID(),
         name: projectName,
         description: '',
         datasets: [],
@@ -65,6 +65,8 @@ export default function DashboardPage() {
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <ProjectFiles />
+        <p className="text-sm text-muted-foreground my-4">Edición de desarrollo · Recursos y cálculos locales · Guardar proyecto crea una copia portable verificable.</p>
         {/* Create Project Section */}
         <Card className="mb-8 border border-border">
           <CardHeader>
@@ -109,11 +111,11 @@ export default function DashboardPage() {
                   </CardHeader>
                   <CardContent className="space-y-4">
                     <div className="text-sm text-muted-foreground">
-                      <p>Creado: {project.created_at.toLocaleDateString('es-ES')}</p>
-                      <p>Último cambio: {project.updated_at.toLocaleDateString('es-ES')}</p>
+                      <p>Creado: {new Date(project.created_at).toLocaleDateString('es-ES')}</p>
+                      <p>Último cambio: {new Date(project.updated_at).toLocaleDateString('es-ES')}</p>
                     </div>
                     <div className="flex gap-2 pt-2">
-                      <Link href={`/project/${project.id}`} className="flex-1">
+                      <Link href={`/project?id=${project.id}`} prefetch={false} className="flex-1">
                         <Button variant="outline" size="sm" className="w-full gap-2">
                           <Edit2 className="h-3 w-3" />
                           Abrir

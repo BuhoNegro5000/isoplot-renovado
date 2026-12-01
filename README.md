@@ -1,3 +1,26 @@
+# ISOPLOT Renovado: aplicación de escritorio
+
+**Estado actual: fundamentos científicos 0.2.0; cobertura completa del original en desarrollo.**
+
+Lee [el estado verificado, limitaciones y referencias](docs/FOUNDATION.md) antes de usar resultados. Las descripciones históricas más abajo no acreditan validación.
+
+Desarrollo: Node 24 LTS y Windows x64 para el ejecutable.
+
+```sh
+npm ci
+npm test
+npm run build
+npm start
+```
+
+`npm run test:desktop` comprueba el flujo completo; `npm run desktop:build` crea el portable en `dist/`. La compilación descarga dependencias; el usuario final ejecuta el portable sin Node, Excel, servidor ni internet. Los datasets anteriores requieren confirmar o reimportar sus convenciones.
+
+Guarda una copia `.isoplot.json` para conservar datos, exclusiones, análisis y trazabilidad. Excel intercambia tablas; la restauración completa utiliza el proyecto JSON.
+
+---
+
+## Documentación histórica de la base inicial
+
 # Isoplot Modernizado - Aplicación Web de Análisis Geocronológico
 
 Una aplicación web moderna y completamente funcional para análisis e interpretación de datos de isótopos radiogénicos en geocronología. Reemplaza el software Isoplot 3.75 (Excel VBA Add-in) con una solución web contemporánea, accesible, y colaborativa.

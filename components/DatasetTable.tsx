@@ -1,13 +1,13 @@
 'use client'
 
 import { useState } from 'react'
+import { validateXY } from '@/lib/science/regression'
 import { useAppStore, type Dataset } from '@/lib/store'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table'
 import { Plus, Trash2, Upload } from 'lucide-react'
-import { v4 as uuidv4 } from 'uuid'
 
 interface DatasetTableProps {
   dataset: Dataset
@@ -15,6 +15,7 @@ interface DatasetTableProps {
 }
 
 export default function DatasetTable({ dataset, projectId }: DatasetTableProps) {
+  const [error, setError] = useState('')
   const [formData, setFormData] = useState({
     value_x: '',
     value_y: '',
@@ -34,7 +35,7 @@ export default function DatasetTable({ dataset, projectId }: DatasetTableProps) 
       formData.uncertainty_y
     ) {
       const newPoint = {
-        id: uuidv4(),
+        id: crypto.randomUUID(),
         value_x: parseFloat(formData.value_x),
         value_y: parseFloat(formData.value_y),
         uncertainty_x: parseFloat(formData.uncertainty_x),
@@ -42,6 +43,8 @@ export default function DatasetTable({ dataset, projectId }: DatasetTableProps) 
         correlation: formData.correlation ? parseFloat(formData.correlation) : undefined,
       }
 
+      try { validateXY({x:newPoint.value_x,y:newPoint.value_y,sx:newPoint.uncertainty_x,sy:newPoint.uncertainty_y,rho:newPoint.correlation}) } catch(e) {setError((e as Error).message);return}
+      setError('')
       const updatedDataset = {
         ...dataset,
         data_points: [...dataset.data_points, newPoint],
@@ -61,7 +64,7 @@ export default function DatasetTable({ dataset, projectId }: DatasetTableProps) 
   const handleDeletePoint = (pointId: string) => {
     const updatedDataset = {
       ...dataset,
-      data_points: dataset.data_points.filter((p) => p.id !== pointId),
+      data_points: dataset.data_points.map(p=>{if(p.id!==pointId)return p;if(p.excluded)return {...p,excluded:false,exclusionReason:undefined};const reason=window.prompt('Motivo de exclusión (se conserva la medición original):');return reason?.trim()?{...p,excluded:true,exclusionReason:reason.trim()}:p}),
     }
     updateDataset(projectId, dataset.id, updatedDataset)
   }
@@ -72,9 +75,10 @@ export default function DatasetTable({ dataset, projectId }: DatasetTableProps) 
       <Card>
         <CardHeader>
           <CardTitle className="text-lg">Agregar Datos</CardTitle>
-          <CardDescription>Ingresa los valores de tus mediciones</CardDescription>
+          <CardDescription>Valores y errores absolutos de 1σ. U-Pb: respeta las razones elegidas. Ar-Ar: X = gas por paso; Y = edad en la unidad elegida.</CardDescription>
         </CardHeader>
         <CardContent>
+          {error&&<p role="alert" className="text-destructive">{error}</p>}
           <form onSubmit={handleAddDataPoint} className="space-y-4">
             <div className="grid gap-4 sm:grid-cols-5">
               <Input
@@ -145,7 +149,7 @@ export default function DatasetTable({ dataset, projectId }: DatasetTableProps) 
                 </TableHeader>
                 <TableBody>
                   {dataset.data_points.map((point, idx) => (
-                    <TableRow key={point.id} className="border-b border-border">
+                    <TableRow key={point.id} className={`border-b border-border ${point.excluded?'opacity-40':''}`} title={point.exclusionReason}>
                       <TableCell className="font-mono text-sm">
                         {point.value_x.toFixed(6)}
                       </TableCell>
@@ -168,7 +172,7 @@ export default function DatasetTable({ dataset, projectId }: DatasetTableProps) 
                           className="text-destructive hover:text-destructive hover:bg-destructive/10"
                           onClick={() => handleDeletePoint(point.id)}
                         >
-                          <Trash2 className="h-4 w-4" />
+                          <span className="text-xs">{point.excluded ? 'Reincluir' : 'Excluir'}</span>
                         </Button>
                       </TableCell>
                     </TableRow>

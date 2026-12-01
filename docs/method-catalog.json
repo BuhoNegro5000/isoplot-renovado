@@ -1,0 +1,477 @@
+[
+  {
+    "name": "Isócrona Rb-Sr",
+    "pages": "16,22-25",
+    "status": "Implementación parcial con pruebas; paridad integral pendiente"
+  },
+  {
+    "name": "Isócrona Sm-Nd",
+    "pages": "16,22-25",
+    "status": "Implementación parcial con pruebas; paridad integral pendiente"
+  },
+  {
+    "name": "Isócrona Re-Os",
+    "pages": "16,22-25",
+    "status": "Implementación parcial con pruebas; paridad integral pendiente"
+  },
+  {
+    "name": "Isócrona Lu-Hf",
+    "pages": "16,22-25",
+    "status": "Implementación parcial con pruebas; paridad integral pendiente"
+  },
+  {
+    "name": "Isócrona K-Ca",
+    "pages": "16",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Isócrona Ar-Ar normal e inversa",
+    "pages": "16",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Isócrona 207Pb-206Pb normal e inversa",
+    "pages": "16",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Isócrona 208Pb-206Pb normal e inversa",
+    "pages": "16",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Isócrona 238U-206Pb normal e inversa",
+    "pages": "16",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Isócrona 235U-207Pb normal e inversa",
+    "pages": "16",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Isócrona 232Th-208Pb normal e inversa",
+    "pages": "16",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "York modelo 1",
+    "pages": "22-25",
+    "status": "Implementación parcial con pruebas; paridad integral pendiente"
+  },
+  {
+    "name": "Regresión modelo 2",
+    "pages": "22-25",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Regresión modelo 3",
+    "pages": "22-25",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Regresión robusta Theil",
+    "pages": "22-25",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Regresión robusta Siegel y bootstrap",
+    "pages": "22-25",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Residuos de regresión",
+    "pages": "22-25",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Concordia Wetherill",
+    "pages": "26-29",
+    "status": "Implementación parcial con pruebas; paridad integral pendiente"
+  },
+  {
+    "name": "Concordia Tera-Wasserburg",
+    "pages": "26-29",
+    "status": "Implementación parcial con pruebas; paridad integral pendiente"
+  },
+  {
+    "name": "Interceptos concordia y errores asimétricos",
+    "pages": "27-29",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Edad Concordia",
+    "pages": "30-32",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Concordia 3D planar",
+    "pages": "32-33",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Isócrona 3D Total Pb/U",
+    "pages": "33-34",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Errores Monte Carlo y de constantes",
+    "pages": "28-32",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Curvas de crecimiento Pb común",
+    "pages": "37",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Isócronas Th-U 3D con 234U variable",
+    "pages": "38-40",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Isócronas Th-U 2D en equilibrio",
+    "pages": "41",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Edad Th-U individual y curvas de evolución",
+    "pages": "38-41",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Corrección detrítica y conversiones Osmond/Rosholt",
+    "pages": "59",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Media ponderada y dispersión externa",
+    "pages": "42-43,61",
+    "status": "Implementación parcial con pruebas; paridad integral pendiente"
+  },
+  {
+    "name": "Biweight de Tukey y mediana robusta",
+    "pages": "43,60,67",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Media X-Y correlacionada",
+    "pages": "61",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Espectro Ar-Ar y meseta automática/manual",
+    "pages": "43-44",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Ar-Ar PlateauChron",
+    "pages": "44-46",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Densidad gaussiana acumulada e histograma",
+    "pages": "47",
+    "status": "Implementación parcial con pruebas; paridad integral pendiente"
+  },
+  {
+    "name": "Probabilidad linealizada",
+    "pages": "48",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Curva algebraica o paramétrica",
+    "pages": "49",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Edades estratigráficamente restringidas",
+    "pages": "50-51",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Restricción estratigráfica U-series",
+    "pages": "51",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Mezclas Sambridge-Compston",
+    "pages": "52",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "TuffZirc",
+    "pages": "35-36",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Youngest Detrital Zircon",
+    "pages": "53",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad Age7corr",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad Age8Corr",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad AgeEr7Corr",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad AgeEr8Corr",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad AgeErPb76",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad AgePb6U8",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad AgePb76",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad AgePb7U5",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad AgePb8Th2",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad Concordia",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad ConcordiaTW",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad ConvertConc",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad DisEq68age",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad DisEq68ratio",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad DisEq75age",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad DisEq75ratio",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad DisEq76ratio",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad DisEqPbPbAge",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad La232",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad La235",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad La238",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad Pb76",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad SingleStagePbMu",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad SingleStagePbR",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad SingleStagePbT",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad U238U235",
+    "pages": "56-58",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad AlphaMS",
+    "pages": "59",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad CorrThU",
+    "pages": "59",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad InitU234U238",
+    "pages": "59",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad Th230238ar",
+    "pages": "59",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad Th230Age",
+    "pages": "59",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad Th230AgeAndInitial",
+    "pages": "59",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad U234age",
+    "pages": "59",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad U234U238ar",
+    "pages": "59",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad Lambda",
+    "pages": "60",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad HalfLife",
+    "pages": "60",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad ModelAge",
+    "pages": "60",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad Biweight",
+    "pages": "60",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad ChiSquare",
+    "pages": "60",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad GaussCorr",
+    "pages": "60",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad Gaussian",
+    "pages": "60",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad MAD",
+    "pages": "60",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad StudentsT",
+    "pages": "60",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad WtdAv",
+    "pages": "61-62",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad xyWtdAv",
+    "pages": "61-62",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad YorkSlope",
+    "pages": "61-62",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad YorkSloperErr95",
+    "pages": "61-62",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad YorkInter",
+    "pages": "61-62",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad YorkInterErr95",
+    "pages": "61-62",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad YorkMSWD",
+    "pages": "61-62",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad YorkProb",
+    "pages": "61-62",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad Drnd",
+    "pages": "61-62",
+    "status": "Pendiente; alcance conservado"
+  },
+  {
+    "name": "Utilidad Ernd",
+    "pages": "61-62",
+    "status": "Pendiente; alcance conservado"
+  }
+]

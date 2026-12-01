@@ -1,3 +1,5 @@
+> Documento histórico de la base inicial. La arquitectura y el alcance vigentes se describen en [FOUNDATION.md](docs/FOUNDATION.md). No usar las afirmaciones anteriores como validación científica.
+
 # Isoplot Modernizado - Arquitectura Técnica
 
 ## Diagrama de Componentes
