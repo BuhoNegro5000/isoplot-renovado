@@ -1,5 +1,6 @@
 import { create } from 'zustand'
-import { persist } from 'zustand/middleware'
+import { persist, createJSONStorage } from 'zustand/middleware'
+import {projectStorage} from './storage'
 
 export interface DataPoint {
   id: string
@@ -8,7 +9,20 @@ export interface DataPoint {
   uncertainty_x: number
   uncertainty_y: number
   correlation?: number
+  sourceRow?: number
+  excluded?: boolean
+  exclusionReason?: string
 }
+
+export interface DatasetMetadata {
+  schemaVersion: 1
+  uncertainty: 'absolute-1sigma'
+  representation: 'wetherill' | 'tera-wasserburg'
+  ageUnit: 'years' | 'ka' | 'ma'
+  conventionConfirmed: boolean
+  source?: { filename:string; sha256:string; sheet:string; headerRow:number; rawRows:unknown[][]; importOptions:unknown }
+}
+export const DEFAULT_METADATA: DatasetMetadata = {schemaVersion:1,uncertainty:'absolute-1sigma',representation:'wetherill',ageUnit:'ma',conventionConfirmed:true}
 
 export interface Dataset {
   id: string
@@ -16,6 +30,7 @@ export interface Dataset {
   system_type: 'U-Pb' | 'Ar-Ar' | 'Rb-Sr' | 'Sm-Nd' | 'Re-Os' | 'Lu-Hf' | 'Th-U'
   data_points: DataPoint[]
   created_at: Date
+  metadata?: DatasetMetadata
 }
 
 export interface Project {
@@ -25,6 +40,8 @@ export interface Project {
   datasets: Dataset[]
   created_at: Date
   updated_at: Date
+  history?: {at:string;action:string;datasetId?:string;details?:string}[]
+  runs?: unknown[]
 }
 
 interface AppStore {
@@ -77,7 +94,7 @@ export const useAppStore = create<AppStore>()(
         set((state) => ({
           projects: state.projects.map((p) =>
             p.id === projectId
-              ? { ...p, datasets: [...p.datasets, dataset], updated_at: new Date() }
+              ? { ...p, datasets: [...p.datasets, dataset], updated_at: new Date(),history:[...(p.history??[]),{at:new Date().toISOString(),action:'dataset-added',datasetId:dataset.id,details:JSON.stringify(dataset)}] }
               : p
           ),
         })),
@@ -92,9 +109,11 @@ export const useAppStore = create<AppStore>()(
                     d.id === datasetId ? { ...d, ...updates } : d
                   ),
                   updated_at: new Date(),
+                  history: [...(p.history??[]),{at:new Date().toISOString(),action:'dataset-updated',datasetId,details:JSON.stringify(updates)}],
                 }
               : p
           ),
+          currentDataset: state.currentDataset?.id === datasetId ? {...state.currentDataset,...updates} : state.currentDataset,
         })),
 
       deleteDataset: (projectId, datasetId) =>
@@ -105,6 +124,7 @@ export const useAppStore = create<AppStore>()(
                   ...p,
                   datasets: p.datasets.filter((d) => d.id !== datasetId),
                   updated_at: new Date(),
+                  history:[...(p.history??[]),{at:new Date().toISOString(),action:'dataset-deleted',datasetId,details:JSON.stringify(p.datasets.find(d=>d.id===datasetId))}],
                 }
               : p
           ),
@@ -119,6 +139,7 @@ export const useAppStore = create<AppStore>()(
     }),
     {
       name: 'isoplot-store',
+      storage: createJSONStorage(()=>projectStorage),
     }
   )
 )

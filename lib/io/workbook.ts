@@ -1,0 +1,23 @@
+import * as XLSX from 'xlsx'
+import {ENGINE_VERSION,CONSTANTS} from '../science/ages.ts'
+export interface SheetData {name:string;rows:unknown[][];formulaCells:string[];uncachedFormulaCells:string[]}
+export function readWorkbook(bytes:ArrayBuffer):SheetData[] {
+  const workbook=XLSX.read(bytes,{type:'array',cellFormula:true,cellDates:false,bookVBA:false})
+  return workbook.SheetNames.map(name=>{
+    const sheet=workbook.Sheets[name],formulaCells:string[]=[],uncachedFormulaCells:string[]=[]
+    for(const [address,cell] of Object.entries(sheet))if(!address.startsWith('!')&&cell.f){formulaCells.push(address);if(cell.v===undefined||cell.v===null)uncachedFormulaCells.push(address)}
+    return {name,rows:XLSX.utils.sheet_to_json<unknown[]>(sheet,{header:1,raw:true,defval:null,blankrows:true}),formulaCells,uncachedFormulaCells}
+  })
+}
+export function exportWorkbook(dataset:{name:string;system_type:string;data_points:{id:string;value_x:number;value_y:number;uncertainty_x:number;uncertainty_y:number;correlation?:number;sourceRow?:number;excluded?:boolean;exclusionReason?:string}[];metadata?:unknown},runs:unknown[]=[]):ArrayBuffer {
+  const wb=XLSX.utils.book_new()
+  const table=[['id','X','Y','sigma_X','sigma_Y','rho','source_row','excluded','exclusion_reason'],...dataset.data_points.map(p=>[p.id,p.value_x,p.value_y,p.uncertainty_x,p.uncertainty_y,p.correlation??0,p.sourceRow??null,p.excluded??false,p.exclusionReason??''])]
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet(table),'Datos')
+  const metadata=JSON.stringify(dataset.metadata??{}),metadataParts=Array.from({length:Math.ceil(metadata.length/30000)},(_,i)=>['Metadatos JSON parte '+(i+1),metadata.slice(i*30000,(i+1)*30000)])
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet([['Campo','Valor'],['Dataset',dataset.name],['Sistema',dataset.system_type],['Motor',ENGINE_VERSION],['Errores','Absolutos 1 sigma'],...metadataParts,...Object.entries(CONSTANTS)]),'Metadatos')
+  const source=(dataset.metadata as {source?:{rawRows:unknown[][]}}|undefined)?.source
+  if(source?.rawRows)XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet(source.rawRows),'Origen')
+  const cells=runs.flatMap((r,i)=>{const text=JSON.stringify(r);return Array.from({length:Math.ceil(text.length/30000)},(_,j)=>[i+1,j+1,text.slice(j*30000,(j+1)*30000)])})
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet([['Analisis','Parte JSON','Contenido'],...cells]),'Resultados')
+  return XLSX.write(wb,{type:'array',bookType:'xlsx',compression:true}) as ArrayBuffer
+}

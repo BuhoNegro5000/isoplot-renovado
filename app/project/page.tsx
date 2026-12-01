@@ -1,8 +1,10 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { useAppStore, type Dataset, type DataPoint } from '@/lib/store'
-import { useParams, useRouter } from 'next/navigation'
+import { useAppStore, DEFAULT_METADATA, type Dataset, type DataPoint } from '@/lib/store'
+import ProjectFiles from '@/components/ProjectFiles'
+import DatasetConventions from '@/components/DatasetConventions'
+import MethodCatalog from '@/components/MethodCatalog'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
@@ -10,7 +12,6 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { Plus, ArrowLeft, Upload, Trash2 } from 'lucide-react'
 import Link from 'next/link'
-import { v4 as uuidv4 } from 'uuid'
 import DatasetTable from '@/components/DatasetTable'
 import ConcordiaPlot from '@/components/ConcordiaPlot'
 import StatisticalAnalysis from '@/components/StatisticalAnalysis'
@@ -21,9 +22,8 @@ import CSVImporter from '@/components/CSVImporter'
 const SYSTEM_TYPES = ['U-Pb', 'Ar-Ar', 'Rb-Sr', 'Sm-Nd', 'Re-Os', 'Lu-Hf', 'Th-U'] as const
 
 export default function ProjectPage() {
-  const params = useParams()
-  const router = useRouter()
-  const projectId = params.id as string
+  const [projectId, setProjectId] = useState('')
+  useEffect(() => {setProjectId(new URLSearchParams(window.location.search).get('id')??'')}, [])
   
   const [isClient, setIsClient] = useState(false)
   const [datasetName, setDatasetName] = useState('')
@@ -33,7 +33,8 @@ export default function ProjectPage() {
 
   const projects = useAppStore((state) => state.projects)
   const currentProject = useAppStore((state) => state.currentProject)
-  const currentDataset = useAppStore((state) => state.currentDataset)
+  const selectedDataset = useAppStore((state) => state.currentDataset)
+  const currentDataset = projects.find(p=>p.id===projectId)?.datasets.find(d=>d.id===selectedDataset?.id)??null
   const addDataset = useAppStore((state) => state.addDataset)
   const deleteDataset = useAppStore((state) => state.deleteDataset)
   const setCurrentDataset = useAppStore((state) => state.setCurrentDataset)
@@ -61,11 +62,12 @@ export default function ProjectPage() {
     e.preventDefault()
     if (datasetName.trim()) {
       const newDataset: Dataset = {
-        id: uuidv4(),
+        id: crypto.randomUUID(),
         name: datasetName,
         system_type: selectedSystem,
         data_points: [],
         created_at: new Date(),
+        metadata: {...DEFAULT_METADATA},
       }
       addDataset(projectId, newDataset)
       setDatasetName('')
@@ -102,14 +104,16 @@ export default function ProjectPage() {
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <ProjectFiles project={project} dataset={currentDataset}/>
         <Tabs value={activeTab} onValueChange={setActiveTab} className="space-y-6">
-          <TabsList className="grid w-full max-w-4xl grid-cols-6">
+          <TabsList className="grid w-full max-w-5xl grid-cols-7">
             <TabsTrigger value="datasets">Datasets</TabsTrigger>
             <TabsTrigger value="data">Datos</TabsTrigger>
             <TabsTrigger value="concordia">Concordia</TabsTrigger>
             <TabsTrigger value="isochron">Isocronas</TabsTrigger>
             <TabsTrigger value="arar">Ar-Ar</TabsTrigger>
             <TabsTrigger value="statistics">Estadísticas</TabsTrigger>
+            <TabsTrigger value="catalog">Métodos</TabsTrigger>
           </TabsList>
 
           {/* Datasets Tab */}
@@ -152,7 +156,7 @@ export default function ProjectPage() {
                     className="w-full gap-2"
                   >
                     <Upload className="h-4 w-4" />
-                    {showImporter ? 'Cancelar' : 'Importar desde CSV'}
+                    {showImporter ? 'Cancelar' : 'Importar Excel / CSV'}
                   </Button>
                 </form>
               </CardContent>
@@ -220,6 +224,7 @@ export default function ProjectPage() {
                     <CardDescription>{currentDataset.system_type} - {currentDataset.data_points.length} datos</CardDescription>
                   </CardHeader>
                 </Card>
+                <DatasetConventions dataset={currentDataset} projectId={projectId}/>
                 <DatasetTable dataset={currentDataset} projectId={projectId} />
               </div>
             ) : (
@@ -234,7 +239,7 @@ export default function ProjectPage() {
           {/* Concordia Tab */}
           <TabsContent value="concordia">
             {currentDataset && currentDataset.system_type === 'U-Pb' && currentDataset.data_points.length > 0 ? (
-              <ConcordiaPlot dataset={currentDataset} />
+              <ConcordiaPlot dataset={currentDataset} projectId={projectId} />
             ) : (
               <Card className="border-2 border-dashed">
                 <CardContent className="py-12 text-center">
@@ -251,7 +256,7 @@ export default function ProjectPage() {
           {/* Isochron Tab */}
           <TabsContent value="isochron">
             {currentDataset && ['Rb-Sr', 'Sm-Nd', 'Re-Os', 'Lu-Hf'].includes(currentDataset.system_type) && currentDataset.data_points.length > 1 ? (
-              <IschronAnalysis dataset={currentDataset} />
+              <IschronAnalysis dataset={currentDataset} projectId={projectId} />
             ) : (
               <Card className="border-2 border-dashed">
                 <CardContent className="py-12 text-center">
@@ -270,7 +275,7 @@ export default function ProjectPage() {
           {/* Ar-Ar Tab */}
           <TabsContent value="arar">
             {currentDataset && currentDataset.system_type === 'Ar-Ar' && currentDataset.data_points.length > 0 ? (
-              <ArArAnalysis dataset={currentDataset} />
+              <ArArAnalysis dataset={currentDataset} projectId={projectId} />
             ) : (
               <Card className="border-2 border-dashed">
                 <CardContent className="py-12 text-center">
@@ -289,7 +294,7 @@ export default function ProjectPage() {
           {/* Statistics Tab */}
           <TabsContent value="statistics">
             {currentDataset && currentDataset.data_points.length > 0 ? (
-              <StatisticalAnalysis dataset={currentDataset} />
+              <StatisticalAnalysis dataset={currentDataset} projectId={projectId} />
             ) : (
               <Card className="border-2 border-dashed">
                 <CardContent className="py-12 text-center">
@@ -302,6 +307,7 @@ export default function ProjectPage() {
               </Card>
             )}
           </TabsContent>
+          <TabsContent value="catalog"><MethodCatalog/></TabsContent>
         </Tabs>
       </div>
     </main>
