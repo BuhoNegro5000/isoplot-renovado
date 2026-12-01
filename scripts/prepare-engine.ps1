@@ -4,6 +4,23 @@ $cacheRoot = Join-Path $repoRoot '.engine-cache'
 $runtimeRoot = Join-Path $repoRoot 'runtime'
 $lock = Get-Content -LiteralPath (Join-Path $repoRoot 'engine/runtime-lock.json') -Raw | ConvertFrom-Json
 New-Item -ItemType Directory -Force -Path $cacheRoot,$runtimeRoot | Out-Null
+function Expand-VerifiedZip($archivePath,$destination) {
+  Add-Type -AssemblyName System.IO.Compression.FileSystem
+  $zipRoot = [IO.Path]::GetFullPath($destination).TrimEnd('\') + '\'
+  [IO.Directory]::CreateDirectory($zipRoot) | Out-Null
+  $archive = [IO.Compression.ZipFile]::OpenRead($archivePath)
+  try {
+    foreach ($entry in $archive.Entries) {
+      $entryPath = [IO.Path]::GetFullPath((Join-Path $zipRoot $entry.FullName))
+      if (-not $entryPath.StartsWith($zipRoot,[StringComparison]::OrdinalIgnoreCase)) { throw 'Ruta ZIP fuera del destino' }
+      if ($entry.Name -eq '') { [IO.Directory]::CreateDirectory($entryPath) | Out-Null; continue }
+      [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($entryPath)) | Out-Null
+      $inputStream = $entry.Open()
+      try { $outputStream = [IO.File]::Create($entryPath); try { $inputStream.CopyTo($outputStream) } finally { $outputStream.Dispose() } }
+      finally { $inputStream.Dispose() }
+    }
+  } finally { $archive.Dispose() }
+}
 function Get-VerifiedArtifact($artifact,$filename) {
   $target = Join-Path $cacheRoot $filename
   if (-not (Test-Path -LiteralPath $target)) { Invoke-WebRequest -UseBasicParsing -Uri $artifact.url -OutFile $target }
@@ -20,14 +37,14 @@ $package = Get-VerifiedArtifact $lock.IsoplotR 'IsoplotR.zip'
 $rExecutable = Join-Path $runtimeRoot 'R/bin/x64/Rscript.exe'
 if (-not (Test-Path -LiteralPath $rExecutable)) {
   $extractorRoot = Join-Path $cacheRoot 'extractor'
-  Expand-Archive -LiteralPath $extractorZip -DestinationPath $extractorRoot -Force
+  Expand-VerifiedZip $extractorZip $extractorRoot
   $extractor = Join-Path $extractorRoot 'innoextract.exe'
   $extractRoot = Join-Path $cacheRoot 'R-extracted'
   & $extractor --silent --extract --output-dir $extractRoot $installer
   if ($LASTEXITCODE -ne 0) { throw 'No se pudo extraer R. El instalador no se ejecutó.' }
   Copy-Item -LiteralPath (Join-Path $extractRoot 'app') -Destination (Join-Path $runtimeRoot 'R') -Recurse
 }
-Expand-Archive -LiteralPath $package -DestinationPath (Join-Path $runtimeRoot 'R/library') -Force
+Expand-VerifiedZip $package (Join-Path $runtimeRoot 'R/library')
 $env:LC_ALL = 'C'
 $env:LANGUAGE = 'en'
 $verificationScript = Join-Path $cacheRoot 'verify.R'
