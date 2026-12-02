@@ -15,3 +15,4 @@ test('Engine restricts method, options and custom constants',()=>{
  assert.doesNotThrow(()=>validateRequest({...base(),customConstants:[{nuclide:'U238',value:1.5e-10,sigma:1e-13}]}))
  const c={nuclide:'U238',value:1.5e-10,sigma:1e-13};assert.throws(()=>validateRequest({...base(),customConstants:[c,c]}))
 })
+test('Exclusions retain original rows and require a reason',()=>{const req={...base(),data:[...base().data,[4,.1,9,.2,0]],exclusions:[{row:2,reason:'Control analítico'}]};const checked=validateRequest(req);assert.equal(checked.data.length,4);assert.equal(checked.analysisData.length,3);assert.deepEqual(checked.analysisData[1],[3,.1,7,.2,0]);assert.throws(()=>validateRequest({...req,exclusions:[{row:2,reason:''}]}));assert.throws(()=>validateRequest({...req,exclusions:[{row:1,reason:'a'},{row:2,reason:'b'}]}))})

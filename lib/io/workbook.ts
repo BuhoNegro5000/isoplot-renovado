@@ -9,11 +9,20 @@ export function readWorkbook(bytes:ArrayBuffer):SheetData[] {
     return {name,rows:XLSX.utils.sheet_to_json<unknown[]>(sheet,{header:1,raw:true,defval:null,blankrows:true}),formulaCells,uncachedFormulaCells}
   })
 }
+export function uncachedInRange(sheet:SheetData,first:number,last:number,columns:number[]):string[]{return sheet.uncachedFormulaCells.filter(address=>{const c=XLSX.utils.decode_cell(address);return c.r>=first-1&&c.r<last&&columns.includes(c.c)})}
 export function exportAnalysisWorkbook(name:string,columns:string[],data:number[][],run:unknown):ArrayBuffer {
   const wb=XLSX.utils.book_new()
   XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet([columns,...data]),'Entrada')
   const text=JSON.stringify(run),parts=Array.from({length:Math.ceil(text.length/30000)},(_,i)=>[i+1,text.slice(i*30000,(i+1)*30000)])
   XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet([['Parte JSON','Análisis y trazabilidad'],...parts]),'Resultado')
+  const record=run as {result?:unknown;input?:{exclusions?:{row:number;reason:string}[]};implementation?:unknown;settings?:unknown}
+  const numeric:(string|number|boolean|null)[][]=[['Parámetro','Valor']]
+  function flatten(value:unknown,key:string){if(value===null||typeof value==='string'||typeof value==='number'||typeof value==='boolean'){numeric.push([key,value]);return}if(value&&typeof value==='object')for(const [k,v]of Object.entries(value)){if(k==='plotpar')continue;flatten(v,key?key+'.'+k:k)}}
+  flatten(record.result,'')
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet(numeric),'Valores numéricos')
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet([['Fila original','Motivo de exclusión'],...(record.input?.exclusions??[]).map(e=>[e.row,e.reason])]),'Decisiones')
+  const metadata:(string|number|boolean|null)[][]=[];const resultRows=numeric.slice();numeric.length=0;flatten(record.settings,'Constantes');flatten(record.implementation,'Implementación');metadata.push(...numeric);numeric.length=0;numeric.push(...resultRows)
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet([['Campo','Valor'],...metadata]),'Constantes y motor')
   wb.Props={Title:name,Subject:'ISOPLOT: entrada explícita y resultado trazable'}
   return XLSX.write(wb,{type:'array',bookType:'xlsx',compression:true}) as ArrayBuffer
 }

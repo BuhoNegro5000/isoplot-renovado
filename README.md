@@ -1,30 +1,34 @@
-# ISOPLOT Renovado
+# ISOPLOT Renovado 0.4.0
 
-Aplicación independiente de escritorio para Windows x64. Funciona sin Excel, servidor ni conexión a internet. Incluye R 4.6.2, IsoplotR 7.2 y adaptaciones identificadas de algoritmos clásicos de Isoplot 3.75.
+Laboratorio isotópico responsive para navegador y aplicación de escritorio Windows. Los cálculos se ejecutan en el dispositivo con el mismo núcleo R/IsoplotR 7.2. La web permite preparar el uso sin conexión.
 
-La versión 0.3.0 incorpora un laboratorio con 95 entradas ejecutables. Las pruebas de ejecución de todas las entradas pasan; **esto no acredita equivalencia integral con el Excel original ni validación científica de todos los casos**. Consulta [cobertura y diferencias](docs/LABORATORY.md). El estado anterior se conserva en [FOUNDATION.md](docs/FOUNDATION.md).
+La matriz [function-parity.json](docs/function-parity.json) enlaza las 55 funciones de hoja y las 95 entradas del manual con 108 análisis y utilidades ejecutables. Consulta [convenciones, variantes y evidencia](docs/LABORATORY.md). La cobertura implementada no se debe confundir con una certificación de equivalencia numérica universal.
 
-## Uso
+## Desarrollo
 
-Crea un proyecto y abre la pestaña Laboratorio. Selecciona análisis, formato y convenciones; pega columnas desde Excel o importa XLS/XLSX/CSV. Guarda tablas y resultados, y exporta datos completos a XLSX, gráficos a SVG y análisis a JSON. El proyecto `.isoplot.json` conserva entradas, constantes efectivas, versiones, semillas, resultados y huellas SHA-256. Los resultados anteriores se recuperan desde el laboratorio.
-
-## Desarrollo reproducible
-
-Windows x64 y Node 24:
+Windows x64, Node 24:
 
 ```sh
 npm ci
 npm run prepare:engine
+npm run prepare:web
 npm test
 npm run test:engine
+npm run test:variants
 npm run test:engine:golden
 npm run build
 npm run test:desktop
-npm start
+npm run preview
 ```
 
-La preparación descarga artefactos oficiales con SHA-256 fijado en `engine/runtime-lock.json`, extrae R sin ejecutar su instalador y comprueba las versiones. La aplicación final incluye ese motor y no descarga paquetes al calcular. `npm run desktop:build` genera el ejecutable portable en `dist/`.
+La revisión compilada abre en http://127.0.0.1:4175 . Con ese servidor activo, `npm run test:web`, `npm run test:formats`, `npm run test:equivalence` y `npm run test:offline` comprueban el navegador. Usa `ISOPLOT_WEB_URL` para otro puerto. Los tests de navegador utilizan Edge instalado. `npm run desktop:build` genera el portable.
+
+La preparación verifica artefactos oficiales y no ejecuta el instalador de R. Los binarios nativos se fijan en engine/runtime-lock.json; WebR se fija en package-lock.json y la dependencia MASS WebAssembly en engine/vendor. Los archivos generados para web quedan en public/engine y public/webr, ignorados por Git.
+
+## Revisión
+
+Abre el proyecto de ejemplo o crea uno. Selecciona método y formato, importa o pega datos, revisa convenciones y exclusiones y ejecuta. Los resultados se guardan en el proyecto. Exporta `.isoplot.json` para copias y transferencia; XLSX, JSON y SVG para intercambio y resultados.
 
 ## Licencias
 
-GPL-3.0-only para la aplicación y adaptaciones del original; consulta LICENSE y NOTICE. R y MASS conservan sus licencias; IsoplotR usa GPL-3. Las distribuciones deben acompañar el código fuente correspondiente y los avisos de los componentes. No se distribuyen las macros originales como código ejecutable.
+GPL-3.0-only para la aplicación y las adaptaciones del original. LICENSE, NOTICE y engine/vendor preservan atribuciones y licencias. La distribución debe acompañar el código fuente correspondiente del motor y de la aplicación. No se ejecutan macros del Excel.

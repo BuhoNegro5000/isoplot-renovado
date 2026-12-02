@@ -1,0 +1,10 @@
+'use client'
+import {useMemo,useState} from 'react'
+import {parseDelimited} from '@/lib/io/tabular'
+import {Button} from '@/components/ui/button'
+export interface Exclusion {row:number;reason:string}
+export default function InputReview({input,columns,exclusions,onChange}:{input:string;columns:string[];exclusions:Exclusion[];onChange:(rows:Exclusion[])=>void}){
+ const [page,setPage]=useState(0),rows=useMemo(()=>{try{return parseDelimited(input,'\t').filter(r=>r.some(c=>c.trim()))}catch{return []}},[input]),size=30,start=Math.min(page*size,Math.max(0,rows.length-size))
+ function update(row:number,reason?:string){const existing=exclusions.find(e=>e.row===row);onChange(reason===undefined?(existing?exclusions.filter(e=>e.row!==row):[...exclusions,{row,reason:''}]):exclusions.map(e=>e.row===row?{row,reason}:e))}
+ return <details><summary>Revisar filas y registrar exclusiones ({rows.length} filas)</summary><p className="text-sm text-muted-foreground my-3">Las filas excluidas se conservan en el proyecto. Cada exclusión necesita un motivo y queda registrada con el cálculo.</p><div className="overflow-auto max-w-full border rounded"><table className="result-table min-w-[500px]"><thead><tr><th>Usar</th><th>Fila</th>{columns.map((c,i)=><th key={i}>{c}</th>)}<th>Motivo de exclusión</th></tr></thead><tbody>{rows.slice(start,start+size).map((r,i)=>{const row=start+i+1,excluded=exclusions.find(e=>e.row===row);return <tr key={row} className={excluded?'bg-amber-50':''}><td><input aria-label={'Usar fila '+row} type="checkbox" checked={!excluded} onChange={()=>update(row)}/></td><td>{row}</td>{columns.map((_,j)=><td key={j}>{r[j]??'—'}</td>)}<td>{excluded&&<input aria-label={'Motivo fila '+row} className="scientific-input min-w-[160px]" value={excluded.reason} onChange={e=>update(row,e.target.value)}/>}</td></tr>})}</tbody></table></div>{rows.length>size&&<div className="flex gap-2 mt-2"><Button size="sm" variant="outline" disabled={page===0} onClick={()=>setPage(page-1)}>Anterior</Button><Button size="sm" variant="outline" disabled={start+size>=rows.length} onClick={()=>setPage(page+1)}>Siguiente</Button></div>}</details>
+}

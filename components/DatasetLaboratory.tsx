@@ -1,0 +1,12 @@
+'use client'
+import {useMemo,useState} from 'react'
+import Laboratory from './Laboratory'
+import {type Project,type Dataset} from '@/lib/store'
+import type {EngineRequest} from '@/lib/engine-types'
+import catalog from '@/engine/catalog.json'
+export default function DatasetLaboratory({project,dataset,purpose}:{project:Project;dataset:Dataset;purpose:'isochron'|'concordia'|'arar'|'statistics'}){
+ const [variable,setVariable]=useState('Y')
+ const request=useMemo<EngineRequest>(()=>{const systems:Record<string,string>={'Rb-Sr':'iso-rb-sr','Sm-Nd':'iso-sm-nd','Re-Os':'iso-re-os','Lu-Hf':'iso-lu-hf','Th-U':'thu-isochron'};const method=purpose==='concordia'?'concordia-age':purpose==='arar'?'plateau-classic':purpose==='statistics'?'weighted-mean':systems[dataset.system_type]??'regression';const entry=catalog.find(m=>m.id===method)!;const format=purpose==='concordia'?(dataset.metadata?.representation==='tera-wasserburg'?'Tera-Wasserburg':'Wetherill'):entry.formats[0].id;const ageFactor=dataset.metadata?.ageUnit==='years'?1e-6:dataset.metadata?.ageUnit==='ka'?.001:1;const data=dataset.data_points.map(p=>purpose==='arar'?[p.value_x,p.value_y*ageFactor,p.uncertainty_y*ageFactor]:purpose==='statistics'?(variable==='X'?[p.value_x,p.uncertainty_x]:[p.value_y,p.uncertainty_y]):[p.value_x,p.uncertainty_x,p.value_y,p.uncertainty_y,p.correlation??0]);return {method,format,data,options:{inverse:false},exclusions:dataset.data_points.flatMap((p,i)=>p.excluded?[{row:i+1,reason:p.exclusionReason??''}]:[])}},[dataset,purpose,variable])
+ if(!dataset.metadata?.conventionConfirmed)return <p className="analysis-message">Confirma las convenciones del conjunto de datos en la pestaña Datos antes de calcular.</p>
+ return <div><div className="method-note mb-5"><strong>Datos de {dataset.name}</strong><p>{purpose==='statistics'?`Se utilizan ${variable} y su incertidumbre.`:purpose==='arar'?'Se utilizan X como gas por paso, Y como edad y sigma Y como error analítico. Las edades se convierten a Ma.':'Se transfieren los valores, incertidumbres, correlaciones y exclusiones del conjunto seleccionado.'} Todos los análisis usan el mismo motor científico del laboratorio.</p>{purpose==='statistics'&&<label className="block mt-2">Variable<select className="scientific-input" aria-label="Variable para estadísticas" value={variable} onChange={e=>setVariable(e.target.value)}><option>X</option><option>Y</option></select></label>}</div><Laboratory project={project} initialRequest={request}/></div>
+}

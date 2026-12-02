@@ -6,12 +6,12 @@ jac<-function(fun,x){y<-fun(x);J<-matrix(0,length(y),length(x));for(i in seq_alo
 cov3<-function(r){s<-r[c(2,4,6)];rho<-if(length(r)>=9)r[7:9] else c(0,0,0);R<-diag(3);R[1,2]<-R[2,1]<-rho[1];R[1,3]<-R[3,1]<-rho[2];R[2,3]<-R[3,2]<-rho[3];diag(s)%*%R%*%diag(s)}
 median_ci<-function(x){x<-sort(x);n<-length(x);if(n<3)stop('La mediana con límites requiere al menos tres valores');if(n<=25){u<-as.integer(substr('11111222333444556667778',n-2,n-2));L<-as.integer(substr('0304050607070809091011111213131414151616171818',2*(n-3)+1,2*(n-3)+2));k<-n-L+1}else{k<-max(1,round((n+1-1.96*sqrt(n))/2));u<-k};list(median=median(x),lower=x[k],upper=x[n+1-u],confidence=1-pbinom(k-1,n,.5)-pbinom(u-1,n,.5),n=n)}
 biweight<-function(x,tuning=9){
-  n<-length(x);if(n<3)stop('Biweight requiere tres o más valores');mu<-median(x);sigma<-median(abs(x-mu));if(sigma==0)return(list(mean=mu,sigma=0,error95=0,iterations=0))
+  n<-length(x);if(n<2)stop('Biweight requiere dos o más valores');mu<-median(x);sigma<-median(abs(x-mu));if(sigma==0)return(list(mean=mu,sigma=0,error95=0,iterations=0))
   if(!tuning%in%c(6,9))stop('Tuning debe ser 6 o 9')
   for(it in 1:100){u<-(x-mu)/(tuning*sigma);good<-abs(u)<1;v<-x[good]-mu;u<-u[good];a<-sum((1-u^2)*(1-5*u^2));b<-sum(v^2*(1-u^2)^4);if(a==0)stop('Biweight degenerado');nextmu<-mu+sum(v*(1-u^2)^2)/a;nextsig<-sqrt(n*b)/abs(a);if(abs(nextmu-mu)<1e-10*max(1,abs(mu))&&abs(nextsig-sigma)<1e-10*max(1,sigma)){mu<-nextmu;sigma<-nextsig;break};mu<-nextmu;sigma<-max(nextsig,.Machine$double.eps)}
   if(it==100)stop('Biweight no converge')
-  T<-if(n==3)47.2 else if(n==4)4.736 else {w<-n-4.358;1.96+.401/sqrt(w)+1.17/w+.0185/w^2}
-  list(mean=mu,sigma=sigma,error95=T*sigma/sqrt(n),iterations=it,uncertaintyMethod=if(tuning==9)'Ludwig empirical Monte Carlo calibration' else 'Legacy calibration applied at tuning=6; approximate')
+  T<-if(n<=3)47.2 else if(n==4)4.736 else {w<-n-4.358;1.96+.401/sqrt(w)+1.17/w+.0185/w^2}
+  list(mean=mu,sigma=sigma,error95=T*sigma/sqrt(n),iterations=it,uncertaintyMethod=if(tuning==9)'Ludwig empirical Monte Carlo calibration' else 'Original empirical calibration also applied at tuning=6')
 }
 robust<-function(X,method='theil',trials=1000){
   estimate<-function(P){n<-nrow(P);if(length(unique(P[,1]))<2)stop('No hay X distintos');sl<-ints<-numeric();if(method=='siegel'){for(i in 1:n){j<-which(P[,1]!=P[i,1]);if(length(j)){b<-(P[j,2]-P[i,2])/(P[j,1]-P[i,1]);sl<-c(sl,median(b));ints<-c(ints,P[i,2]-median(b)*P[i,1])}}}else{for(i in 1:(n-1))for(j in (i+1):n)if(P[i,1]!=P[j,1]){b<-(P[j,2]-P[i,2])/(P[j,1]-P[i,1]);sl<-c(sl,b);ints<-c(ints,P[i,2]-b*P[i,1])}};c(intercept=median(ints),slope=median(sl))}

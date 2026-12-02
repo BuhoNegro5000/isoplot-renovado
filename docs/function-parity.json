@@ -1,0 +1,1162 @@
+{
+  "target": "Isoplot 3.75: manual and public worksheet API",
+  "worksheetFunctions": [
+    {
+      "name": "AgePb76",
+      "signature": "AgePb76(ByVal Pb76rad, Optional ByVal t2)",
+      "source": "Pub.bas",
+      "methodId": "utility-AgePb76",
+      "status": "executable"
+    },
+    {
+      "name": "AgeErPb76",
+      "signature": "AgeErPb76(ByVal Pb76rad, ByVal Pb76er, Optional t2 = 0, Optional WithLambdaErrs = False, _",
+      "source": "Pub.bas",
+      "methodId": "utility-AgeErPb76",
+      "status": "executable"
+    },
+    {
+      "name": "AgePb6U8",
+      "signature": "AgePb6U8(ByVal Pb6U8) ' 206Pb/238U age",
+      "source": "Pub.bas",
+      "methodId": "utility-AgePb6U8",
+      "status": "executable"
+    },
+    {
+      "name": "AgePb7U5",
+      "signature": "AgePb7U5(ByVal Pb7U5)  '207Pb/235U age",
+      "source": "Pub.bas",
+      "methodId": "utility-AgePb7U5",
+      "status": "executable"
+    },
+    {
+      "name": "AgePb8Th2",
+      "signature": "AgePb8Th2(Pb208Th232)  '208Pb/232Th age",
+      "source": "Pub.bas",
+      "methodId": "utility-AgePb8Th2",
+      "status": "executable"
+    },
+    {
+      "name": "Age4corr",
+      "signature": "Age4corr(TotPb6U8, TotPb64, CommonPb64)",
+      "source": "Pub.bas",
+      "methodId": "utility-Age4corr",
+      "status": "executable"
+    },
+    {
+      "name": "AgeEr4Corr",
+      "signature": "AgeEr4Corr(TotPb6U8, TotPb6U8err, _",
+      "source": "Pub.bas",
+      "methodId": "utility-AgeEr4Corr",
+      "status": "executable"
+    },
+    {
+      "name": "Age7corr",
+      "signature": "Age7corr(TotPb6U8, TotPb76, Comm76)",
+      "source": "Pub.bas",
+      "methodId": "utility-Age7corr",
+      "status": "executable"
+    },
+    {
+      "name": "AgeEr7Corr",
+      "signature": "AgeEr7Corr(Age, TotPb6U8, TotPb6U8err, _",
+      "source": "Pub.bas",
+      "methodId": "utility-AgeEr7Corr",
+      "status": "executable"
+    },
+    {
+      "name": "Age8Corr",
+      "signature": "Age8Corr(TotPb6U8, TotPb8Th2, Th2U8, CommPb68)",
+      "source": "Pub.bas",
+      "methodId": "utility-Age8Corr",
+      "status": "executable"
+    },
+    {
+      "name": "AgeEr8Corr",
+      "signature": "AgeEr8Corr(T, TotPb6U8, TotPb6U8err, TotPb8Th2, TotPb8Th2err, _",
+      "source": "Pub.bas",
+      "methodId": "utility-AgeEr8Corr",
+      "status": "executable"
+    },
+    {
+      "name": "ChiSquare",
+      "signature": "ChiSquare(ByVal MSWD, ByVal DegFree&)",
+      "source": "Pub.bas",
+      "methodId": "utility-ChiSquare",
+      "status": "executable"
+    },
+    {
+      "name": "Drnd",
+      "signature": "Drnd(ByVal Number#, ByVal Sigfigs%)       ' Return Number rounded to SigFigs",
+      "source": "Pub.bas",
+      "methodId": "utility-Drnd",
+      "status": "executable"
+    },
+    {
+      "name": "StudentsT",
+      "signature": "StudentsT(ByVal DegFree, Optional ConfLimit = 95) ' ConfLimit in percent",
+      "source": "Pub.bas",
+      "methodId": "utility-StudentsT",
+      "status": "executable"
+    },
+    {
+      "name": "WtdAv",
+      "signature": "WtdAv(ValuesAndErrors, Optional PercentOut = False, Optional PercentIn = False, _",
+      "source": "Pub.bas",
+      "methodId": "utility-WtdAv",
+      "status": "executable"
+    },
+    {
+      "name": "SingleStagePbR",
+      "signature": "SingleStagePbR(Age, WhichRatio%)",
+      "source": "Pub.bas",
+      "methodId": "utility-SingleStagePbR",
+      "status": "executable"
+    },
+    {
+      "name": "SingleStagePbT",
+      "signature": "SingleStagePbT(Pb206Pb204, Pb207Pb204)",
+      "source": "Pub.bas",
+      "methodId": "utility-SingleStagePbT",
+      "status": "executable"
+    },
+    {
+      "name": "SingleStagePbMu",
+      "signature": "SingleStagePbMu(Pb206Pb204, Pb207Pb204)",
+      "source": "Pub.bas",
+      "methodId": "utility-SingleStagePbMu",
+      "status": "executable"
+    },
+    {
+      "name": "U234age",
+      "signature": "U234age(U234238ar#, InitialAR#) 'Returns 234U/238U age in kyr",
+      "source": "Pub.bas",
+      "methodId": "utility-U234age",
+      "status": "executable"
+    },
+    {
+      "name": "U234ageAndErr",
+      "signature": "U234ageAndErr(U234238ar#, U234err#, _",
+      "source": "Pub.bas",
+      "methodId": "utility-U234ageAndErr",
+      "status": "executable"
+    },
+    {
+      "name": "Biweight",
+      "signature": "Biweight(NumRange, Optional Tuning = 9) ' Tukey's biweight",
+      "source": "Pub.bas",
+      "methodId": "utility-Biweight",
+      "status": "executable"
+    },
+    {
+      "name": "CorrThU",
+      "signature": "CorrThU(Detritus As Object, Sample As Object, _",
+      "source": "Pub.bas",
+      "methodId": "utility-CorrThU",
+      "status": "executable"
+    },
+    {
+      "name": "ModelAge",
+      "signature": "ModelAge(RockParent, RockRad, Optional Mtype = 2, Optional Depleted = False, _",
+      "source": "Pub.bas",
+      "methodId": "utility-ModelAge",
+      "status": "executable"
+    },
+    {
+      "name": "ConcordiaTW",
+      "signature": "ConcordiaTW(U8Pb6, U8Pb6err, Pb76, Pb76err, Optional ErrCorrel, _",
+      "source": "Pub.bas",
+      "methodId": "utility-ConcordiaTW",
+      "status": "executable"
+    },
+    {
+      "name": "Concordia",
+      "signature": "Concordia(Pb7U5, Pb7U5err, Pb6U8, Pb6U8err, ErrCorrel, _",
+      "source": "Pub.bas",
+      "methodId": "utility-Concordia",
+      "status": "executable"
+    },
+    {
+      "name": "xyWtdAv",
+      "signature": "xyWtdAv(XYrange As Object, Optional PercentErrs = False, Optional SigmaLevel = 1)",
+      "source": "Pub.bas",
+      "methodId": "utility-xyWtdAv",
+      "status": "executable"
+    },
+    {
+      "name": "Gaussian",
+      "signature": "Gaussian(ByVal Mean#, ByVal Sigma#, Optional PercentErr = False)",
+      "source": "Pub.bas",
+      "methodId": "utility-Gaussian",
+      "status": "executable"
+    },
+    {
+      "name": "GaussCorr",
+      "signature": "GaussCorr(X, sigmaX, y, SigmaY, RhoXY)",
+      "source": "Pub.bas",
+      "methodId": "utility-GaussCorr",
+      "status": "executable"
+    },
+    {
+      "name": "InitU234U238",
+      "signature": "InitU234U238(AgeKyr, U234238ar)",
+      "source": "Pub.bas",
+      "methodId": "utility-InitU234U238",
+      "status": "executable"
+    },
+    {
+      "name": "Th230age",
+      "signature": "Th230age(Th230U238ar#, U234238ar#)",
+      "source": "Pub.bas",
+      "methodId": "utility-Th230Age",
+      "status": "executable"
+    },
+    {
+      "name": "Th230AgeAndInitial",
+      "signature": "Th230AgeAndInitial(Th230U238#, Th230Err#, _",
+      "source": "Pub.bas",
+      "methodId": "utility-Th230AgeAndInitial",
+      "status": "executable"
+    },
+    {
+      "name": "Th230U238ar",
+      "signature": "Th230U238ar(ByVal AgeKyr, ByVal InitU234U238ar)",
+      "source": "Pub.bas",
+      "methodId": "utility-Th230U238ar",
+      "status": "executable"
+    },
+    {
+      "name": "U234U238ar",
+      "signature": "U234U238ar(ByVal AgeKyr, ByVal InitU234U238ar)",
+      "source": "Pub.bas",
+      "methodId": "utility-U234U238ar",
+      "status": "executable"
+    },
+    {
+      "name": "ConvertConc",
+      "signature": "ConvertConc(InputRange, Optional TeraWassIn = False, Optional PercentErrs = False)",
+      "source": "Pub.bas",
+      "methodId": "utility-ConvertConc",
+      "status": "executable"
+    },
+    {
+      "name": "AlphaMS",
+      "signature": "AlphaMS(Ratios, Optional PercentErrs = True)",
+      "source": "Pub.bas",
+      "methodId": "utility-AlphaMS",
+      "status": "executable"
+    },
+    {
+      "name": "Mad",
+      "signature": "Mad(v As Variant) ' Return the median absolute deviation from the median",
+      "source": "Pub.bas",
+      "methodId": "utility-MAD",
+      "status": "executable"
+    },
+    {
+      "name": "Lambda",
+      "signature": "Lambda(NuclideMass%)",
+      "source": "Pub.bas",
+      "methodId": "utility-Lambda",
+      "status": "executable"
+    },
+    {
+      "name": "HalfLife",
+      "signature": "HalfLife(NuclideMass%, Optional InMyr)",
+      "source": "Pub.bas",
+      "methodId": "utility-HalfLife",
+      "status": "executable"
+    },
+    {
+      "name": "La147",
+      "signature": "La147#()",
+      "source": "Pub.bas",
+      "methodId": "utility-La147",
+      "status": "executable"
+    },
+    {
+      "name": "La230",
+      "signature": "La230#()",
+      "source": "Pub.bas",
+      "methodId": "utility-La230",
+      "status": "executable"
+    },
+    {
+      "name": "La232",
+      "signature": "La232#()",
+      "source": "Pub.bas",
+      "methodId": "utility-La232",
+      "status": "executable"
+    },
+    {
+      "name": "La234",
+      "signature": "La234#()",
+      "source": "Pub.bas",
+      "methodId": "utility-La234",
+      "status": "executable"
+    },
+    {
+      "name": "La235",
+      "signature": "La235#()",
+      "source": "Pub.bas",
+      "methodId": "utility-La235",
+      "status": "executable"
+    },
+    {
+      "name": "La238",
+      "signature": "La238#()",
+      "source": "Pub.bas",
+      "methodId": "utility-La238",
+      "status": "executable"
+    },
+    {
+      "name": "La87",
+      "signature": "La87#()",
+      "source": "Pub.bas",
+      "methodId": "utility-La87",
+      "status": "executable"
+    },
+    {
+      "name": "U238235",
+      "signature": "U238235#()",
+      "source": "Pub.bas",
+      "methodId": "utility-U238235",
+      "status": "executable"
+    },
+    {
+      "name": "Pb76",
+      "signature": "Pb76(AgeMa) ' Return radiogenic 207Pb/206Pb (secular equilbrium)",
+      "source": "Pub.bas",
+      "methodId": "utility-Pb76",
+      "status": "executable"
+    },
+    {
+      "name": "YorkSlope",
+      "signature": "YorkSlope(xyValuesAndErrs As Range, Optional PercentErrors, Optional SigmaLevel)",
+      "source": "Pub.bas",
+      "methodId": "utility-YorkSlope",
+      "status": "executable"
+    },
+    {
+      "name": "YorkInter",
+      "signature": "YorkInter(xyValuesAndErrs As Range, Optional PercentErrors, Optional SigmaLevel)",
+      "source": "Pub.bas",
+      "methodId": "utility-YorkInter",
+      "status": "executable"
+    },
+    {
+      "name": "YorkMSWD",
+      "signature": "YorkMSWD(xyValuesAndErrs As Range, Optional PercentErrors, Optional SigmaLevel)",
+      "source": "Pub.bas",
+      "methodId": "utility-YorkMSWD",
+      "status": "executable"
+    },
+    {
+      "name": "YorkProb",
+      "signature": "YorkProb(xyValuesAndErrs As Range, Optional PercentErrors, Optional SigmaLevel)",
+      "source": "Pub.bas",
+      "methodId": "utility-YorkProb",
+      "status": "executable"
+    },
+    {
+      "name": "YorkSlopeErr95",
+      "signature": "YorkSlopeErr95(xyValuesAndErrs As Range, Optional PercentErrors, Optional SigmaLevel)",
+      "source": "Pub.bas",
+      "methodId": "utility-YorkSlopeErr95",
+      "status": "executable"
+    },
+    {
+      "name": "YorkInterErr95",
+      "signature": "YorkInterErr95(xyValuesAndErrs As Range, Optional PercentErrors, Optional SigmaLevel)",
+      "source": "Pub.bas",
+      "methodId": "utility-YorkInterErr95",
+      "status": "executable"
+    },
+    {
+      "name": "iMedian",
+      "signature": "iMedian(ByVal v As Variant, Optional Sorted As Boolean = False) As Double",
+      "source": "Pub.bas",
+      "methodId": "utility-iMedian",
+      "status": "executable"
+    },
+    {
+      "name": "AgeSingleDiscordantPt",
+      "signature": "AgeSingleDiscordantPt(RangeIn As Range, LowerInterceptAge, _",
+      "source": "Pub.bas",
+      "methodId": "utility-AgeSingleDiscordantPt",
+      "status": "executable"
+    }
+  ],
+  "manualEntries": [
+    {
+      "name": "Isócrona Rb-Sr",
+      "pages": "16,22-25",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "iso-rb-sr"
+      ]
+    },
+    {
+      "name": "Isócrona Sm-Nd",
+      "pages": "16,22-25",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "iso-sm-nd"
+      ]
+    },
+    {
+      "name": "Isócrona Re-Os",
+      "pages": "16,22-25",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "iso-re-os"
+      ]
+    },
+    {
+      "name": "Isócrona Lu-Hf",
+      "pages": "16,22-25",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "iso-lu-hf"
+      ]
+    },
+    {
+      "name": "Isócrona K-Ca",
+      "pages": "16",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "iso-k-ca"
+      ]
+    },
+    {
+      "name": "Isócrona Ar-Ar normal e inversa",
+      "pages": "16",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "iso-arar"
+      ]
+    },
+    {
+      "name": "Isócrona 207Pb-206Pb normal e inversa",
+      "pages": "16",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "iso-pb-pb"
+      ]
+    },
+    {
+      "name": "Isócrona 208Pb-206Pb normal e inversa",
+      "pages": "16",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "pb208-pb206"
+      ]
+    },
+    {
+      "name": "Isócrona 238U-206Pb normal e inversa",
+      "pages": "16",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "iso-u238"
+      ]
+    },
+    {
+      "name": "Isócrona 235U-207Pb normal e inversa",
+      "pages": "16",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "iso-u235"
+      ]
+    },
+    {
+      "name": "Isócrona 232Th-208Pb normal e inversa",
+      "pages": "16",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "iso-th-pb"
+      ]
+    },
+    {
+      "name": "York modelo 1",
+      "pages": "22-25",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "regression"
+      ]
+    },
+    {
+      "name": "Regresión modelo 2",
+      "pages": "22-25",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "regression"
+      ]
+    },
+    {
+      "name": "Regresión modelo 3",
+      "pages": "22-25",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "regression"
+      ]
+    },
+    {
+      "name": "Regresión robusta Theil",
+      "pages": "22-25",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "theil"
+      ]
+    },
+    {
+      "name": "Regresión robusta Siegel y bootstrap",
+      "pages": "22-25",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "siegel"
+      ]
+    },
+    {
+      "name": "Residuos de regresión",
+      "pages": "22-25",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "regression-residuals"
+      ]
+    },
+    {
+      "name": "Concordia Wetherill",
+      "pages": "26-29",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "concordia-age"
+      ]
+    },
+    {
+      "name": "Concordia Tera-Wasserburg",
+      "pages": "26-29",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "concordia-age"
+      ]
+    },
+    {
+      "name": "Interceptos concordia y errores asimétricos",
+      "pages": "27-29",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "discordia"
+      ]
+    },
+    {
+      "name": "Edad Concordia",
+      "pages": "30-32",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "concordia-age"
+      ]
+    },
+    {
+      "name": "Concordia 3D planar",
+      "pages": "32-33",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "plane-concordia"
+      ]
+    },
+    {
+      "name": "Isócrona 3D Total Pb/U",
+      "pages": "33-34",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "total-pbu"
+      ]
+    },
+    {
+      "name": "Errores Monte Carlo y de constantes",
+      "pages": "28-32",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "mc-concordia"
+      ]
+    },
+    {
+      "name": "Curvas de crecimiento Pb común",
+      "pages": "37",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "growth-pb"
+      ]
+    },
+    {
+      "name": "Isócronas Th-U 3D con 234U variable",
+      "pages": "38-40",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "thu-isochron"
+      ]
+    },
+    {
+      "name": "Isócronas Th-U 2D en equilibrio",
+      "pages": "41",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "thu-isochron"
+      ]
+    },
+    {
+      "name": "Edad Th-U individual y curvas de evolución",
+      "pages": "38-41",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "thu-individual"
+      ]
+    },
+    {
+      "name": "Corrección detrítica y conversiones Osmond/Rosholt",
+      "pages": "59",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-CorrThU",
+        "utility-AlphaMS"
+      ]
+    },
+    {
+      "name": "Media ponderada y dispersión externa",
+      "pages": "42-43,61",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "weighted-mean"
+      ]
+    },
+    {
+      "name": "Biweight de Tukey y mediana robusta",
+      "pages": "43,60,67",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "biweight",
+        "median"
+      ]
+    },
+    {
+      "name": "Media X-Y correlacionada",
+      "pages": "61",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "xy-mean"
+      ]
+    },
+    {
+      "name": "Espectro Ar-Ar y meseta automática/manual",
+      "pages": "43-44",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "plateau-classic",
+        "arar-spectrum"
+      ]
+    },
+    {
+      "name": "Ar-Ar PlateauChron",
+      "pages": "44-46",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "plateauchron"
+      ]
+    },
+    {
+      "name": "Densidad gaussiana acumulada e histograma",
+      "pages": "47",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "density"
+      ]
+    },
+    {
+      "name": "Probabilidad linealizada",
+      "pages": "48",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "probability"
+      ]
+    },
+    {
+      "name": "Curva algebraica o paramétrica",
+      "pages": "49",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "algebraic-curve"
+      ]
+    },
+    {
+      "name": "Edades estratigráficamente restringidas",
+      "pages": "50-51",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "strata"
+      ]
+    },
+    {
+      "name": "Restricción estratigráfica U-series",
+      "pages": "51",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "strata-u"
+      ]
+    },
+    {
+      "name": "Mezclas Sambridge-Compston",
+      "pages": "52",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "mixtures"
+      ]
+    },
+    {
+      "name": "TuffZirc",
+      "pages": "35-36",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "tuffzirc"
+      ]
+    },
+    {
+      "name": "Youngest Detrital Zircon",
+      "pages": "53",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "youngest"
+      ]
+    },
+    {
+      "name": "Utilidad Age7corr",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-Age7corr"
+      ]
+    },
+    {
+      "name": "Utilidad Age8Corr",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-Age8Corr"
+      ]
+    },
+    {
+      "name": "Utilidad AgeEr7Corr",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-AgeEr7Corr"
+      ]
+    },
+    {
+      "name": "Utilidad AgeEr8Corr",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-AgeEr8Corr"
+      ]
+    },
+    {
+      "name": "Utilidad AgeErPb76",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-AgeErPb76"
+      ]
+    },
+    {
+      "name": "Utilidad AgePb6U8",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-AgePb6U8"
+      ]
+    },
+    {
+      "name": "Utilidad AgePb76",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-AgePb76"
+      ]
+    },
+    {
+      "name": "Utilidad AgePb7U5",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-AgePb7U5"
+      ]
+    },
+    {
+      "name": "Utilidad AgePb8Th2",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-AgePb8Th2"
+      ]
+    },
+    {
+      "name": "Utilidad Concordia",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-Concordia"
+      ]
+    },
+    {
+      "name": "Utilidad ConcordiaTW",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-ConcordiaTW"
+      ]
+    },
+    {
+      "name": "Utilidad ConvertConc",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-ConvertConc"
+      ]
+    },
+    {
+      "name": "Utilidad DisEq68age",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-DisEq68age"
+      ]
+    },
+    {
+      "name": "Utilidad DisEq68ratio",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-DisEq68ratio"
+      ]
+    },
+    {
+      "name": "Utilidad DisEq75age",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-DisEq75age"
+      ]
+    },
+    {
+      "name": "Utilidad DisEq75ratio",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-DisEq75ratio"
+      ]
+    },
+    {
+      "name": "Utilidad DisEq76ratio",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-DisEq76ratio"
+      ]
+    },
+    {
+      "name": "Utilidad DisEqPbPbAge",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-DisEqPbPbAge"
+      ]
+    },
+    {
+      "name": "Utilidad La232",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-La232"
+      ]
+    },
+    {
+      "name": "Utilidad La235",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-La235"
+      ]
+    },
+    {
+      "name": "Utilidad La238",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-La238"
+      ]
+    },
+    {
+      "name": "Utilidad Pb76",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-Pb76"
+      ]
+    },
+    {
+      "name": "Utilidad SingleStagePbMu",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-SingleStagePbMu"
+      ]
+    },
+    {
+      "name": "Utilidad SingleStagePbR",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-SingleStagePbR"
+      ]
+    },
+    {
+      "name": "Utilidad SingleStagePbT",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-SingleStagePbT"
+      ]
+    },
+    {
+      "name": "Utilidad U238U235",
+      "pages": "56-58",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-U238U235"
+      ]
+    },
+    {
+      "name": "Utilidad AlphaMS",
+      "pages": "59",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-AlphaMS"
+      ]
+    },
+    {
+      "name": "Utilidad CorrThU",
+      "pages": "59",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-CorrThU"
+      ]
+    },
+    {
+      "name": "Utilidad InitU234U238",
+      "pages": "59",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-InitU234U238"
+      ]
+    },
+    {
+      "name": "Utilidad Th230238ar",
+      "pages": "59",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-Th230238ar"
+      ]
+    },
+    {
+      "name": "Utilidad Th230Age",
+      "pages": "59",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-Th230Age"
+      ]
+    },
+    {
+      "name": "Utilidad Th230AgeAndInitial",
+      "pages": "59",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-Th230AgeAndInitial"
+      ]
+    },
+    {
+      "name": "Utilidad U234age",
+      "pages": "59",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-U234age"
+      ]
+    },
+    {
+      "name": "Utilidad U234U238ar",
+      "pages": "59",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-U234U238ar"
+      ]
+    },
+    {
+      "name": "Utilidad Lambda",
+      "pages": "60",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-Lambda"
+      ]
+    },
+    {
+      "name": "Utilidad HalfLife",
+      "pages": "60",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-HalfLife"
+      ]
+    },
+    {
+      "name": "Utilidad ModelAge",
+      "pages": "60",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-ModelAge"
+      ]
+    },
+    {
+      "name": "Utilidad Biweight",
+      "pages": "60",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-Biweight"
+      ]
+    },
+    {
+      "name": "Utilidad ChiSquare",
+      "pages": "60",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-ChiSquare"
+      ]
+    },
+    {
+      "name": "Utilidad GaussCorr",
+      "pages": "60",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-GaussCorr"
+      ]
+    },
+    {
+      "name": "Utilidad Gaussian",
+      "pages": "60",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-Gaussian"
+      ]
+    },
+    {
+      "name": "Utilidad MAD",
+      "pages": "60",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-MAD"
+      ]
+    },
+    {
+      "name": "Utilidad StudentsT",
+      "pages": "60",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-StudentsT"
+      ]
+    },
+    {
+      "name": "Utilidad WtdAv",
+      "pages": "61-62",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-WtdAv"
+      ]
+    },
+    {
+      "name": "Utilidad xyWtdAv",
+      "pages": "61-62",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-xyWtdAv"
+      ]
+    },
+    {
+      "name": "Utilidad YorkSlope",
+      "pages": "61-62",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-YorkSlope"
+      ]
+    },
+    {
+      "name": "Utilidad YorkSloperErr95",
+      "pages": "61-62",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-YorkSloperErr95"
+      ]
+    },
+    {
+      "name": "Utilidad YorkInter",
+      "pages": "61-62",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-YorkInter"
+      ]
+    },
+    {
+      "name": "Utilidad YorkInterErr95",
+      "pages": "61-62",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-YorkInterErr95"
+      ]
+    },
+    {
+      "name": "Utilidad YorkMSWD",
+      "pages": "61-62",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-YorkMSWD"
+      ]
+    },
+    {
+      "name": "Utilidad YorkProb",
+      "pages": "61-62",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-YorkProb"
+      ]
+    },
+    {
+      "name": "Utilidad Drnd",
+      "pages": "61-62",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-Drnd"
+      ]
+    },
+    {
+      "name": "Utilidad Ernd",
+      "pages": "61-62",
+      "status": "Ejecutable; consultar las convenciones explícitas del laboratorio",
+      "methodIds": [
+        "utility-Ernd"
+      ]
+    }
+  ],
+  "counts": {
+    "worksheetFunctions": 55,
+    "manualEntries": 95,
+    "executableEntries": 108,
+    "unmappedWorksheetFunctions": 0
+  },
+  "interpretation": "Availability map. Numerical test evidence is recorded separately; this is not a claim of universal numerical equivalence or independent certification."
+}

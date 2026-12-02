@@ -7,12 +7,12 @@
     "formats": [
       {
         "id": "normal",
-        "label": "Normal: padre/normalizador, error, radiogénico/normalizador, error, rho",
+        "label": "Normal: Rb87Sr86 · Sr87Sr86",
         "columns": [
-          "X",
-          "sX",
-          "Y",
-          "sY",
+          "Rb87Sr86",
+          "sRb87Sr86",
+          "Sr87Sr86",
+          "sSr87Sr86",
           "rhoXY"
         ],
         "errors": [
@@ -26,12 +26,12 @@
       },
       {
         "id": "inverse",
-        "label": "Inversa: razones según IsoplotR formato 2",
+        "label": "Inversa: Rb87Sr87 · Sr86Sr87",
         "columns": [
-          "X",
-          "sX",
-          "Y",
-          "sY",
+          "Rb87Sr87",
+          "sRb87Sr87",
+          "Sr86Sr87",
+          "sSr86Sr87",
           "rhoXY"
         ],
         "errors": [
@@ -87,7 +87,9 @@
         "default": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
   },
   {
     "id": "iso-sm-nd",
@@ -97,12 +99,12 @@
     "formats": [
       {
         "id": "normal",
-        "label": "Normal: padre/normalizador, error, radiogénico/normalizador, error, rho",
+        "label": "Normal: Sm147Nd144 · Nd143Nd144",
         "columns": [
-          "X",
-          "sX",
-          "Y",
-          "sY",
+          "Sm147Nd144",
+          "sSm147Nd144",
+          "Nd143Nd144",
+          "sNd143Nd144",
           "rhoXY"
         ],
         "errors": [
@@ -116,12 +118,12 @@
       },
       {
         "id": "inverse",
-        "label": "Inversa: razones según IsoplotR formato 2",
+        "label": "Inversa: Sm147Nd143 · Nd144Nd143",
         "columns": [
-          "X",
-          "sX",
-          "Y",
-          "sY",
+          "Sm147Nd143",
+          "sSm147Nd143",
+          "Nd144Nd143",
+          "sNd144Nd143",
           "rhoXY"
         ],
         "errors": [
@@ -177,7 +179,9 @@
         "default": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
   },
   {
     "id": "iso-re-os",
@@ -187,12 +191,12 @@
     "formats": [
       {
         "id": "normal",
-        "label": "Normal: padre/normalizador, error, radiogénico/normalizador, error, rho",
+        "label": "Normal: Re187Os188 · Os187Os188",
         "columns": [
-          "X",
-          "sX",
-          "Y",
-          "sY",
+          "Re187Os188",
+          "sRe187Os188",
+          "Os187Os188",
+          "sOs187Os188",
           "rhoXY"
         ],
         "errors": [
@@ -206,12 +210,12 @@
       },
       {
         "id": "inverse",
-        "label": "Inversa: razones según IsoplotR formato 2",
+        "label": "Inversa: Re187Os187 · Os188Os187",
         "columns": [
-          "X",
-          "sX",
-          "Y",
-          "sY",
+          "Re187Os187",
+          "sRe187Os187",
+          "Os188Os187",
+          "sOs188Os187",
           "rhoXY"
         ],
         "errors": [
@@ -267,7 +271,9 @@
         "default": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
   },
   {
     "id": "iso-lu-hf",
@@ -277,12 +283,12 @@
     "formats": [
       {
         "id": "normal",
-        "label": "Normal: padre/normalizador, error, radiogénico/normalizador, error, rho",
+        "label": "Normal: Lu176Hf177 · Hf176Hf177",
         "columns": [
-          "X",
-          "sX",
-          "Y",
-          "sY",
+          "Lu176Hf177",
+          "sLu176Hf177",
+          "Hf176Hf177",
+          "sHf176Hf177",
           "rhoXY"
         ],
         "errors": [
@@ -296,12 +302,12 @@
       },
       {
         "id": "inverse",
-        "label": "Inversa: razones según IsoplotR formato 2",
+        "label": "Inversa: Lu176Hf176 · Hf177Hf176",
         "columns": [
-          "X",
-          "sX",
-          "Y",
-          "sY",
+          "Lu176Hf176",
+          "sLu176Hf176",
+          "Hf177Hf176",
+          "sHf177Hf176",
           "rhoXY"
         ],
         "errors": [
@@ -357,7 +363,9 @@
         "default": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
   },
   {
     "id": "iso-pb-pb",
@@ -367,12 +375,12 @@
     "formats": [
       {
         "id": "normal",
-        "label": "Normal: padre/normalizador, error, radiogénico/normalizador, error, rho",
+        "label": "Normal: Pb206Pb204 · Pb207Pb204",
         "columns": [
-          "X",
-          "sX",
-          "Y",
-          "sY",
+          "Pb206Pb204",
+          "sPb206Pb204",
+          "Pb207Pb204",
+          "sPb207Pb204",
           "rhoXY"
         ],
         "errors": [
@@ -386,12 +394,12 @@
       },
       {
         "id": "inverse",
-        "label": "Inversa: razones según IsoplotR formato 2",
+        "label": "Inversa: Pb204Pb206 · Pb207Pb206",
         "columns": [
-          "X",
-          "sX",
-          "Y",
-          "sY",
+          "Pb204Pb206",
+          "sPb204Pb206",
+          "Pb207Pb206",
+          "sPb207Pb206",
           "rhoXY"
         ],
         "errors": [
@@ -445,9 +453,65 @@
         "label": "Representación inversa",
         "type": "boolean",
         "default": true
+      },
+      {
+        "id": "pbInitial206204",
+        "label": "Pb inicial 206/204",
+        "type": "number",
+        "default": 11.152,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial207204",
+        "label": "Pb inicial 207/204",
+        "type": "number",
+        "default": 12.998,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial208204",
+        "label": "Pb inicial 208/204",
+        "type": "number",
+        "default": 31.23,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbMu",
+        "label": "Mu: 238U/204Pb",
+        "type": "number",
+        "default": 9.74,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbThU",
+        "label": "232Th/238U de la fuente",
+        "type": "number",
+        "default": 3.78,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbStartAge",
+        "label": "Edad inicial del crecimiento (Ma)",
+        "type": "number",
+        "default": 3700,
+        "min": 1e-06,
+        "max": 10000
+      },
+      {
+        "id": "pbGrowth",
+        "label": "Superponer curva de crecimiento Pb común",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
   },
   {
     "id": "iso-th-pb",
@@ -457,12 +521,12 @@
     "formats": [
       {
         "id": "normal",
-        "label": "Normal: padre/normalizador, error, radiogénico/normalizador, error, rho",
+        "label": "Normal: Th232Pb204 · Pb208Pb204",
         "columns": [
-          "X",
-          "sX",
-          "Y",
-          "sY",
+          "Th232Pb204",
+          "sTh232Pb204",
+          "Pb208Pb204",
+          "sPb208Pb204",
           "rhoXY"
         ],
         "errors": [
@@ -476,12 +540,12 @@
       },
       {
         "id": "inverse",
-        "label": "Inversa: razones según IsoplotR formato 2",
+        "label": "Inversa: Th232Pb208 · Pb204Pb208",
         "columns": [
-          "X",
-          "sX",
-          "Y",
-          "sY",
+          "Th232Pb208",
+          "sTh232Pb208",
+          "Pb204Pb208",
+          "sPb204Pb208",
           "rhoXY"
         ],
         "errors": [
@@ -492,6 +556,26 @@
           4
         ],
         "format": 2
+      },
+      {
+        "id": "inverse-classic",
+        "label": "Inversa del manual: 204Pb/208Pb · 232Th/208Pb",
+        "columns": [
+          "Pb204Pb208",
+          "sX",
+          "Th232Pb208",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2,
+        "swapXY": true
       }
     ],
     "minRows": 3,
@@ -537,7 +621,9 @@
         "default": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
   },
   {
     "id": "iso-k-ca",
@@ -547,12 +633,12 @@
     "formats": [
       {
         "id": "normal",
-        "label": "Normal: padre/normalizador, error, radiogénico/normalizador, error, rho",
+        "label": "Normal: K40CaS · Ca40CaS",
         "columns": [
-          "X",
-          "sX",
-          "Y",
-          "sY",
+          "K40CaS",
+          "sK40CaS",
+          "Ca40CaS",
+          "sCa40CaS",
           "rhoXY"
         ],
         "errors": [
@@ -566,12 +652,12 @@
       },
       {
         "id": "inverse",
-        "label": "Inversa: razones según IsoplotR formato 2",
+        "label": "Inversa: K40Ca40 · CaSCa40",
         "columns": [
-          "X",
-          "sX",
-          "Y",
-          "sY",
+          "K40Ca40",
+          "sK40Ca40",
+          "CaSCa40",
+          "sCaSCa40",
           "rhoXY"
         ],
         "errors": [
@@ -625,9 +711,29 @@
         "label": "Representación inversa",
         "type": "boolean",
         "default": true
+      },
+      {
+        "id": "caSister",
+        "label": "Isótopo normalizador de Ca (S)",
+        "type": "choice",
+        "default": "42",
+        "choices": [
+          "42",
+          "44"
+        ]
+      },
+      {
+        "id": "betaElectronRatio",
+        "label": "40K: razón beta / captura electrónica",
+        "type": "number",
+        "default": 8.523809523809524,
+        "min": 0.001,
+        "max": 1000
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
   },
   {
     "id": "iso-arar",
@@ -637,14 +743,13 @@
     "formats": [
       {
         "id": "normal",
-        "label": "normal",
+        "label": "Normal: Ar39Ar36 · Ar40Ar36",
         "columns": [
           "Ar39Ar36",
-          "sX",
+          "sAr39Ar36",
           "Ar40Ar36",
-          "sY",
-          "rho",
-          "Gas39Ar"
+          "sAr40Ar36",
+          "rhoXY"
         ],
         "errors": [
           1,
@@ -657,14 +762,13 @@
       },
       {
         "id": "inverse",
-        "label": "inverse",
+        "label": "Inversa: Ar39Ar40 · Ar36Ar40",
         "columns": [
           "Ar39Ar40",
-          "sX",
+          "sAr39Ar40",
           "Ar36Ar40",
-          "sY",
-          "rho",
-          "Gas39Ar"
+          "sAr36Ar40",
+          "rhoXY"
         ],
         "errors": [
           1,
@@ -737,7 +841,9 @@
         "default": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Ar-Ar",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "concordia-age",
@@ -821,7 +927,9 @@
         "integer": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "U-Pb",
+    "description": "Ajuste con incertidumbres y correlaciones."
   },
   {
     "id": "discordia",
@@ -914,7 +1022,9 @@
         "integer": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "U-Pb",
+    "description": "Ajuste con incertidumbres y correlaciones."
   },
   {
     "id": "total-pbu",
@@ -986,7 +1096,9 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "U-Pb",
+    "description": "Ajuste con incertidumbres y correlaciones."
   },
   {
     "id": "thu-isochron",
@@ -1064,6 +1176,25 @@
           4
         ],
         "format": 4
+      },
+      {
+        "id": "Equilibrio-2D-inverse",
+        "label": "Equilibrio 2D: 238U/232Th · 230Th/232Th",
+        "columns": [
+          "U238Th232",
+          "sX",
+          "Th230Th232",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 3
       }
     ],
     "minRows": 3,
@@ -1103,7 +1234,9 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Series de uranio",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "thu-evolution",
@@ -1217,7 +1350,9 @@
         "default": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Series de uranio",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "thu-individual",
@@ -1325,7 +1460,9 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Series de uranio",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "regression",
@@ -1375,7 +1512,9 @@
         "integer": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "line3d",
@@ -1432,7 +1571,9 @@
         "integer": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "plane3d",
@@ -1480,7 +1621,9 @@
         ]
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "xy-mean",
@@ -1521,7 +1664,9 @@
         ]
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "weighted-mean",
@@ -1566,9 +1711,21 @@
         "label": "Rechazo automático explícito de atípicos",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "weightedMethod",
+        "label": "Estimador de dispersión externa",
+        "type": "choice",
+        "default": "classic",
+        "choices": [
+          "classic",
+          "lognormal"
+        ]
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "median",
@@ -1600,7 +1757,9 @@
         ]
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "biweight",
@@ -1641,7 +1800,9 @@
         "integer": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "theil",
@@ -1690,9 +1851,28 @@
         "min": 100,
         "max": 20000,
         "integer": true
+      },
+      {
+        "id": "verticalPairs",
+        "label": "Pares con X idénticos",
+        "type": "choice",
+        "default": "legacy",
+        "choices": [
+          "legacy",
+          "omit"
+        ]
+      },
+      {
+        "id": "reject",
+        "label": "Rechazo robusto de atípicos",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados.",
+    "maxRows": 360
   },
   {
     "id": "siegel",
@@ -1741,9 +1921,28 @@
         "min": 100,
         "max": 20000,
         "integer": true
+      },
+      {
+        "id": "verticalPairs",
+        "label": "Pares con X idénticos",
+        "type": "choice",
+        "default": "legacy",
+        "choices": [
+          "legacy",
+          "omit"
+        ]
+      },
+      {
+        "id": "reject",
+        "label": "Rechazo robusto de atípicos",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados.",
+    "maxRows": 4095
   },
   {
     "id": "arar-spectrum",
@@ -1844,7 +2043,9 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Ar-Ar",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "plateau-classic",
@@ -1896,9 +2097,47 @@
         "min": 0.001,
         "max": 0.5,
         "integer": false
+      },
+      {
+        "id": "minSteps",
+        "label": "Mínimo de pasos",
+        "type": "number",
+        "default": 3,
+        "min": 3,
+        "max": 1000,
+        "integer": true
+      },
+      {
+        "id": "outerTolerance",
+        "label": "Tolerancia de extremos (sigma)",
+        "type": "number",
+        "default": 1.8,
+        "min": 0.1,
+        "max": 10,
+        "integer": false
+      },
+      {
+        "id": "forcedFirst",
+        "label": "Primer paso manual (0=automático)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 20000,
+        "integer": true
+      },
+      {
+        "id": "forcedLast",
+        "label": "Último paso manual (0=automático)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 20000,
+        "integer": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Ar-Ar",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "spectrum-reference",
@@ -1938,9 +2177,47 @@
         "label": "Dispersión externa",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "minSteps",
+        "label": "Mínimo de pasos",
+        "type": "number",
+        "default": 3,
+        "min": 3,
+        "max": 1000,
+        "integer": true
+      },
+      {
+        "id": "outerTolerance",
+        "label": "Tolerancia de extremos (sigma)",
+        "type": "number",
+        "default": 1.8,
+        "min": 0.1,
+        "max": 10,
+        "integer": false
+      },
+      {
+        "id": "forcedFirst",
+        "label": "Primer paso manual (0=automático)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 20000,
+        "integer": true
+      },
+      {
+        "id": "forcedLast",
+        "label": "Último paso manual (0=automático)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 20000,
+        "integer": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Ar-Ar",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "density",
@@ -1973,9 +2250,17 @@
           "original-3.75",
           "isoplotr-7.2"
         ]
+      },
+      {
+        "id": "cumulative",
+        "label": "Densidad acumulada",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "probability",
@@ -2007,7 +2292,9 @@
         ]
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "mixtures",
@@ -2060,7 +2347,9 @@
         "integer": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "tuffzirc",
@@ -2104,7 +2393,9 @@
         "integer": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "youngest",
@@ -2164,9 +2455,20 @@
         "min": 1,
         "max": 100,
         "integer": true
+      },
+      {
+        "id": "bins",
+        "label": "Intervalos del histograma modal",
+        "type": "number",
+        "default": 100,
+        "min": 2,
+        "max": 1000,
+        "integer": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "strata",
@@ -2217,9 +2519,21 @@
         "min": 100,
         "max": 20000,
         "integer": true
+      },
+      {
+        "id": "sampler",
+        "label": "Muestreo estratigráfico",
+        "type": "choice",
+        "default": "rejection",
+        "choices": [
+          "rejection",
+          "gibbs"
+        ]
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "strata-u",
@@ -2278,7 +2592,9 @@
         "integer": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Series de uranio",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "utility-Age7corr",
@@ -2296,7 +2612,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -2333,8 +2650,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "Age7corr"
+    "reference": "Pub.bas",
+    "utility": "Age7corr",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-Age8Corr",
@@ -2353,7 +2678,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -2390,8 +2716,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "Age8Corr"
+    "reference": "Pub.bas",
+    "utility": "Age8Corr",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-AgeEr7Corr",
@@ -2411,9 +2745,14 @@
           "CommPb76",
           "sCommPb76"
         ],
-        "errors": [],
+        "errors": [
+          2,
+          4,
+          6
+        ],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -2448,10 +2787,48 @@
         "label": "Propagar errores de constantes y calibración",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "AgeEr7Corr"
+    "reference": "Pub.bas",
+    "utility": "AgeEr7Corr",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-AgeEr8Corr",
@@ -2473,9 +2850,15 @@
           "CommPb68",
           "sCommPb68"
         ],
-        "errors": [],
+        "errors": [
+          2,
+          4,
+          6,
+          8
+        ],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -2510,10 +2893,48 @@
         "label": "Propagar errores de constantes y calibración",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "AgeEr8Corr"
+    "reference": "Pub.bas",
+    "utility": "AgeEr8Corr",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-AgeErPb76",
@@ -2528,9 +2949,12 @@
           "Pb76rad",
           "sPb76"
         ],
-        "errors": [],
+        "errors": [
+          1
+        ],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -2565,10 +2989,57 @@
         "label": "Propagar errores de constantes y calibración",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "growthEndAge",
+        "label": "Fin del crecimiento de Pb, t2 (Ma)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 4600,
+        "integer": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "AgeErPb76"
+    "reference": "Pub.bas",
+    "utility": "AgeErPb76",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 2,
+      "outputSigma": 2,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-AgePb6U8",
@@ -2584,7 +3055,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -2621,8 +3093,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "AgePb6U8"
+    "reference": "Pub.bas",
+    "utility": "AgePb6U8",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-AgePb76",
@@ -2638,7 +3118,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -2673,10 +3154,27 @@
         "label": "Propagar errores de constantes y calibración",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "growthEndAge",
+        "label": "Fin del crecimiento de Pb, t2 (Ma)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 4600,
+        "integer": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "AgePb76"
+    "reference": "Pub.bas",
+    "utility": "AgePb76",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-AgePb7U5",
@@ -2692,7 +3190,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -2729,8 +3228,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "AgePb7U5"
+    "reference": "Pub.bas",
+    "utility": "AgePb7U5",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-AgePb8Th2",
@@ -2746,7 +3253,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -2783,8 +3291,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "AgePb8Th2"
+    "reference": "Pub.bas",
+    "utility": "AgePb8Th2",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-Concordia",
@@ -2841,8 +3357,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "Concordia"
+    "reference": "Pub.bas",
+    "utility": "Concordia",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 2,
+      "outputSigma": 2,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-ConcordiaTW",
@@ -2899,8 +3423,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "ConcordiaTW"
+    "reference": "Pub.bas",
+    "utility": "ConcordiaTW",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 2,
+      "outputSigma": 2,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-ConvertConc",
@@ -2920,7 +3452,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -2957,8 +3490,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "ConvertConc"
+    "reference": "Pub.bas",
+    "utility": "ConvertConc",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-DisEq68age",
@@ -2976,7 +3517,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3013,8 +3555,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "DisEq68age"
+    "reference": "Pub.bas",
+    "utility": "DisEq68age",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-DisEq68ratio",
@@ -3032,7 +3582,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3069,8 +3620,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "DisEq68ratio"
+    "reference": "Pub.bas",
+    "utility": "DisEq68ratio",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-DisEq75age",
@@ -3087,7 +3646,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3124,8 +3684,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "DisEq75age"
+    "reference": "Pub.bas",
+    "utility": "DisEq75age",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-DisEq75ratio",
@@ -3142,7 +3710,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3179,8 +3748,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "DisEq75ratio"
+    "reference": "Pub.bas",
+    "utility": "DisEq75ratio",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-DisEq76ratio",
@@ -3199,7 +3776,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3236,8 +3814,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "DisEq76ratio"
+    "reference": "Pub.bas",
+    "utility": "DisEq76ratio",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-DisEqPbPbAge",
@@ -3256,7 +3842,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3293,8 +3880,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "DisEqPbPbAge"
+    "reference": "Pub.bas",
+    "utility": "DisEqPbPbAge",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-La232",
@@ -3310,7 +3905,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3347,8 +3943,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "La232"
+    "reference": "Pub.bas",
+    "utility": "La232",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-La235",
@@ -3364,7 +3968,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3401,8 +4006,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "La235"
+    "reference": "Pub.bas",
+    "utility": "La235",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-La238",
@@ -3418,7 +4031,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3455,8 +4069,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "La238"
+    "reference": "Pub.bas",
+    "utility": "La238",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-Pb76",
@@ -3472,7 +4094,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3509,8 +4132,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "Pb76"
+    "reference": "Pub.bas",
+    "utility": "Pb76",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-SingleStagePbMu",
@@ -3527,7 +4158,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3562,10 +4194,66 @@
         "label": "Propagar errores de constantes y calibración",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "pbInitial206204",
+        "label": "Pb inicial 206/204",
+        "type": "number",
+        "default": 11.152,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial207204",
+        "label": "Pb inicial 207/204",
+        "type": "number",
+        "default": 12.998,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial208204",
+        "label": "Pb inicial 208/204",
+        "type": "number",
+        "default": 31.23,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbMu",
+        "label": "Mu: 238U/204Pb",
+        "type": "number",
+        "default": 9.74,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbThU",
+        "label": "232Th/238U de la fuente",
+        "type": "number",
+        "default": 3.78,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbStartAge",
+        "label": "Edad inicial del crecimiento (Ma)",
+        "type": "number",
+        "default": 3700,
+        "min": 1e-06,
+        "max": 10000
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "SingleStagePbMu"
+    "reference": "Pub.bas",
+    "utility": "SingleStagePbMu",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-SingleStagePbR",
@@ -3582,7 +4270,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3617,10 +4306,66 @@
         "label": "Propagar errores de constantes y calibración",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "pbInitial206204",
+        "label": "Pb inicial 206/204",
+        "type": "number",
+        "default": 11.152,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial207204",
+        "label": "Pb inicial 207/204",
+        "type": "number",
+        "default": 12.998,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial208204",
+        "label": "Pb inicial 208/204",
+        "type": "number",
+        "default": 31.23,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbMu",
+        "label": "Mu: 238U/204Pb",
+        "type": "number",
+        "default": 9.74,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbThU",
+        "label": "232Th/238U de la fuente",
+        "type": "number",
+        "default": 3.78,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbStartAge",
+        "label": "Edad inicial del crecimiento (Ma)",
+        "type": "number",
+        "default": 3700,
+        "min": 1e-06,
+        "max": 10000
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "SingleStagePbR"
+    "reference": "Pub.bas",
+    "utility": "SingleStagePbR",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-SingleStagePbT",
@@ -3637,7 +4382,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3672,10 +4418,66 @@
         "label": "Propagar errores de constantes y calibración",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "pbInitial206204",
+        "label": "Pb inicial 206/204",
+        "type": "number",
+        "default": 11.152,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial207204",
+        "label": "Pb inicial 207/204",
+        "type": "number",
+        "default": 12.998,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial208204",
+        "label": "Pb inicial 208/204",
+        "type": "number",
+        "default": 31.23,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbMu",
+        "label": "Mu: 238U/204Pb",
+        "type": "number",
+        "default": 9.74,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbThU",
+        "label": "232Th/238U de la fuente",
+        "type": "number",
+        "default": 3.78,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbStartAge",
+        "label": "Edad inicial del crecimiento (Ma)",
+        "type": "number",
+        "default": 3700,
+        "min": 1e-06,
+        "max": 10000
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "SingleStagePbT"
+    "reference": "Pub.bas",
+    "utility": "SingleStagePbT",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-U238U235",
@@ -3691,7 +4493,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3728,8 +4531,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "U238U235"
+    "reference": "Pub.bas",
+    "utility": "U238U235",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-AlphaMS",
@@ -3751,9 +4562,18 @@
           "rhoXZ",
           "rhoYZ"
         ],
-        "errors": [],
-        "correlations": [],
-        "format": 1
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3788,10 +4608,48 @@
         "label": "Propagar errores de constantes y calibración",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "AlphaMS"
+    "reference": "Pub.bas",
+    "utility": "AlphaMS",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": true,
+      "percentOutput": true
+    }
   },
   {
     "id": "utility-CorrThU",
@@ -3822,9 +4680,17 @@
           "srhoXZ",
           "srhoYZ"
         ],
-        "errors": [],
+        "errors": [
+          1,
+          3,
+          5,
+          10,
+          12,
+          14
+        ],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3859,10 +4725,48 @@
         "label": "Propagar errores de constantes y calibración",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "CorrThU"
+    "reference": "Pub.bas",
+    "utility": "CorrThU",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-InitU234U238",
@@ -3879,7 +4783,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3916,8 +4821,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "InitU234U238"
+    "reference": "Pub.bas",
+    "utility": "InitU234U238",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-Th230238ar",
@@ -3934,7 +4847,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -3971,8 +4885,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "Th230238ar"
+    "reference": "Pub.bas",
+    "utility": "Th230238ar",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-Th230Age",
@@ -3989,7 +4911,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -4026,8 +4949,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "Th230Age"
+    "reference": "Pub.bas",
+    "utility": "Th230Age",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-Th230AgeAndInitial",
@@ -4045,9 +4976,15 @@
           "sU234U238",
           "rho"
         ],
-        "errors": [],
-        "correlations": [],
-        "format": 1
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -4082,10 +5019,48 @@
         "label": "Propagar errores de constantes y calibración",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "Th230AgeAndInitial"
+    "reference": "Pub.bas",
+    "utility": "Th230AgeAndInitial",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 2,
+      "outputSigma": 2,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-U234age",
@@ -4102,7 +5077,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -4139,8 +5115,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "U234age"
+    "reference": "Pub.bas",
+    "utility": "U234age",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-U234U238ar",
@@ -4157,7 +5141,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -4194,8 +5179,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "U234U238ar"
+    "reference": "Pub.bas",
+    "utility": "U234U238ar",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-Lambda",
@@ -4211,7 +5204,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -4248,8 +5242,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "Lambda"
+    "reference": "Pub.bas",
+    "utility": "Lambda",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-HalfLife",
@@ -4265,7 +5267,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -4300,10 +5303,24 @@
         "label": "Propagar errores de constantes y calibración",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "inMyr",
+        "label": "Semivida en Ma",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "HalfLife"
+    "reference": "Pub.bas",
+    "utility": "HalfLife",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-ModelAge",
@@ -4323,7 +5340,20 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
+      },
+      {
+        "id": "stored-source",
+        "label": "Fuente y lambda guardadas en el original",
+        "columns": [
+          "RockParent",
+          "RockRad"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 2,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -4358,10 +5388,42 @@
         "label": "Propagar errores de constantes y calibración",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "depleted",
+        "label": "Manto empobrecido Sm-Nd (DePaolo)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "decayLambda",
+        "label": "Lambda alternativa (año⁻¹; 0 usa perfil)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1,
+        "integer": false
+      },
+      {
+        "id": "modelSystem",
+        "label": "Mtype: 1 Rb-Sr, 2 Sm-Nd, 3 Re-Os, 4 Lu-Hf",
+        "type": "number",
+        "default": 2,
+        "min": 1,
+        "max": 4,
+        "integer": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "ModelAge"
+    "reference": "Pub.bas",
+    "utility": "ModelAge",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-Biweight",
@@ -4377,10 +5439,11 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
-    "minRows": 3,
+    "minRows": 2,
     "options": [
       {
         "id": "constantProfile",
@@ -4412,10 +5475,27 @@
         "label": "Propagar errores de constantes y calibración",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "tuning",
+        "label": "Constante de Tukey (6 o 9)",
+        "type": "number",
+        "default": 9,
+        "min": 6,
+        "max": 9,
+        "integer": true
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "Biweight"
+    "reference": "Pub.bas",
+    "utility": "Biweight",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-ChiSquare",
@@ -4432,7 +5512,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -4469,8 +5550,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "ChiSquare"
+    "reference": "Pub.bas",
+    "utility": "ChiSquare",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-GaussCorr",
@@ -4488,9 +5577,15 @@
           "SigmaY",
           "RhoXY"
         ],
-        "errors": [],
-        "correlations": [],
-        "format": 1
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -4525,10 +5620,48 @@
         "label": "Propagar errores de constantes y calibración",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "GaussCorr"
+    "reference": "Pub.bas",
+    "utility": "GaussCorr",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-Gaussian",
@@ -4543,9 +5676,12 @@
           "Mean",
           "Sigma"
         ],
-        "errors": [],
+        "errors": [
+          1
+        ],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -4580,10 +5716,48 @@
         "label": "Propagar errores de constantes y calibración",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "Gaussian"
+    "reference": "Pub.bas",
+    "utility": "Gaussian",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-MAD",
@@ -4599,61 +5773,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
-      }
-    ],
-    "minRows": 3,
-    "options": [
-      {
-        "id": "constantProfile",
-        "label": "Perfil de constantes",
-        "type": "choice",
-        "default": "original-3.75",
-        "choices": [
-          "original-3.75",
-          "isoplotr-7.2"
-        ]
-      },
-      {
-        "id": "seed",
-        "label": "Semilla reproducible",
-        "type": "number",
-        "default": 1729,
-        "min": 1,
-        "max": 2147483647,
-        "integer": true
-      },
-      {
-        "id": "inverse",
-        "label": "Conversión inversa (si corresponde)",
-        "type": "boolean",
-        "default": false
-      },
-      {
-        "id": "external",
-        "label": "Propagar errores de constantes y calibración",
-        "type": "boolean",
-        "default": false
-      }
-    ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "MAD"
-  },
-  {
-    "id": "utility-StudentsT",
-    "label": "Utilidad StudentsT",
-    "worker": "legacy-utility",
-    "system": "matrix",
-    "formats": [
-      {
-        "id": "StudentsT",
-        "label": "StudentsT",
-        "columns": [
-          "DegFree"
-        ],
-        "errors": [],
-        "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -4690,8 +5811,88 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "StudentsT"
+    "reference": "Pub.bas",
+    "utility": "MAD",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-StudentsT",
+    "label": "Utilidad StudentsT",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "StudentsT",
+        "label": "StudentsT",
+        "columns": [
+          "DegFree"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "confidence",
+        "label": "Confianza (%)",
+        "type": "number",
+        "default": 95,
+        "min": 50,
+        "max": 99.99,
+        "integer": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "StudentsT",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-WtdAv",
@@ -4743,10 +5944,40 @@
         "label": "Propagar errores de constantes y calibración",
         "type": "boolean",
         "default": false
+      },
+      {
+        "id": "reject",
+        "label": "Permitir exclusión estadística",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "externalScatter",
+        "label": "Dispersión externa constante",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "weightedMethod",
+        "label": "Estimador de dispersión externa",
+        "type": "choice",
+        "default": "classic",
+        "choices": [
+          "classic",
+          "lognormal"
+        ]
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "WtdAv"
+    "reference": "Pub.bas",
+    "utility": "WtdAv",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 2,
+      "outputSigma": 2,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-xyWtdAv",
@@ -4803,8 +6034,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "xyWtdAv"
+    "reference": "Pub.bas",
+    "utility": "xyWtdAv",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 2,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-YorkSlope",
@@ -4861,8 +6100,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "YorkSlope"
+    "reference": "Pub.bas",
+    "utility": "YorkSlope",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-YorkSloperErr95",
@@ -4919,8 +6166,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "YorkSloperErr95"
+    "reference": "Pub.bas",
+    "utility": "YorkSloperErr95",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-YorkInter",
@@ -4977,8 +6232,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "YorkInter"
+    "reference": "Pub.bas",
+    "utility": "YorkInter",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-YorkInterErr95",
@@ -5035,8 +6298,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "YorkInterErr95"
+    "reference": "Pub.bas",
+    "utility": "YorkInterErr95",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-YorkMSWD",
@@ -5093,8 +6364,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "YorkMSWD"
+    "reference": "Pub.bas",
+    "utility": "YorkMSWD",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-YorkProb",
@@ -5151,8 +6430,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "YorkProb"
+    "reference": "Pub.bas",
+    "utility": "YorkProb",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-Drnd",
@@ -5169,7 +6456,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -5206,8 +6494,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "Drnd"
+    "reference": "Pub.bas",
+    "utility": "Drnd",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "utility-Ernd",
@@ -5224,7 +6520,8 @@
         ],
         "errors": [],
         "correlations": [],
-        "format": 1
+        "format": 1,
+        "allowZeroErrors": true
       }
     ],
     "minRows": 1,
@@ -5261,8 +6558,16 @@
         "default": false
       }
     ],
-    "reference": "Ludwig 2012 / IsoplotR 7.2; ver ficha y diferencias del algoritmo",
-    "utility": "Ernd"
+    "reference": "Pub.bas",
+    "utility": "Ernd",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
   },
   {
     "id": "iso-u238",
@@ -5278,7 +6583,7 @@
           "sX",
           "Pb206Pb204",
           "sY",
-          "rho"
+          "rhoXY"
         ],
         "errors": [
           1,
@@ -5288,6 +6593,25 @@
           4
         ],
         "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa del manual: Pb204/Pb206 · U238/Pb206",
+        "columns": [
+          "Pb204Pb206",
+          "sX",
+          "U238Pb206",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
       }
     ],
     "minRows": 3,
@@ -5301,9 +6625,26 @@
           "original-3.75",
           "isoplotr-7.2"
         ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar incertidumbre de lambda",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
   },
   {
     "id": "iso-u235",
@@ -5319,7 +6660,7 @@
           "sX",
           "Pb207Pb204",
           "sY",
-          "rho"
+          "rhoXY"
         ],
         "errors": [
           1,
@@ -5329,6 +6670,25 @@
           4
         ],
         "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa del manual: Pb204/Pb207 · U235/Pb207",
+        "columns": [
+          "Pb204Pb207",
+          "sX",
+          "U235Pb207",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
       }
     ],
     "minRows": 3,
@@ -5342,14 +6702,31 @@
           "original-3.75",
           "isoplotr-7.2"
         ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar incertidumbre de lambda",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
   },
   {
     "id": "pb208-pb206",
     "label": "Regresión 208Pb-206Pb",
-    "worker": "regression",
+    "worker": "legacy-pb208206",
     "system": "matrix",
     "formats": [
       {
@@ -5370,6 +6747,25 @@
           4
         ],
         "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: 208Pb/206Pb, error, 204Pb/206Pb, error, rho",
+        "columns": [
+          "Pb208Pb206",
+          "sX",
+          "Pb204Pb206",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
       }
     ],
     "minRows": 3,
@@ -5392,9 +6788,65 @@
         "min": 1,
         "max": 3,
         "integer": true
+      },
+      {
+        "id": "pbInitial206204",
+        "label": "Pb inicial 206/204",
+        "type": "number",
+        "default": 11.152,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial207204",
+        "label": "Pb inicial 207/204",
+        "type": "number",
+        "default": 12.998,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial208204",
+        "label": "Pb inicial 208/204",
+        "type": "number",
+        "default": 31.23,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbMu",
+        "label": "Mu: 238U/204Pb",
+        "type": "number",
+        "default": 9.74,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbThU",
+        "label": "232Th/238U de la fuente",
+        "type": "number",
+        "default": 3.78,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbStartAge",
+        "label": "Edad inicial del crecimiento (Ma)",
+        "type": "number",
+        "default": 3700,
+        "min": 1e-06,
+        "max": 10000
+      },
+      {
+        "id": "pbGrowth",
+        "label": "Superponer curva de crecimiento Pb común",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
   },
   {
     "id": "plane-concordia",
@@ -5440,9 +6892,17 @@
           "original-3.75",
           "isoplotr-7.2"
         ]
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+    "reference": "Manual Isoplot 3.75",
+    "category": "U-Pb",
+    "description": "Ajuste con incertidumbres y correlaciones."
   },
   {
     "id": "plateauchron",
@@ -5520,7 +6980,9 @@
         "integer": false
       }
     ],
-    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Ar-Ar",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "growth-pb",
@@ -5550,9 +7012,59 @@
           "original-3.75",
           "isoplotr-7.2"
         ]
+      },
+      {
+        "id": "pbInitial206204",
+        "label": "Pb inicial 206/204",
+        "type": "number",
+        "default": 11.152,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial207204",
+        "label": "Pb inicial 207/204",
+        "type": "number",
+        "default": 12.998,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial208204",
+        "label": "Pb inicial 208/204",
+        "type": "number",
+        "default": 31.23,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbMu",
+        "label": "Mu: 238U/204Pb",
+        "type": "number",
+        "default": 9.74,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbThU",
+        "label": "232Th/238U de la fuente",
+        "type": "number",
+        "default": 3.78,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbStartAge",
+        "label": "Edad inicial del crecimiento (Ma)",
+        "type": "number",
+        "default": 3700,
+        "min": 1e-06,
+        "max": 10000
       }
     ],
-    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
   },
   {
     "id": "mc-regression",
@@ -5609,9 +7121,17 @@
         "min": 100,
         "max": 20000,
         "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Simular incertidumbre de las constantes",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   },
   {
     "id": "mc-concordia",
@@ -5668,9 +7188,17 @@
         "min": 100,
         "max": 20000,
         "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Simular incertidumbre de las constantes",
+        "type": "boolean",
+        "default": false
       }
     ],
-    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+    "reference": "Manual Isoplot 3.75",
+    "category": "U-Pb",
+    "description": "Ajuste con incertidumbres y correlaciones."
   },
   {
     "id": "algebraic-curve",
@@ -5733,6 +7261,897 @@
         "integer": false
       }
     ],
-    "reference": "Isoplot original 3.75: algoritmo y supuestos documentados"
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "utility-Age4corr",
+    "label": "Utilidad Age4corr",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Age4corr",
+        "label": "Age4corr",
+        "columns": [
+          "TotPb6U8",
+          "TotPb64",
+          "CommonPb64"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "Age4corr",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-AgeEr4Corr",
+    "label": "Utilidad AgeEr4Corr",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgeEr4Corr",
+        "label": "AgeEr4Corr",
+        "columns": [
+          "TotPb6U8",
+          "sTotPb6U8",
+          "TotPb64",
+          "sTotPb64",
+          "CommonPb64",
+          "sCommonPb64"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "AgeEr4Corr",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-U234ageAndErr",
+    "label": "Utilidad U234ageAndErr",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "U234ageAndErr",
+        "label": "U234ageAndErr",
+        "columns": [
+          "U234U238",
+          "sU234U238",
+          "InitialAR",
+          "sInitialAR"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "U234ageAndErr",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-La147",
+    "label": "Utilidad La147",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "La147",
+        "label": "La147",
+        "columns": [
+          "Marcador"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "La147",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-La230",
+    "label": "Utilidad La230",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "La230",
+        "label": "La230",
+        "columns": [
+          "Marcador"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "La230",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-La234",
+    "label": "Utilidad La234",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "La234",
+        "label": "La234",
+        "columns": [
+          "Marcador"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "La234",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-La87",
+    "label": "Utilidad La87",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "La87",
+        "label": "La87",
+        "columns": [
+          "Marcador"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "La87",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-U238235",
+    "label": "Utilidad U238235",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "U238235",
+        "label": "U238235",
+        "columns": [
+          "Marcador"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "U238235",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-YorkSlopeErr95",
+    "label": "Utilidad YorkSlopeErr95",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "YorkSloperErr95",
+        "label": "YorkSloperErr95",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "YorkSlopeErr95",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-Th230U238ar",
+    "label": "Utilidad Th230U238ar",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Th230238ar",
+        "label": "Th230238ar",
+        "columns": [
+          "AgeKyr",
+          "InitialU234U238ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "Th230U238ar",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-iMedian",
+    "label": "Utilidad iMedian",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "MAD",
+        "label": "MAD",
+        "columns": [
+          "Value"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "iMedian",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-AgeSingleDiscordantPt",
+    "label": "Utilidad AgeSingleDiscordantPt",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgeSingleDiscordantPt",
+        "label": "AgeSingleDiscordantPt",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "lowerAge",
+        "label": "Intercepto inferior anclado (Ma)",
+        "type": "number",
+        "default": 0,
+        "min": -1000,
+        "max": 4600,
+        "integer": false
+      },
+      {
+        "id": "teraWasserburg",
+        "label": "Entrada Tera-Wasserburg",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "AgeSingleDiscordantPt",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "regression-residuals",
+    "label": "Residuos de regresión York",
+    "worker": "legacy-residuals",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-rho",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
   }
 ]

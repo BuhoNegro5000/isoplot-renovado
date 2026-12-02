@@ -1,45 +1,55 @@
-# Laboratorio científico 0.3.0
+# ISOPLOT 0.4.0: laboratorio web y escritorio
 
-## Funcionalidad integrada
+## Cobertura contra el material suministrado
 
-El laboratorio ejecuta 95 entradas definidas en `engine/catalog.json`, con selección explícita de formato y columnas. El número cuenta análisis y utilidades; no equivale a los 95 rótulos del inventario documental ni a los 664 procedimientos VBA, muchos de los cuales son controles de Excel.
+`docs/function-parity.json` enlaza las 55 funciones públicas de hoja de Pub.bas y las 95 entradas del inventario del manual con los 108 análisis y utilidades ejecutables de `engine/catalog.json`. No quedan funciones de hoja sin asignar. Los procedimientos auxiliares de Excel (ventanas, celdas, menús, impresión y formato) se sustituyen por funciones de la aplicación; no son 664 análisis científicos independientes.
 
-Se integran isócronas Rb-Sr, Sm-Nd, Re-Os, Lu-Hf, Pb-Pb, Th-Pb, K-Ca y Ar-Ar; concordia Wetherill/Tera-Wasserburg, discordia, total Pb/U, Th-U y evolución, regresiones 2D/3D, plano 3D, media XY, estadísticas robustas, densidades, mezclas, TuffZirc, zircon joven, estratigrafía, espectros Ar-Ar, meseta clásica y PlateauChron. Hay adaptadores de las utilidades de hoja, isócronas 238U/235U, crecimiento de Pb, simulaciones Monte Carlo y curvas paramétricas restringidas.
+Se incluyen los sistemas isotópicos del original, regresiones modelos 1/2/3, residuos, concordia convencional e inversa, interceptos, regresión lineal y planar 3D, total Pb/U, series Th-U 2D/3D, conversiones y corrección detrítica, medias y estimadores robustos, espectros y mesetas, PlateauChron, densidades y distribución acumulada, mezclas, estratigrafía, TuffZirc, zircon más joven, curvas paramétricas y las utilidades de hoja.
 
-El backend moderno es IsoplotR 7.2. `engine/legacy.R`, `utilities.R` y `advanced.R` identifican las adaptaciones clásicas. La interfaz no ejecuta macros, comandos del usuario ni código R libre.
+## Variantes cerradas
 
-## Unidades y trazabilidad
+- Correcciones con 204Pb, edad 234U con error y punto discordante anclado.
+- Crecimiento Pb-Pb terminado en t2; propagación de constantes y selección de sigma y porcentaje de entrada/salida.
+- Edad modelo de manto empobrecido de DePaolo, fuentes originales y lambda alternativa.
+- Normalización Ca42/Ca44 y razón beta/captura electrónica de K40.
+- Formatos inversos de U238/Pb y U235/Pb, Pb208/Pb206, Th/Pb y formatos Th-U Rosholt/Osmond y equilibrio 2D.
+- Estimación clásica de varianza externa aditiva y estimación lognormal moderna, seleccionables por separado.
+- Intervalos por rangos de Theil, bootstrap de Siegel y tratamiento explícito de pares verticales.
+- Meseta manual contigua, reglas de extremos y criterios de pendiente, probabilidad y gas.
+- Monte Carlo con incertidumbre de las constantes en los interceptos de concordia.
+- Muestreo estratigráfico independiente por rechazo; Gibbs alternativo con cuatro cadenas, Rhat y tamaño efectivo. Un diagnóstico insuficiente detiene la publicación del resultado.
+- Parámetros editables de crecimiento de Pb común y superposición en diagramas de Pb.
 
-Los formatos y opciones se enumeran en el catálogo. Entrada por defecto: errores absolutos de 1 sigma. U-Pb e isócronas usan Ma; series Th-U usan ka. Las utilidades Lambda/La usan año^-1 y HalfLife años. Las constantes personalizadas se ingresan por año y 1 sigma; internamente se convierten a las unidades de IsoplotR.
+Las convenciones del Excel original se pueden aplicar con un botón. La interfaz siempre muestra las convenciones elegidas, en lugar de inferirlas silenciosamente.
 
-El perfil `original-3.75` usa constantes extraídas del XLA suministrado, incluida 238U/235U=137.88 y lambda176Lu=1.867e-11 año^-1. Para 235U, 238U, 234U y 230Th, las incertidumbres porcentuales originales son de 2 sigma y se convierten a 1 sigma. Para otras constantes sin incertidumbre disponible se usa cero; no debe interpretarse como una determinación de incertidumbre física nula. Los parámetros no reemplazados conservan valores del backend, registrados con el resultado. Por ello este perfil no reproduce automáticamente todas las configuraciones históricas posibles.
+## Un núcleo científico
 
-Cada cálculo guarda entrada, opciones efectivas, constantes efectivas, semilla, versiones, marcas temporales, advertencias y SHA-256. Se recupera desde Resultados guardados. Una huella permite detectar alteración accidental; no constituye firma de identidad. XLSX conserva todas las columnas originales del análisis y el JSON completo dividido en celdas menores de 32767 caracteres. La restauración integral usa `.isoplot.json`.
+El laboratorio y los accesos de análisis de datasets utilizan los mismos scripts R. En Windows se ejecutan con R 4.6.2; en navegador, con WebR 0.6.1/R 4.6.0. Ambos cargan IsoplotR 7.2 y las mismas adaptaciones clásicas. El navegador calcula en el dispositivo: no envía observaciones a un servidor de cálculo.
 
-## Evidencia automatizada
+Los módulos TypeScript de la primera base se conservan para compatibilidad y pruebas históricas; las pestañas de análisis ahora redirigen los datos al núcleo del laboratorio. La versión del contenedor de proyecto antiguo no debe confundirse con las constantes efectivas de cada cálculo, que se registran en su resultado.
 
-- 95 pruebas de ejecución: datos de referencia de IsoplotR y casos sintéticos por entrada; lectura de resultado y SVG.
-- Nueve invariantes independientes: media conocida, edades sintéticas, constantes personalizadas y su huella, simulación reproducible y rechazo de expresiones no permitidas.
-- 41 pruebas unitarias: núcleo anterior, lectura XLS/XLSX, precisión, covarianzas, trazabilidad, almacenamiento y validación del puente.
-- Flujo real de Electron: importar CSV, regresión, laboratorio local, guardar tabla, exportar XLSX/JSON/SVG, recargar, reabrir proyecto, reiniciar proceso y recuperar resultados. Peticiones externas bloqueadas.
+## Datos y trazabilidad
 
-Las pruebas de ejecución no son una validación estadística exhaustiva ni un contraste de todos los resultados con el Excel original. Los resultados de las baterías se guardan en `test-results/` y se ejecutan en Windows en CI.
+Entrada explícita XLS/XLSX/CSV/TSV o pegado desde Excel, selección de hoja/rango/columnas, fórmulas con valores calculados guardados, revisión de filas y exclusión con motivo. Se conservan datos originales, entradas efectivas, opciones, constantes, semilla y versiones. La huella de implementación incluye los archivos reales del motor. SHA-256 detecta alteraciones accidentales; no es una firma de identidad.
 
-## Diferencias y validación pendiente
+Los proyectos web se guardan en IndexedDB. El archivo `.isoplot.json` permite transferirlos y conservar una copia. XLSX incluye entrada, valores numéricos, decisiones, constantes y JSON completo fraccionado en celdas compatibles. SVG conserva el gráfico vectorial. La interfaz muestra valores legibles y permite ampliar el gráfico; JSON/XLSX conservan la precisión numérica.
 
-La equivalencia total con Isoplot 3.75 continúa pendiente. Se requiere un corpus de resultados originales que cubra modelos, proyecciones, dominios, opciones y casos degenerados, además de revisión científica externa.
+El perfil original utiliza las constantes extraídas del XLA, incluidas U238/U235=137.88 y lambda176Lu=1.867e-11 año^-1. Las incertidumbres porcentuales originales de 2 sigma se convierten a 1 sigma. Las edades modelo conservan sus propias fuentes/lambdas históricas. Los parámetros no sustituidos del backend también quedan registrados. Las constantes personalizadas se ingresan por año y con error absoluto de 1 sigma.
 
-- Las regresiones robustas usan bootstrap y omiten pares verticales; no reproducen el tratamiento histórico mediante perturbación de X.
-- Zircon joven usa cuantiles simulados y moda de histograma de 50 intervalos. La moda puede diferir del histograma histórico.
-- La estratigrafía normal usa Gibbs truncado con 2000 iteraciones de calentamiento; falta diagnóstico de tamaño efectivo de muestra y convergencia. No interpretar intervalos difíciles como certificados por la ejecución exitosa.
-- Monte Carlo de regresión/concordia simula errores analíticos correlacionados; no incluye errores de constantes. Se exige p >= 0.15 y al menos 95% de soluciones válidas. El resultado declara esta limitación.
-- La meseta clásica y PlateauChron aplican criterios explícitos; la equivalencia de las reglas de extremos con el VBA requiere contraste adicional.
-- Algunas utilidades conservan una interfaz numérica simplificada. Opciones históricas adicionales (por ejemplo variantes de edad modelo y ciertas convenciones de incertidumbre) no están todas expuestas. Los errores propagados de utilidades deben leerse según la convención indicada, no deducirse únicamente de su nombre histórico.
-- El catálogo documental de la pestaña Métodos conserva el estado del inventario inicial; el catálogo ejecutable vigente es el Laboratorio. No confundir disponibilidad con equivalencia.
-- El portable no está firmado. El análisis de dependencias de compilación conserva incidencias moderadas transitivas documentadas en FOUNDATION.md; no se aplican degradaciones forzadas del empaquetador.
+## Verificación
 
-## Reproducir y distribuir
+- 108 casos de comparación entre R nativo y WebAssembly, con solicitudes y huellas idénticas.
+- 28 casos adicionales de formatos, modelos y convenciones de error.
+- 15 contrastes de variantes, incluidas soluciones analíticas y diagnósticos de muestreo.
+- Nueve invariantes del motor y 44 pruebas unitarias.
+- Flujo de escritorio con reinicio de proceso, persistencia, importación/exportación y red externa bloqueada.
+- Flujo web de producción con XLSX/JSON/SVG, IndexedDB, ampliación del gráfico, preparación offline, recarga sin red y cálculo nuevo sin conexión.
+- Revisión de layout a 390, 768 y 1440 píxeles, sin desbordamiento horizontal; cancelación y recuperación del motor web.
 
-Consulta README para la secuencia. Las versiones/huellas de binarios están fijadas en `engine/runtime-lock.json`. La extracción de R no ejecuta su instalador ni modifica el registro. El motor final se incluye en recursos locales de Electron.
+La comparación automática entre runtimes usa una tolerancia de 1e-6 multiplicada por el máximo de 1 y los valores absolutos comparados. Los contrastes analíticos emplean tolerancias específicas. La disponibilidad del inventario y estas pruebas no demuestran identidad numérica con todas las configuraciones posibles del Excel original. Los generadores aleatorios y algunos tratamientos de casos degenerados difieren de VBA; se conservan opciones históricas explícitas y se registran los algoritmos utilizados. La aplicación no se presenta como certificada por los autores originales.
 
-La distribución acompaña LICENSE, NOTICE y los fuentes correspondientes de la aplicación, R 4.6.2, IsoplotR 7.2 y MASS 7.3-66. El archivo fuente de R incluye los paquetes recomendados de esa distribución. Deben conservarse estos fuentes y avisos al redistribuir.
+## Uso sin conexión y límites prácticos
+
+En web, pulsa Preparar uso sin conexión mientras haya red; espera la confirmación. Se cachean la aplicación, R, paquetes, fuentes y ejemplos. Después puedes recargar y calcular en ese navegador sin red. El almacenamiento puede ser eliminado por el usuario o el navegador; conserva copias de proyecto. Los límites de memoria de WebAssembly varían entre navegadores, especialmente en móviles. El diseño móvil se comprueba mediante distintos tamaños de viewport; esto no equivale a ensayar cada teléfono físico.
+
+El portable Windows incluye su runtime y funciona sin instalar R ni Excel. Conserva sus licencias y fuentes correspondientes al redistribuir. Los artefactos todavía no tienen firma de código.

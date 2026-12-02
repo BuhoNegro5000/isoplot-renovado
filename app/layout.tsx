@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import './globals.css'
 import StorageStatus from '@/components/StorageStatus'
+import BrowserEngineBridge from '@/components/BrowserEngineBridge'
 
 
 export const metadata: Metadata = {
@@ -17,6 +18,7 @@ export default function RootLayout({
     <html lang="es" suppressHydrationWarning>
       <body className="font-sans antialiased bg-background text-foreground">
         <StorageStatus/>
+        <BrowserEngineBridge/>
         {children}
       </body>
     </html>

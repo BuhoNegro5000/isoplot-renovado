@@ -6,6 +6,8 @@ import ProjectFiles from '@/components/ProjectFiles'
 import DatasetConventions from '@/components/DatasetConventions'
 import MethodCatalog from '@/components/MethodCatalog'
 import Laboratory from '@/components/Laboratory'
+import DatasetLaboratory from '@/components/DatasetLaboratory'
+import EngineStatus from '@/components/EngineStatus'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
@@ -24,12 +26,15 @@ const SYSTEM_TYPES = ['U-Pb', 'Ar-Ar', 'Rb-Sr', 'Sm-Nd', 'Re-Os', 'Lu-Hf', 'Th-U
 
 export default function ProjectPage() {
   const [projectId, setProjectId] = useState('')
-  useEffect(() => {setProjectId(new URLSearchParams(window.location.search).get('id')??'')}, [])
+  useEffect(() => {const search=new URLSearchParams(window.location.search);setProjectId(search.get('id')??'');if(search.get('view')==='laboratory')setActiveTab('laboratory')}, [])
   
   const [isClient, setIsClient] = useState(false)
   const [datasetName, setDatasetName] = useState('')
   const [selectedSystem, setSelectedSystem] = useState<typeof SYSTEM_TYPES[number]>('U-Pb')
   const [activeTab, setActiveTab] = useState('datasets')
+  const [requestedMethod,setRequestedMethod]=useState<string>()
+  const [wide,setWide]=useState(false)
+  useEffect(()=>{const media=window.matchMedia('(min-width:1051px)');const update=()=>setWide(media.matches);update();media.addEventListener('change',update);return()=>media.removeEventListener('change',update)},[])
   const [showImporter, setShowImporter] = useState(false)
 
   const projects = useAppStore((state) => state.projects)
@@ -84,18 +89,18 @@ export default function ProjectPage() {
   }
 
   return (
-    <main className="min-h-screen bg-background">
+    <main className="min-h-screen bg-background isoplot-project">
       {/* Header */}
       <div className="border-b border-border bg-card shadow-sm sticky top-0 z-40">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+        <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-4">
           <div className="flex items-center gap-4">
             <Link href="/">
               <Button variant="ghost" size="icon">
-                <ArrowLeft className="h-5 w-5" />
+                <span className="font-black text-primary text-lg">I</span>
               </Button>
             </Link>
-            <div className="flex-1">
-              <h1 className="text-2xl font-bold text-foreground">{project.name}</h1>
+            <div className="flex-1 min-w-0"><span className="eyebrow">ISOPLOT / PROYECTO</span>
+              <h1 className="text-xl sm:text-2xl font-bold text-foreground break-words">{project.name}</h1>
               <p className="text-sm text-muted-foreground">
                 {project.datasets.length} dataset{project.datasets.length !== 1 ? 's' : ''}
               </p>
@@ -104,10 +109,10 @@ export default function ProjectPage() {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
         <ProjectFiles project={project} dataset={currentDataset}/>
-        <Tabs value={activeTab} onValueChange={setActiveTab} className="space-y-6">
-          <TabsList className="grid w-full max-w-6xl grid-cols-8">
+        <Tabs orientation={wide?'vertical':'horizontal'} value={activeTab} onValueChange={setActiveTab} className="workbench-tabs">
+          <TabsList className="workbench-navigation">
             <TabsTrigger value="datasets">Datasets</TabsTrigger>
             <TabsTrigger value="data">Datos</TabsTrigger>
             <TabsTrigger value="concordia">Concordia</TabsTrigger>
@@ -241,7 +246,7 @@ export default function ProjectPage() {
           {/* Concordia Tab */}
           <TabsContent value="concordia">
             {currentDataset && currentDataset.system_type === 'U-Pb' && currentDataset.data_points.length > 0 ? (
-              <ConcordiaPlot dataset={currentDataset} projectId={projectId} />
+              <DatasetLaboratory dataset={currentDataset} project={project} purpose="concordia"/>
             ) : (
               <Card className="border-2 border-dashed">
                 <CardContent className="py-12 text-center">
@@ -258,7 +263,7 @@ export default function ProjectPage() {
           {/* Isochron Tab */}
           <TabsContent value="isochron">
             {currentDataset && ['Rb-Sr', 'Sm-Nd', 'Re-Os', 'Lu-Hf'].includes(currentDataset.system_type) && currentDataset.data_points.length > 1 ? (
-              <IschronAnalysis dataset={currentDataset} projectId={projectId} />
+              <DatasetLaboratory dataset={currentDataset} project={project} purpose="isochron"/>
             ) : (
               <Card className="border-2 border-dashed">
                 <CardContent className="py-12 text-center">
@@ -277,7 +282,7 @@ export default function ProjectPage() {
           {/* Ar-Ar Tab */}
           <TabsContent value="arar">
             {currentDataset && currentDataset.system_type === 'Ar-Ar' && currentDataset.data_points.length > 0 ? (
-              <ArArAnalysis dataset={currentDataset} projectId={projectId} />
+              <DatasetLaboratory dataset={currentDataset} project={project} purpose="arar"/>
             ) : (
               <Card className="border-2 border-dashed">
                 <CardContent className="py-12 text-center">
@@ -296,7 +301,7 @@ export default function ProjectPage() {
           {/* Statistics Tab */}
           <TabsContent value="statistics">
             {currentDataset && currentDataset.data_points.length > 0 ? (
-              <StatisticalAnalysis dataset={currentDataset} projectId={projectId} />
+              <DatasetLaboratory dataset={currentDataset} project={project} purpose="statistics"/>
             ) : (
               <Card className="border-2 border-dashed">
                 <CardContent className="py-12 text-center">
@@ -309,8 +314,8 @@ export default function ProjectPage() {
               </Card>
             )}
           </TabsContent>
-          <TabsContent value="catalog"><MethodCatalog/></TabsContent>
-          <TabsContent value="laboratory"><Laboratory project={project}/></TabsContent>
+          <TabsContent value="catalog"><MethodCatalog onSelect={id=>{setRequestedMethod(id);setActiveTab('laboratory')}}/></TabsContent>
+          <TabsContent value="laboratory"><Laboratory project={project} initialMethod={requestedMethod}/></TabsContent>
         </Tabs>
       </div>
     </main>
