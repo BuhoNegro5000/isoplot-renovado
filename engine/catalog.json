@@ -1,0 +1,8157 @@
+[
+  {
+    "id": "iso-rb-sr",
+    "label": "Isócrona Rb-Sr",
+    "worker": "isochron",
+    "system": "Rb-Sr",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "Normal: Rb87Sr86 · Sr87Sr86",
+        "columns": [
+          "Rb87Sr86",
+          "sRb87Sr86",
+          "Sr87Sr86",
+          "sSr87Sr86",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: Rb87Sr87 · Sr86Sr87",
+        "columns": [
+          "Rb87Sr87",
+          "sRb87Sr87",
+          "Sr86Sr87",
+          "sSr86Sr87",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inverse",
+        "label": "Representación inversa",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
+  },
+  {
+    "id": "iso-sm-nd",
+    "label": "Isócrona Sm-Nd",
+    "worker": "isochron",
+    "system": "Sm-Nd",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "Normal: Sm147Nd144 · Nd143Nd144",
+        "columns": [
+          "Sm147Nd144",
+          "sSm147Nd144",
+          "Nd143Nd144",
+          "sNd143Nd144",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: Sm147Nd143 · Nd144Nd143",
+        "columns": [
+          "Sm147Nd143",
+          "sSm147Nd143",
+          "Nd144Nd143",
+          "sNd144Nd143",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inverse",
+        "label": "Representación inversa",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
+  },
+  {
+    "id": "iso-re-os",
+    "label": "Isócrona Re-Os",
+    "worker": "isochron",
+    "system": "Re-Os",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "Normal: Re187Os188 · Os187Os188",
+        "columns": [
+          "Re187Os188",
+          "sRe187Os188",
+          "Os187Os188",
+          "sOs187Os188",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: Re187Os187 · Os188Os187",
+        "columns": [
+          "Re187Os187",
+          "sRe187Os187",
+          "Os188Os187",
+          "sOs188Os187",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inverse",
+        "label": "Representación inversa",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
+  },
+  {
+    "id": "iso-lu-hf",
+    "label": "Isócrona Lu-Hf",
+    "worker": "isochron",
+    "system": "Lu-Hf",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "Normal: Lu176Hf177 · Hf176Hf177",
+        "columns": [
+          "Lu176Hf177",
+          "sLu176Hf177",
+          "Hf176Hf177",
+          "sHf176Hf177",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: Lu176Hf176 · Hf177Hf176",
+        "columns": [
+          "Lu176Hf176",
+          "sLu176Hf176",
+          "Hf177Hf176",
+          "sHf177Hf176",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inverse",
+        "label": "Representación inversa",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
+  },
+  {
+    "id": "iso-pb-pb",
+    "label": "Isócrona Pb-Pb",
+    "worker": "isochron",
+    "system": "Pb-Pb",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "Normal: Pb206Pb204 · Pb207Pb204",
+        "columns": [
+          "Pb206Pb204",
+          "sPb206Pb204",
+          "Pb207Pb204",
+          "sPb207Pb204",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: Pb204Pb206 · Pb207Pb206",
+        "columns": [
+          "Pb204Pb206",
+          "sPb204Pb206",
+          "Pb207Pb206",
+          "sPb207Pb206",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inverse",
+        "label": "Representación inversa",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "id": "pbInitial206204",
+        "label": "Pb inicial 206/204",
+        "type": "number",
+        "default": 11.152,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial207204",
+        "label": "Pb inicial 207/204",
+        "type": "number",
+        "default": 12.998,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial208204",
+        "label": "Pb inicial 208/204",
+        "type": "number",
+        "default": 31.23,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbMu",
+        "label": "Mu: 238U/204Pb",
+        "type": "number",
+        "default": 9.74,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbThU",
+        "label": "232Th/238U de la fuente",
+        "type": "number",
+        "default": 3.78,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbStartAge",
+        "label": "Edad inicial del crecimiento (Ma)",
+        "type": "number",
+        "default": 3700,
+        "min": 1e-06,
+        "max": 10000
+      },
+      {
+        "id": "pbGrowth",
+        "label": "Superponer curva de crecimiento Pb común",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
+  },
+  {
+    "id": "iso-th-pb",
+    "label": "Isócrona Th-Pb",
+    "worker": "isochron",
+    "system": "Th-Pb",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "Normal: Th232Pb204 · Pb208Pb204",
+        "columns": [
+          "Th232Pb204",
+          "sTh232Pb204",
+          "Pb208Pb204",
+          "sPb208Pb204",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: Th232Pb208 · Pb204Pb208",
+        "columns": [
+          "Th232Pb208",
+          "sTh232Pb208",
+          "Pb204Pb208",
+          "sPb204Pb208",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      },
+      {
+        "id": "inverse-classic",
+        "label": "Inversa del manual: 204Pb/208Pb · 232Th/208Pb",
+        "columns": [
+          "Pb204Pb208",
+          "sX",
+          "Th232Pb208",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2,
+        "swapXY": true
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inverse",
+        "label": "Representación inversa",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
+  },
+  {
+    "id": "iso-k-ca",
+    "label": "Isócrona K-Ca",
+    "worker": "isochron",
+    "system": "K-Ca",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "Normal: K40CaS · Ca40CaS",
+        "columns": [
+          "K40CaS",
+          "sK40CaS",
+          "Ca40CaS",
+          "sCa40CaS",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: K40Ca40 · CaSCa40",
+        "columns": [
+          "K40Ca40",
+          "sK40Ca40",
+          "CaSCa40",
+          "sCaSCa40",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inverse",
+        "label": "Representación inversa",
+        "type": "boolean",
+        "default": true
+      },
+      {
+        "id": "caSister",
+        "label": "Isótopo normalizador de Ca (S)",
+        "type": "choice",
+        "default": "42",
+        "choices": [
+          "42",
+          "44"
+        ]
+      },
+      {
+        "id": "betaElectronRatio",
+        "label": "40K: razón beta / captura electrónica",
+        "type": "number",
+        "default": 8.523809523809524,
+        "min": 0.001,
+        "max": 1000
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
+  },
+  {
+    "id": "iso-arar",
+    "label": "Isócrona Ar-Ar normal/inversa",
+    "worker": "isochron",
+    "system": "Ar-Ar",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "Normal: Ar39Ar36 · Ar40Ar36",
+        "columns": [
+          "Ar39Ar36",
+          "sAr39Ar36",
+          "Ar40Ar36",
+          "sAr40Ar36",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: Ar39Ar40 · Ar36Ar40",
+        "columns": [
+          "Ar39Ar40",
+          "sAr39Ar40",
+          "Ar36Ar40",
+          "sAr36Ar40",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "J",
+        "label": "Factor J",
+        "type": "number",
+        "default": 0.001,
+        "min": 1e-12,
+        "max": 100,
+        "integer": false
+      },
+      {
+        "id": "sigmaJ",
+        "label": "Error J (1σ absoluto)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1,
+        "integer": false
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inverse",
+        "label": "Gráfico inverso",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Ar-Ar",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "concordia-age",
+    "label": "Edad Concordia, MSWD y probabilidad",
+    "worker": "concordia",
+    "system": "U-Pb",
+    "formats": [
+      {
+        "id": "Wetherill",
+        "label": "Wetherill",
+        "columns": [
+          "Pb207U235",
+          "sX",
+          "Pb206U238",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "Tera-Wasserburg",
+        "label": "Tera-Wasserburg",
+        "columns": [
+          "U238Pb206",
+          "sX",
+          "Pb207Pb206",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "plotType",
+        "label": "Gráfico: 1=Wetherill; 2=Tera-Wasserburg",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "U-Pb",
+    "description": "Ajuste con incertidumbres y correlaciones."
+  },
+  {
+    "id": "discordia",
+    "label": "Discordia e interceptos con incertidumbre",
+    "worker": "discordia",
+    "system": "U-Pb",
+    "formats": [
+      {
+        "id": "Wetherill",
+        "label": "Wetherill",
+        "columns": [
+          "Pb207U235",
+          "sX",
+          "Pb206U238",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "Tera-Wasserburg",
+        "label": "Tera-Wasserburg",
+        "columns": [
+          "U238Pb206",
+          "sX",
+          "Pb207Pb206",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "plotType",
+        "label": "Gráfico: 1=Wetherill; 2=Tera-Wasserburg",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "U-Pb",
+    "description": "Ajuste con incertidumbres y correlaciones."
+  },
+  {
+    "id": "total-pbu",
+    "label": "Isócrona 3D Total Pb/U",
+    "worker": "isochron",
+    "system": "U-Pb",
+    "formats": [
+      {
+        "id": "Total-Pb-U-3D",
+        "label": "Total-Pb-U-3D",
+        "columns": [
+          "U238Pb206",
+          "sX",
+          "Pb207Pb206",
+          "sY",
+          "Pb204Pb206",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 5
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "U-Pb",
+    "description": "Ajuste con incertidumbres y correlaciones."
+  },
+  {
+    "id": "thu-isochron",
+    "label": "Series U-Th: isócronas 2D/3D",
+    "worker": "isochron",
+    "system": "Th-U",
+    "formats": [
+      {
+        "id": "Rosholt-3D",
+        "label": "Rosholt-3D",
+        "columns": [
+          "Th232U238",
+          "sX",
+          "U234U238",
+          "sY",
+          "Th230U238",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 2
+      },
+      {
+        "id": "Osmond-3D",
+        "label": "Osmond-3D",
+        "columns": [
+          "U238Th232",
+          "sX",
+          "U234Th232",
+          "sY",
+          "Th230Th232",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 1
+      },
+      {
+        "id": "Equilibrio-2D",
+        "label": "Equilibrio-2D",
+        "columns": [
+          "Th232U238",
+          "sX",
+          "Th230U238",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 4
+      },
+      {
+        "id": "Equilibrio-2D-inverse",
+        "label": "Equilibrio 2D: 238U/232Th · 230Th/232Th",
+        "columns": [
+          "U238Th232",
+          "sX",
+          "Th230Th232",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 3
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Series de uranio",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "thu-evolution",
+    "label": "Curvas de evolución Th-U",
+    "worker": "evolution",
+    "system": "Th-U",
+    "formats": [
+      {
+        "id": "Rosholt-3D",
+        "label": "Rosholt-3D",
+        "columns": [
+          "Th232U238",
+          "sX",
+          "U234U238",
+          "sY",
+          "Th230U238",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 2
+      },
+      {
+        "id": "Osmond-3D",
+        "label": "Osmond-3D",
+        "columns": [
+          "U238Th232",
+          "sX",
+          "U234Th232",
+          "sY",
+          "Th230Th232",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 1
+      },
+      {
+        "id": "Equilibrio-2D",
+        "label": "Equilibrio-2D",
+        "columns": [
+          "Th232U238",
+          "sX",
+          "Th230U238",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 4
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "fit",
+        "label": "Calcular ajuste de isócrona",
+        "type": "boolean",
+        "default": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Series de uranio",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "thu-individual",
+    "label": "Edades individuales Th-U y 234U inicial",
+    "worker": "ages",
+    "system": "Th-U",
+    "formats": [
+      {
+        "id": "Rosholt-3D",
+        "label": "Rosholt-3D",
+        "columns": [
+          "Th232U238",
+          "sX",
+          "U234U238",
+          "sY",
+          "Th230U238",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 2
+      },
+      {
+        "id": "Osmond-3D",
+        "label": "Osmond-3D",
+        "columns": [
+          "U238Th232",
+          "sX",
+          "U234Th232",
+          "sY",
+          "Th230Th232",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 1
+      },
+      {
+        "id": "Equilibrio-2D",
+        "label": "Equilibrio-2D",
+        "columns": [
+          "Th232U238",
+          "sX",
+          "Th230U238",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 4
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Series de uranio",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "regression",
+    "label": "Regresión XY modelos 1, 2 y 3",
+    "worker": "regression",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-rho",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "line3d",
+    "label": "Regresión lineal 3D de Ludwig-Titterington",
+    "worker": "line3d",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-Z-sZ-rhos",
+        "label": "X-sX-Y-sY-Z-sZ-rhos",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "Z",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "plane3d",
+    "label": "Regresión planar 3D",
+    "worker": "legacy-plane",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-Z-sZ-rhos",
+        "label": "X-sX-Y-sY-Z-sZ-rhos",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "Z",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 4,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "xy-mean",
+    "label": "Media X-Y correlacionada",
+    "worker": "legacy-xymean",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-rho",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "weighted-mean",
+    "label": "Media ponderada y dispersión externa",
+    "worker": "weighted",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valor-error",
+        "label": "valor-error",
+        "columns": [
+          "Valor",
+          "sigma"
+        ],
+        "errors": [
+          1
+        ],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 2,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "externalScatter",
+        "label": "Dispersión externa",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "reject",
+        "label": "Rechazo automático explícito de atípicos",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "weightedMethod",
+        "label": "Estimador de dispersión externa",
+        "type": "choice",
+        "default": "classic",
+        "choices": [
+          "classic",
+          "lognormal"
+        ]
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "median",
+    "label": "Mediana e intervalo binomial",
+    "worker": "legacy-median",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valores",
+        "label": "valores",
+        "columns": [
+          "Valor"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "biweight",
+    "label": "Media robusta Biweight de Tukey",
+    "worker": "legacy-biweight",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valores",
+        "label": "valores",
+        "columns": [
+          "Valor"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "tuning",
+        "label": "Tuning (6 o 9)",
+        "type": "number",
+        "default": 9,
+        "min": 6,
+        "max": 9,
+        "integer": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "theil",
+    "label": "Regresión robusta Theil-Sen y bootstrap",
+    "worker": "legacy-theil",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "XY",
+        "label": "XY",
+        "columns": [
+          "X",
+          "Y"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "trials",
+        "label": "Número de ensayos",
+        "type": "number",
+        "default": 2000,
+        "min": 100,
+        "max": 20000,
+        "integer": true
+      },
+      {
+        "id": "verticalPairs",
+        "label": "Pares con X idénticos",
+        "type": "choice",
+        "default": "legacy",
+        "choices": [
+          "legacy",
+          "omit"
+        ]
+      },
+      {
+        "id": "reject",
+        "label": "Rechazo robusto de atípicos",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados.",
+    "maxRows": 360
+  },
+  {
+    "id": "siegel",
+    "label": "Regresión robusta Siegel y bootstrap",
+    "worker": "legacy-siegel",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "XY",
+        "label": "XY",
+        "columns": [
+          "X",
+          "Y"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "trials",
+        "label": "Número de ensayos",
+        "type": "number",
+        "default": 2000,
+        "min": 100,
+        "max": 20000,
+        "integer": true
+      },
+      {
+        "id": "verticalPairs",
+        "label": "Pares con X idénticos",
+        "type": "choice",
+        "default": "legacy",
+        "choices": [
+          "legacy",
+          "omit"
+        ]
+      },
+      {
+        "id": "reject",
+        "label": "Rechazo robusto de atípicos",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados.",
+    "maxRows": 4095
+  },
+  {
+    "id": "arar-spectrum",
+    "label": "Espectro Ar-Ar: meseta con calibración J",
+    "worker": "ararspectrum",
+    "system": "Ar-Ar",
+    "formats": [
+      {
+        "id": "normal",
+        "label": "normal",
+        "columns": [
+          "Ar39Ar36",
+          "sX",
+          "Ar40Ar36",
+          "sY",
+          "rho",
+          "Gas39Ar"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "inverse",
+        "columns": [
+          "Ar39Ar40",
+          "sX",
+          "Ar36Ar40",
+          "sY",
+          "rho",
+          "Gas39Ar"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "J",
+        "label": "Factor J",
+        "type": "number",
+        "default": 0.001,
+        "min": 1e-12,
+        "max": 100,
+        "integer": false
+      },
+      {
+        "id": "sigmaJ",
+        "label": "Error J (1σ absoluto)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1,
+        "integer": false
+      },
+      {
+        "id": "ierr",
+        "label": "Errores: 1=absolutos 1σ; 2=absolutos 2σ; 3=% 1σ; 4=% 2σ",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "i2i",
+        "label": "Componente atrapado estimado por isócrona",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Ar-Ar",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "plateau-classic",
+    "label": "Meseta Ar-Ar: criterios clásicos",
+    "worker": "legacy-plateau",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "gas-edad-error",
+        "label": "gas-edad-error",
+        "columns": [
+          "Gas39Ar",
+          "Edad",
+          "sigmaEdad"
+        ],
+        "errors": [
+          2
+        ],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "minGas",
+        "label": "Fracción mínima de 39Ar",
+        "type": "number",
+        "default": 0.6,
+        "min": 0.3,
+        "max": 0.99,
+        "integer": false
+      },
+      {
+        "id": "minProbability",
+        "label": "Probabilidad mínima",
+        "type": "number",
+        "default": 0.05,
+        "min": 0.001,
+        "max": 0.5,
+        "integer": false
+      },
+      {
+        "id": "minSteps",
+        "label": "Mínimo de pasos",
+        "type": "number",
+        "default": 3,
+        "min": 3,
+        "max": 1000,
+        "integer": true
+      },
+      {
+        "id": "outerTolerance",
+        "label": "Tolerancia de extremos (sigma)",
+        "type": "number",
+        "default": 1.8,
+        "min": 0.1,
+        "max": 10,
+        "integer": false
+      },
+      {
+        "id": "forcedFirst",
+        "label": "Primer paso manual (0=automático)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 20000,
+        "integer": true
+      },
+      {
+        "id": "forcedLast",
+        "label": "Último paso manual (0=automático)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 20000,
+        "integer": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Ar-Ar",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "spectrum-reference",
+    "label": "Espectro de edades: meseta IsoplotR",
+    "worker": "spectrum",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "gas-edad-error",
+        "label": "gas-edad-error",
+        "columns": [
+          "Gas39Ar",
+          "Edad",
+          "sigmaEdad"
+        ],
+        "errors": [
+          2
+        ],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "externalScatter",
+        "label": "Dispersión externa",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "minSteps",
+        "label": "Mínimo de pasos",
+        "type": "number",
+        "default": 3,
+        "min": 3,
+        "max": 1000,
+        "integer": true
+      },
+      {
+        "id": "outerTolerance",
+        "label": "Tolerancia de extremos (sigma)",
+        "type": "number",
+        "default": 1.8,
+        "min": 0.1,
+        "max": 10,
+        "integer": false
+      },
+      {
+        "id": "forcedFirst",
+        "label": "Primer paso manual (0=automático)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 20000,
+        "integer": true
+      },
+      {
+        "id": "forcedLast",
+        "label": "Último paso manual (0=automático)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 20000,
+        "integer": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Ar-Ar",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "density",
+    "label": "Densidad gaussiana e histograma",
+    "worker": "density",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valor-error",
+        "label": "valor-error",
+        "columns": [
+          "Valor",
+          "sigma"
+        ],
+        "errors": [
+          1
+        ],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 2,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "cumulative",
+        "label": "Densidad acumulada",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "probability",
+    "label": "Probabilidad normal linealizada",
+    "worker": "probability",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valores",
+        "label": "valores",
+        "columns": [
+          "Valor"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "mixtures",
+    "label": "Mezclas de edades gaussianas (Sambridge-Compston)",
+    "worker": "mixtures",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valor-error",
+        "label": "valor-error",
+        "columns": [
+          "Valor",
+          "sigma"
+        ],
+        "errors": [
+          1
+        ],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 6,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "components",
+        "label": "Poblaciones",
+        "type": "number",
+        "default": 2,
+        "min": 1,
+        "max": 5,
+        "integer": true
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "tuffzirc",
+    "label": "TuffZirc: extractor de edades de zircon",
+    "worker": "legacy-tuffzirc",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valor-error",
+        "label": "valor-error",
+        "columns": [
+          "Valor",
+          "sigma"
+        ],
+        "errors": [
+          1
+        ],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 8,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "minGroup",
+        "label": "Grupo mínimo coherente",
+        "type": "number",
+        "default": 5,
+        "min": 5,
+        "max": 100,
+        "integer": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "youngest",
+    "label": "Zircon detrítico más joven y límites MC",
+    "worker": "legacy-youngest",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valor-error",
+        "label": "valor-error",
+        "columns": [
+          "Valor",
+          "sigma"
+        ],
+        "errors": [
+          1
+        ],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "trials",
+        "label": "Número de ensayos",
+        "type": "number",
+        "default": 2000,
+        "min": 100,
+        "max": 20000,
+        "integer": true
+      },
+      {
+        "id": "rank",
+        "label": "Orden del zircon más joven",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 100,
+        "integer": true
+      },
+      {
+        "id": "bins",
+        "label": "Intervalos del histograma modal",
+        "type": "number",
+        "default": 100,
+        "min": 2,
+        "max": 1000,
+        "integer": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "strata",
+    "label": "Edades estratigráficas restringidas",
+    "worker": "legacy-strata",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "valor-error",
+        "label": "valor-error",
+        "columns": [
+          "Valor",
+          "sigma"
+        ],
+        "errors": [
+          1
+        ],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 2,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "trials",
+        "label": "Número de ensayos",
+        "type": "number",
+        "default": 2000,
+        "min": 100,
+        "max": 20000,
+        "integer": true
+      },
+      {
+        "id": "sampler",
+        "label": "Muestreo estratigráfico",
+        "type": "choice",
+        "default": "rejection",
+        "choices": [
+          "rejection",
+          "gibbs"
+        ]
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "strata-u",
+    "label": "Estratigrafía Th-U con razones correlacionadas",
+    "worker": "legacy-strataU",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "ThU-ratios",
+        "label": "ThU-ratios",
+        "columns": [
+          "Th230U238",
+          "sX",
+          "U234U238",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 2,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "trials",
+        "label": "Número de ensayos",
+        "type": "number",
+        "default": 2000,
+        "min": 100,
+        "max": 20000,
+        "integer": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Series de uranio",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "utility-Age7corr",
+    "label": "Utilidad Age7corr",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Age7corr",
+        "label": "Age7corr",
+        "columns": [
+          "TotPb6U8",
+          "TotPb76",
+          "Comm76"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "Age7corr",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-Age8Corr",
+    "label": "Utilidad Age8Corr",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Age8Corr",
+        "label": "Age8Corr",
+        "columns": [
+          "TotPb6U8",
+          "TotPb8Th2",
+          "Th2U8",
+          "CommPb68"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "Age8Corr",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-AgeEr7Corr",
+    "label": "Utilidad AgeEr7Corr",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgeEr7Corr",
+        "label": "AgeEr7Corr",
+        "columns": [
+          "AgeMa",
+          "TotPb6U8",
+          "sTotPb6U8",
+          "TotPb76",
+          "sTotPb76",
+          "CommPb76",
+          "sCommPb76"
+        ],
+        "errors": [
+          2,
+          4,
+          6
+        ],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "AgeEr7Corr",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-AgeEr8Corr",
+    "label": "Utilidad AgeEr8Corr",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgeEr8Corr",
+        "label": "AgeEr8Corr",
+        "columns": [
+          "AgeMa",
+          "TotPb6U8",
+          "sTotPb6U8",
+          "TotPb8Th2",
+          "sTotPb8Th2",
+          "Th2U8",
+          "sTh2U8",
+          "CommPb68",
+          "sCommPb68"
+        ],
+        "errors": [
+          2,
+          4,
+          6,
+          8
+        ],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "AgeEr8Corr",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-AgeErPb76",
+    "label": "Utilidad AgeErPb76",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgeErPb76",
+        "label": "AgeErPb76",
+        "columns": [
+          "Pb76rad",
+          "sPb76"
+        ],
+        "errors": [
+          1
+        ],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "growthEndAge",
+        "label": "Fin del crecimiento de Pb, t2 (Ma)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 4600,
+        "integer": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "AgeErPb76",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 2,
+      "outputSigma": 2,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-AgePb6U8",
+    "label": "Utilidad AgePb6U8",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgePb6U8",
+        "label": "AgePb6U8",
+        "columns": [
+          "Pb6U8"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "AgePb6U8",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-AgePb76",
+    "label": "Utilidad AgePb76",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgePb76",
+        "label": "AgePb76",
+        "columns": [
+          "Pb76rad"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "growthEndAge",
+        "label": "Fin del crecimiento de Pb, t2 (Ma)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 4600,
+        "integer": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "AgePb76",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-AgePb7U5",
+    "label": "Utilidad AgePb7U5",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgePb7U5",
+        "label": "AgePb7U5",
+        "columns": [
+          "Pb7U5"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "AgePb7U5",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-AgePb8Th2",
+    "label": "Utilidad AgePb8Th2",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgePb8Th2",
+        "label": "AgePb8Th2",
+        "columns": [
+          "Pb8Th2"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "AgePb8Th2",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-Concordia",
+    "label": "Utilidad Concordia",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Concordia",
+        "label": "Concordia",
+        "columns": [
+          "Pb7U5",
+          "sX",
+          "Pb6U8",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "Concordia",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 2,
+      "outputSigma": 2,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-ConcordiaTW",
+    "label": "Utilidad ConcordiaTW",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "ConcordiaTW",
+        "label": "ConcordiaTW",
+        "columns": [
+          "U8Pb6",
+          "sX",
+          "Pb76",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "ConcordiaTW",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 2,
+      "outputSigma": 2,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-ConvertConc",
+    "label": "Utilidad ConvertConc",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "ConvertConc",
+        "label": "ConvertConc",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "ConvertConc",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-DisEq68age",
+    "label": "Utilidad DisEq68age",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "DisEq68age",
+        "label": "DisEq68age",
+        "columns": [
+          "Pb206U238",
+          "init234238ar",
+          "init230238ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "DisEq68age",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-DisEq68ratio",
+    "label": "Utilidad DisEq68ratio",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "DisEq68ratio",
+        "label": "DisEq68ratio",
+        "columns": [
+          "AgeMa",
+          "init234238ar",
+          "init230238ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "DisEq68ratio",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-DisEq75age",
+    "label": "Utilidad DisEq75age",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "DisEq75age",
+        "label": "DisEq75age",
+        "columns": [
+          "Pb207U235",
+          "init231235ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "DisEq75age",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-DisEq75ratio",
+    "label": "Utilidad DisEq75ratio",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "DisEq75ratio",
+        "label": "DisEq75ratio",
+        "columns": [
+          "AgeMa",
+          "init231235ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "DisEq75ratio",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-DisEq76ratio",
+    "label": "Utilidad DisEq76ratio",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "DisEq76ratio",
+        "label": "DisEq76ratio",
+        "columns": [
+          "AgeMa",
+          "init234238ar",
+          "init230238ar",
+          "init231235ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "DisEq76ratio",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-DisEqPbPbAge",
+    "label": "Utilidad DisEqPbPbAge",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "DisEqPbPbAge",
+        "label": "DisEqPbPbAge",
+        "columns": [
+          "R76",
+          "init234238ar",
+          "init230238ar",
+          "init231235ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "DisEqPbPbAge",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-La232",
+    "label": "Utilidad La232",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "La232",
+        "label": "La232",
+        "columns": [
+          "unused"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "La232",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-La235",
+    "label": "Utilidad La235",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "La235",
+        "label": "La235",
+        "columns": [
+          "unused"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "La235",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-La238",
+    "label": "Utilidad La238",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "La238",
+        "label": "La238",
+        "columns": [
+          "unused"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "La238",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-Pb76",
+    "label": "Utilidad Pb76",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Pb76",
+        "label": "Pb76",
+        "columns": [
+          "AgeMa"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "Pb76",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-SingleStagePbMu",
+    "label": "Utilidad SingleStagePbMu",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "SingleStagePbMu",
+        "label": "SingleStagePbMu",
+        "columns": [
+          "Pb206Pb204",
+          "Pb207Pb204"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "pbInitial206204",
+        "label": "Pb inicial 206/204",
+        "type": "number",
+        "default": 11.152,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial207204",
+        "label": "Pb inicial 207/204",
+        "type": "number",
+        "default": 12.998,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial208204",
+        "label": "Pb inicial 208/204",
+        "type": "number",
+        "default": 31.23,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbMu",
+        "label": "Mu: 238U/204Pb",
+        "type": "number",
+        "default": 9.74,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbThU",
+        "label": "232Th/238U de la fuente",
+        "type": "number",
+        "default": 3.78,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbStartAge",
+        "label": "Edad inicial del crecimiento (Ma)",
+        "type": "number",
+        "default": 3700,
+        "min": 1e-06,
+        "max": 10000
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "SingleStagePbMu",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-SingleStagePbR",
+    "label": "Utilidad SingleStagePbR",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "SingleStagePbR",
+        "label": "SingleStagePbR",
+        "columns": [
+          "AgeMa",
+          "WhichRatio"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "pbInitial206204",
+        "label": "Pb inicial 206/204",
+        "type": "number",
+        "default": 11.152,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial207204",
+        "label": "Pb inicial 207/204",
+        "type": "number",
+        "default": 12.998,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial208204",
+        "label": "Pb inicial 208/204",
+        "type": "number",
+        "default": 31.23,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbMu",
+        "label": "Mu: 238U/204Pb",
+        "type": "number",
+        "default": 9.74,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbThU",
+        "label": "232Th/238U de la fuente",
+        "type": "number",
+        "default": 3.78,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbStartAge",
+        "label": "Edad inicial del crecimiento (Ma)",
+        "type": "number",
+        "default": 3700,
+        "min": 1e-06,
+        "max": 10000
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "SingleStagePbR",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-SingleStagePbT",
+    "label": "Utilidad SingleStagePbT",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "SingleStagePbT",
+        "label": "SingleStagePbT",
+        "columns": [
+          "Pb206Pb204",
+          "Pb207Pb204"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "pbInitial206204",
+        "label": "Pb inicial 206/204",
+        "type": "number",
+        "default": 11.152,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial207204",
+        "label": "Pb inicial 207/204",
+        "type": "number",
+        "default": 12.998,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial208204",
+        "label": "Pb inicial 208/204",
+        "type": "number",
+        "default": 31.23,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbMu",
+        "label": "Mu: 238U/204Pb",
+        "type": "number",
+        "default": 9.74,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbThU",
+        "label": "232Th/238U de la fuente",
+        "type": "number",
+        "default": 3.78,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbStartAge",
+        "label": "Edad inicial del crecimiento (Ma)",
+        "type": "number",
+        "default": 3700,
+        "min": 1e-06,
+        "max": 10000
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "SingleStagePbT",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-U238U235",
+    "label": "Utilidad U238U235",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "U238U235",
+        "label": "U238U235",
+        "columns": [
+          "unused"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "U238U235",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-AlphaMS",
+    "label": "Utilidad AlphaMS",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AlphaMS",
+        "label": "AlphaMS",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "Z",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "AlphaMS",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": true,
+      "percentOutput": true
+    }
+  },
+  {
+    "id": "utility-CorrThU",
+    "label": "Utilidad CorrThU",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "CorrThU",
+        "label": "CorrThU",
+        "columns": [
+          "d232238",
+          "sd232238",
+          "d230238",
+          "sd230238",
+          "d234238",
+          "sd234238",
+          "drhoXY",
+          "drhoXZ",
+          "drhoYZ",
+          "s232238",
+          "ss232238",
+          "s230238",
+          "ss230238",
+          "s234238",
+          "ss234238",
+          "srhoXY",
+          "srhoXZ",
+          "srhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5,
+          10,
+          12,
+          14
+        ],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "CorrThU",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-InitU234U238",
+    "label": "Utilidad InitU234U238",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "InitU234U238",
+        "label": "InitU234U238",
+        "columns": [
+          "AgeKyr",
+          "U234U238ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "InitU234U238",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-Th230238ar",
+    "label": "Utilidad Th230238ar",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Th230238ar",
+        "label": "Th230238ar",
+        "columns": [
+          "AgeKyr",
+          "InitialU234U238ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "Th230238ar",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-Th230Age",
+    "label": "Utilidad Th230Age",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Th230Age",
+        "label": "Th230Age",
+        "columns": [
+          "Th230U238ar",
+          "U234U238ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "Th230Age",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-Th230AgeAndInitial",
+    "label": "Utilidad Th230AgeAndInitial",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Th230AgeAndInitial",
+        "label": "Th230AgeAndInitial",
+        "columns": [
+          "Th230U238",
+          "sTh230U238",
+          "U234U238",
+          "sU234U238",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "Th230AgeAndInitial",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 2,
+      "outputSigma": 2,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-U234age",
+    "label": "Utilidad U234age",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "U234age",
+        "label": "U234age",
+        "columns": [
+          "U234U238ar",
+          "InitialAR"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "U234age",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-U234U238ar",
+    "label": "Utilidad U234U238ar",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "U234U238ar",
+        "label": "U234U238ar",
+        "columns": [
+          "AgeKyr",
+          "InitialU234U238ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "U234U238ar",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-Lambda",
+    "label": "Utilidad Lambda",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Lambda",
+        "label": "Lambda",
+        "columns": [
+          "NuclideMass"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "Lambda",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-HalfLife",
+    "label": "Utilidad HalfLife",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "HalfLife",
+        "label": "HalfLife",
+        "columns": [
+          "NuclideMass"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inMyr",
+        "label": "Semivida en Ma",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "HalfLife",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-ModelAge",
+    "label": "Utilidad ModelAge",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "ModelAge",
+        "label": "ModelAge",
+        "columns": [
+          "RockParent",
+          "RockRad",
+          "Mtype",
+          "SourceParent",
+          "SourceRad"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      },
+      {
+        "id": "stored-source",
+        "label": "Fuente y lambda guardadas en el original",
+        "columns": [
+          "RockParent",
+          "RockRad"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 2,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "depleted",
+        "label": "Manto empobrecido Sm-Nd (DePaolo)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "decayLambda",
+        "label": "Lambda alternativa (año⁻¹; 0 usa perfil)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1,
+        "integer": false
+      },
+      {
+        "id": "modelSystem",
+        "label": "Mtype: 1 Rb-Sr, 2 Sm-Nd, 3 Re-Os, 4 Lu-Hf",
+        "type": "number",
+        "default": 2,
+        "min": 1,
+        "max": 4,
+        "integer": true
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "ModelAge",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-Biweight",
+    "label": "Utilidad Biweight",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Biweight",
+        "label": "Biweight",
+        "columns": [
+          "Value"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 2,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "tuning",
+        "label": "Constante de Tukey (6 o 9)",
+        "type": "number",
+        "default": 9,
+        "min": 6,
+        "max": 9,
+        "integer": true
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "Biweight",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-ChiSquare",
+    "label": "Utilidad ChiSquare",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "ChiSquare",
+        "label": "ChiSquare",
+        "columns": [
+          "MSWD",
+          "DegFree"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "ChiSquare",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-GaussCorr",
+    "label": "Utilidad GaussCorr",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "GaussCorr",
+        "label": "GaussCorr",
+        "columns": [
+          "X",
+          "SigmaX",
+          "Y",
+          "SigmaY",
+          "RhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "GaussCorr",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-Gaussian",
+    "label": "Utilidad Gaussian",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Gaussian",
+        "label": "Gaussian",
+        "columns": [
+          "Mean",
+          "Sigma"
+        ],
+        "errors": [
+          1
+        ],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "Gaussian",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-MAD",
+    "label": "Utilidad MAD",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "MAD",
+        "label": "MAD",
+        "columns": [
+          "Value"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "MAD",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-StudentsT",
+    "label": "Utilidad StudentsT",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "StudentsT",
+        "label": "StudentsT",
+        "columns": [
+          "DegFree"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "confidence",
+        "label": "Confianza (%)",
+        "type": "number",
+        "default": 95,
+        "min": 50,
+        "max": 99.99,
+        "integer": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "StudentsT",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-WtdAv",
+    "label": "Utilidad WtdAv",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "WtdAv",
+        "label": "WtdAv",
+        "columns": [
+          "Value",
+          "sigma"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "reject",
+        "label": "Permitir exclusión estadística",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "externalScatter",
+        "label": "Dispersión externa constante",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "weightedMethod",
+        "label": "Estimador de dispersión externa",
+        "type": "choice",
+        "default": "classic",
+        "choices": [
+          "classic",
+          "lognormal"
+        ]
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "WtdAv",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 2,
+      "outputSigma": 2,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-xyWtdAv",
+    "label": "Utilidad xyWtdAv",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "xyWtdAv",
+        "label": "xyWtdAv",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "xyWtdAv",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 2,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-YorkSlope",
+    "label": "Utilidad YorkSlope",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "YorkSlope",
+        "label": "YorkSlope",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "YorkSlope",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-YorkSloperErr95",
+    "label": "Utilidad YorkSloperErr95",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "YorkSloperErr95",
+        "label": "YorkSloperErr95",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "YorkSloperErr95",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-YorkInter",
+    "label": "Utilidad YorkInter",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "YorkInter",
+        "label": "YorkInter",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "YorkInter",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-YorkInterErr95",
+    "label": "Utilidad YorkInterErr95",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "YorkInterErr95",
+        "label": "YorkInterErr95",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "YorkInterErr95",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-YorkMSWD",
+    "label": "Utilidad YorkMSWD",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "YorkMSWD",
+        "label": "YorkMSWD",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "YorkMSWD",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-YorkProb",
+    "label": "Utilidad YorkProb",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "YorkProb",
+        "label": "YorkProb",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "YorkProb",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-Drnd",
+    "label": "Utilidad Drnd",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Drnd",
+        "label": "Drnd",
+        "columns": [
+          "Number",
+          "SigFigs"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "Drnd",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-Ernd",
+    "label": "Utilidad Ernd",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Ernd",
+        "label": "Ernd",
+        "columns": [
+          "Value",
+          "PlusOrMinus"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "Ernd",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "iso-u238",
+    "label": "Isócrona 238U-Pb normalizada a 204Pb",
+    "worker": "legacy-iso238",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-rho",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "U238Pb204",
+          "sX",
+          "Pb206Pb204",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa del manual: Pb204/Pb206 · U238/Pb206",
+        "columns": [
+          "Pb204Pb206",
+          "sX",
+          "U238Pb206",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar incertidumbre de lambda",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
+  },
+  {
+    "id": "iso-u235",
+    "label": "Isócrona 235U-Pb normalizada a 204Pb",
+    "worker": "legacy-iso235",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-rho",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "U235Pb204",
+          "sX",
+          "Pb207Pb204",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa del manual: Pb204/Pb207 · U235/Pb207",
+        "columns": [
+          "Pb204Pb207",
+          "sX",
+          "U235Pb207",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar incertidumbre de lambda",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
+  },
+  {
+    "id": "pb208-pb206",
+    "label": "Regresión 208Pb-206Pb",
+    "worker": "legacy-pb208206",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-rho",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "Pb206Pb204",
+          "sX",
+          "Pb208Pb204",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      },
+      {
+        "id": "inverse",
+        "label": "Inversa: 208Pb/206Pb, error, 204Pb/206Pb, error, rho",
+        "columns": [
+          "Pb208Pb206",
+          "sX",
+          "Pb204Pb206",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 2
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      },
+      {
+        "id": "pbInitial206204",
+        "label": "Pb inicial 206/204",
+        "type": "number",
+        "default": 11.152,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial207204",
+        "label": "Pb inicial 207/204",
+        "type": "number",
+        "default": 12.998,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial208204",
+        "label": "Pb inicial 208/204",
+        "type": "number",
+        "default": 31.23,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbMu",
+        "label": "Mu: 238U/204Pb",
+        "type": "number",
+        "default": 9.74,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbThU",
+        "label": "232Th/238U de la fuente",
+        "type": "number",
+        "default": 3.78,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbStartAge",
+        "label": "Edad inicial del crecimiento (Ma)",
+        "type": "number",
+        "default": 3700,
+        "min": 1e-06,
+        "max": 10000
+      },
+      {
+        "id": "pbGrowth",
+        "label": "Superponer curva de crecimiento Pb común",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
+  },
+  {
+    "id": "plane-concordia",
+    "label": "Concordia planar 3D e interceptos",
+    "worker": "legacy-planeConcordia",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-Z-sZ-rhos",
+        "label": "X-sX-Y-sY-Z-sZ-rhos",
+        "columns": [
+          "U238Pb206",
+          "sX",
+          "Pb207Pb206",
+          "sY",
+          "Pb204Pb206",
+          "sZ",
+          "rhoXY",
+          "rhoXZ",
+          "rhoYZ"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [
+          6,
+          7,
+          8
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 4,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "U-Pb",
+    "description": "Ajuste con incertidumbres y correlaciones."
+  },
+  {
+    "id": "plateauchron",
+    "label": "Ar-Ar PlateauChron (meseta-isócrona)",
+    "worker": "legacy-plateauchron",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "gas-normal",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "Gas39Ar",
+          "Ar39Ar36",
+          "sX",
+          "Ar40Ar36",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          2,
+          4
+        ],
+        "correlations": [
+          5
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "J",
+        "label": "Factor J",
+        "type": "number",
+        "default": 0.001,
+        "min": 1e-12,
+        "max": 100,
+        "integer": false
+      },
+      {
+        "id": "sigmaJ",
+        "label": "Error J absoluto (1σ)",
+        "type": "number",
+        "default": 0,
+        "min": 0,
+        "max": 1,
+        "integer": false
+      },
+      {
+        "id": "minGas",
+        "label": "Fracción mínima de 39Ar",
+        "type": "number",
+        "default": 0.6,
+        "min": 0.3,
+        "max": 0.99,
+        "integer": false
+      },
+      {
+        "id": "minProbability",
+        "label": "Probabilidad mínima",
+        "type": "number",
+        "default": 0.05,
+        "min": 0.001,
+        "max": 0.5,
+        "integer": false
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Ar-Ar",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "growth-pb",
+    "label": "Curvas de crecimiento Pb común de una etapa",
+    "worker": "legacy-growth",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "edades",
+        "label": "Edades de los puntos (Ma)",
+        "columns": [
+          "AgeMa"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "pbInitial206204",
+        "label": "Pb inicial 206/204",
+        "type": "number",
+        "default": 11.152,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial207204",
+        "label": "Pb inicial 207/204",
+        "type": "number",
+        "default": 12.998,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbInitial208204",
+        "label": "Pb inicial 208/204",
+        "type": "number",
+        "default": 31.23,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbMu",
+        "label": "Mu: 238U/204Pb",
+        "type": "number",
+        "default": 9.74,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbThU",
+        "label": "232Th/238U de la fuente",
+        "type": "number",
+        "default": 3.78,
+        "min": 0,
+        "max": 100000
+      },
+      {
+        "id": "pbStartAge",
+        "label": "Edad inicial del crecimiento (Ma)",
+        "type": "number",
+        "default": 3700,
+        "min": 1e-06,
+        "max": 10000
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Isócronas",
+    "description": "Ajuste con incertidumbres y correlaciones."
+  },
+  {
+    "id": "mc-regression",
+    "label": "Regresión XY con errores Monte Carlo",
+    "worker": "legacy-mcRegression",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-rho",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "trials",
+        "label": "Ensayos Monte Carlo",
+        "type": "number",
+        "default": 1000,
+        "min": 100,
+        "max": 20000,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Simular incertidumbre de las constantes",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "mc-concordia",
+    "label": "Interceptos Concordia con errores Monte Carlo",
+    "worker": "legacy-mcConcordia",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-rho",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "trials",
+        "label": "Ensayos Monte Carlo",
+        "type": "number",
+        "default": 1000,
+        "min": 100,
+        "max": 20000,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Simular incertidumbre de las constantes",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "U-Pb",
+    "description": "Ajuste con incertidumbres y correlaciones."
+  },
+  {
+    "id": "algebraic-curve",
+    "label": "Curva algebraica y paramétrica sobre datos",
+    "worker": "legacy-curve",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "xy",
+        "label": "Puntos X,Y",
+        "columns": [
+          "X",
+          "Y"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "expressionX",
+        "label": "X(t)",
+        "type": "expression",
+        "default": "t"
+      },
+      {
+        "id": "expressionY",
+        "label": "Y(t)",
+        "type": "expression",
+        "default": "exp(t)"
+      },
+      {
+        "id": "minT",
+        "label": "t inicial",
+        "type": "number",
+        "default": 0,
+        "min": -1000000.0,
+        "max": 1000000.0,
+        "integer": false
+      },
+      {
+        "id": "maxT",
+        "label": "t final",
+        "type": "number",
+        "default": 2,
+        "min": -1000000.0,
+        "max": 1000000.0,
+        "integer": false
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  },
+  {
+    "id": "utility-Age4corr",
+    "label": "Utilidad Age4corr",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Age4corr",
+        "label": "Age4corr",
+        "columns": [
+          "TotPb6U8",
+          "TotPb64",
+          "CommonPb64"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "Age4corr",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-AgeEr4Corr",
+    "label": "Utilidad AgeEr4Corr",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgeEr4Corr",
+        "label": "AgeEr4Corr",
+        "columns": [
+          "TotPb6U8",
+          "sTotPb6U8",
+          "TotPb64",
+          "sTotPb64",
+          "CommonPb64",
+          "sCommonPb64"
+        ],
+        "errors": [
+          1,
+          3,
+          5
+        ],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "AgeEr4Corr",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-U234ageAndErr",
+    "label": "Utilidad U234ageAndErr",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "U234ageAndErr",
+        "label": "U234ageAndErr",
+        "columns": [
+          "U234U238",
+          "sU234U238",
+          "InitialAR",
+          "sInitialAR"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "U234ageAndErr",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-La147",
+    "label": "Utilidad La147",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "La147",
+        "label": "La147",
+        "columns": [
+          "Marcador"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "La147",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-La230",
+    "label": "Utilidad La230",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "La230",
+        "label": "La230",
+        "columns": [
+          "Marcador"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "La230",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-La234",
+    "label": "Utilidad La234",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "La234",
+        "label": "La234",
+        "columns": [
+          "Marcador"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "La234",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-La87",
+    "label": "Utilidad La87",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "La87",
+        "label": "La87",
+        "columns": [
+          "Marcador"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "La87",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-U238235",
+    "label": "Utilidad U238235",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "U238235",
+        "label": "U238235",
+        "columns": [
+          "Marcador"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "U238235",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-YorkSlopeErr95",
+    "label": "Utilidad YorkSlopeErr95",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "YorkSloperErr95",
+        "label": "YorkSloperErr95",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "YorkSlopeErr95",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-Th230U238ar",
+    "label": "Utilidad Th230U238ar",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "Th230238ar",
+        "label": "Th230238ar",
+        "columns": [
+          "AgeKyr",
+          "InitialU234U238ar"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "Th230U238ar",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-iMedian",
+    "label": "Utilidad iMedian",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "MAD",
+        "label": "MAD",
+        "columns": [
+          "Value"
+        ],
+        "errors": [],
+        "correlations": [],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "inverse",
+        "label": "Conversión inversa (si corresponde)",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "iMedian",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "utility-AgeSingleDiscordantPt",
+    "label": "Utilidad AgeSingleDiscordantPt",
+    "worker": "legacy-utility",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "AgeSingleDiscordantPt",
+        "label": "AgeSingleDiscordantPt",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rho"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1,
+        "allowZeroErrors": true
+      }
+    ],
+    "minRows": 1,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "seed",
+        "label": "Semilla reproducible",
+        "type": "number",
+        "default": 1729,
+        "min": 1,
+        "max": 2147483647,
+        "integer": true
+      },
+      {
+        "id": "external",
+        "label": "Propagar errores de constantes y calibración",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "lowerAge",
+        "label": "Intercepto inferior anclado (Ma)",
+        "type": "number",
+        "default": 0,
+        "min": -1000,
+        "max": 4600,
+        "integer": false
+      },
+      {
+        "id": "teraWasserburg",
+        "label": "Entrada Tera-Wasserburg",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "inputSigma",
+        "label": "Nivel sigma de entrada",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentInput",
+        "label": "Errores de entrada en porcentaje",
+        "type": "boolean",
+        "default": false
+      },
+      {
+        "id": "outputSigma",
+        "label": "Nivel sigma de salida",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 2,
+        "integer": true
+      },
+      {
+        "id": "percentOutput",
+        "label": "Errores de salida en porcentaje",
+        "type": "boolean",
+        "default": false
+      }
+    ],
+    "reference": "Pub.bas",
+    "utility": "AgeSingleDiscordantPt",
+    "category": "Utilidades de hoja",
+    "description": "Funciones numéricas con argumentos y convenciones explícitos.",
+    "worksheetDefaults": {
+      "inputSigma": 1,
+      "outputSigma": 1,
+      "percentInput": false,
+      "percentOutput": false
+    }
+  },
+  {
+    "id": "regression-residuals",
+    "label": "Residuos de regresión York",
+    "worker": "legacy-residuals",
+    "system": "matrix",
+    "formats": [
+      {
+        "id": "X-sX-Y-sY-rho",
+        "label": "X-sX-Y-sY-rho",
+        "columns": [
+          "X",
+          "sX",
+          "Y",
+          "sY",
+          "rhoXY"
+        ],
+        "errors": [
+          1,
+          3
+        ],
+        "correlations": [
+          4
+        ],
+        "format": 1
+      }
+    ],
+    "minRows": 3,
+    "options": [
+      {
+        "id": "constantProfile",
+        "label": "Perfil de constantes",
+        "type": "choice",
+        "default": "original-3.75",
+        "choices": [
+          "original-3.75",
+          "isoplotr-7.2"
+        ]
+      },
+      {
+        "id": "model",
+        "label": "Modelo de regresión",
+        "type": "number",
+        "default": 1,
+        "min": 1,
+        "max": 3,
+        "integer": true
+      }
+    ],
+    "reference": "Manual Isoplot 3.75",
+    "category": "Estadística y regresión",
+    "description": "Análisis con datos originales, opciones y resultados guardados."
+  }
+]

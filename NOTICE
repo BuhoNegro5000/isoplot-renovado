@@ -1,0 +1,27 @@
+ISOPLOT Renovado
+
+The scientific desktop integration and adaptations of classical Isoplot
+algorithms are distributed under GNU GPL version 3; see LICENSE.
+
+Classical Isoplot 3.75 was developed by Kenneth R. Ludwig at the Berkeley
+Geochronology Center. Adapted numerical methods in engine/legacy.R and
+engine/utilities.R identify their original VBA modules. The original
+complement's README declares GPL version 3. No affiliation or endorsement
+by the original authors is implied.
+
+IsoplotR 7.2: Pieter Vermeesch, GPL-3.
+https://CRAN.R-project.org/package=IsoplotR
+https://github.com/pvermees/IsoplotR
+
+R 4.6.2: R Core Team and individual contributors, GPL-2 or GPL-3.
+MASS 7.3-66: original authors and contributors, GPL-2 or GPL-3.
+Their copyright, licensing and citation files accompany the embedded runtime.
+
+Electron and Chromium include their upstream licenses and notices in the
+Windows distribution. SheetJS CE 0.20.3 is Apache-2.0; React and the other
+frontend dependencies retain their respective upstream licenses.
+
+Pinned binary download hashes and corresponding source URLs are recorded
+in engine/runtime-lock.json. Source archives accompany binary deliverables.
+Application source and reproducible preparation scripts are available in
+the same repository and review branch as this distribution.

@@ -1,0 +1,15 @@
+{
+  "version": "0.4.0",
+  "sha256": "48a02c27e74991f441c953d16b0c98a53ca492d72106107bcefaaf65d15604f4",
+  "files": {
+    "worker.R": "56b14e762bfd856735f142b22f3615faa4826baa57dc97749b7b948ae5b6997c",
+    "legacy.R": "c3ad957b720f3dbeaf0ce4dc26f6debcf362a86fee76d997b25bd651feee6d49",
+    "utilities.R": "ab1192a9b5a11929e8f7e961e554077fe6f596dd0e124cd37e33f012026b1069",
+    "advanced.R": "a0e6dd442aa751231bbb71581d041b784ea2b39f29b1c5b6d934bf109ac69be4",
+    "variants.R": "cf6437488b5cdc28c0c7967fca06fe2f445e47b367bea97111f78d03d566c0b5",
+    "original-constants.json": "75bf5a9aeebe10eecd415a858ff2eb51496de085ffd791b18202ee67e1c40a8e",
+    "catalog.json": "3ebd069c34d3b9034de17634bd1b4adff8e0058ade958c01c85352735117ecd9",
+    "request-validation.cjs": "f1b620c822f445518647570699dd6e56835369bda95cae4763e481a86ddfd025",
+    "version.json": "5ca75dcc622003795b0451c01b67882be79ccab2a90accf240cc0564a4ccd88b"
+  }
+}

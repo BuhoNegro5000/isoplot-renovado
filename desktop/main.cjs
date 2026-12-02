@@ -3,6 +3,7 @@ const fs=require('node:fs/promises');
 const path=require('node:path');
 const {resolveAsset,mime}=require('./paths.cjs');
 const {createStorage}=require('./storage.cjs');
+const engine=require('./engine.cjs');
 protocol.registerSchemesAsPrivileged([{scheme:'isoplot',privileges:{standard:true,secure:true,supportFetchAPI:true,corsEnabled:true}}]);
 const testing=process.env.ISOPLOT_TEST==='1';
 if(testing)app.setPath('userData',process.env.ISOPLOT_TEST_USER_DATA||path.join(app.getPath('temp'),'isoplot-test-'+process.pid));
@@ -20,6 +21,9 @@ app.whenReady().then(async()=>{
   const checkSender=event=>{const url=new URL(event.senderFrame.url);if(url.protocol!=='isoplot:'||url.hostname!=='app')throw Error('Origen de almacenamiento inválido');};
   ipcMain.handle('isoplot:storage:get',event=>{checkSender(event);return storage.get();});
   ipcMain.handle('isoplot:storage:set',(event,data)=>{checkSender(event);return storage.set(data);});
+  const jobs=path.join(app.getPath('userData'),'analyses');await fs.mkdir(jobs,{recursive:true});
+  ipcMain.handle('isoplot:engine:run',(event,request)=>{checkSender(event);return engine.execute(request,{root:path.join(__dirname,'..'),resources:app.isPackaged?process.resourcesPath:undefined,directory:jobs,key:String(event.sender.id)});});
+  ipcMain.handle('isoplot:engine:cancel',event=>{checkSender(event);return engine.cancel(String(event.sender.id));});
   protocol.handle('isoplot',async request=>{
     try{
       const file=resolveAsset(root,request.url);
@@ -39,6 +43,7 @@ app.whenReady().then(async()=>{
   window.setMenuBarVisibility(false);
   window.webContents.setWindowOpenHandler(()=>({action:'deny'}));
   window.webContents.on('will-navigate',(event,url)=>{const target=new URL(url);if(target.protocol!=='isoplot:'||target.hostname!=='app')event.preventDefault();});
+  window.on('close',()=>engine.cancel(String(window.webContents.id)));
   await window.loadURL('isoplot://app/');
 });
 app.on('window-all-closed',()=>app.quit());

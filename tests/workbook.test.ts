@@ -1,6 +1,6 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
-import {readWorkbook,exportWorkbook} from '../lib/io/workbook.ts'
+import {readWorkbook,exportWorkbook,exportAnalysisWorkbook,uncachedInRange} from '../lib/io/workbook.ts'
 import {normalizeRows} from '../lib/io/tabular.ts'
 import * as XLSX from 'xlsx'
 test('Excel XLSX roundtrip retains IEEE doubles, rho and excluded observations',()=>{
@@ -22,3 +22,5 @@ test('Formula cells without saved result are identified',()=>{
   const r=readWorkbook(XLSX.write(w,{type:'array',bookType:'xlsx'}) as ArrayBuffer)[0]
   assert.deepEqual(r.formulaCells,['A2']);assert.deepEqual(r.uncachedFormulaCells,['A2'])
 })
+test('Laboratory XLSX exposes numerical output, decisions and full provenance',()=>{const value=1.2345678901234567;const sheets=readWorkbook(exportAnalysisWorkbook('Lab',['X','sX'],[[value,.1]],{result:{ageMa:value},input:{exclusions:[{row:2,reason:'Control'}]},settings:{lambda:{U238:[.000155125,0]}},implementation:{version:'0.4.0'}}));assert.equal(sheets.find(s=>s.name==='Entrada')!.rows[1][0],value);assert.equal(sheets.find(s=>s.name==='Valores numéricos')!.rows[1][1],value);assert.equal(sheets.find(s=>s.name==='Decisiones')!.rows[1][1],'Control')})
+test('Only selected formula cells block an import',()=>{const sheet={name:'Multi-table',rows:[],formulaCells:['A2','F200'],uncachedFormulaCells:['A2','F200']};assert.deepEqual(uncachedInRange(sheet,1,10,[0,1]),['A2']);assert.deepEqual(uncachedInRange(sheet,3,10,[0,1]),[])})

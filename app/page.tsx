@@ -8,8 +8,13 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/com
 import { Input } from '@/components/ui/input'
 import { Plus, BarChart3, Trash2, Edit2 } from 'lucide-react'
 import Link from 'next/link'
+import {useRouter} from 'next/navigation'
+import EngineStatus from '@/components/EngineStatus'
+import OfflineSetup from '@/components/OfflineSetup'
 
 export default function DashboardPage() {
+  const router=useRouter()
+  const [exampleBusy,setExampleBusy]=useState(false)
   const [isClient, setIsClient] = useState(false)
   const [projectName, setProjectName] = useState('')
   const projects = useAppStore((state) => state.projects)
@@ -37,6 +42,8 @@ export default function DashboardPage() {
     }
   }
 
+  async function openExample(){setExampleBusy(true);try{const examples=await(await fetch('/engine/examples.json')).json();const now=new Date(),id=crypto.randomUUID();const demo:Project={id,name:'Proyecto de referencia',description:'Ejemplos sintéticos y de referencia para revisar los flujos científicos.',datasets:[],created_at:now,updated_at:now,laboratoryTables:['weighted-mean','concordia-age','iso-rb-sr','plateau-classic'].map(method=>({id:crypto.randomUUID(),name:({'weighted-mean':'Media ponderada · ejemplo','concordia-age':'U-Pb · ejemplo','iso-rb-sr':'Rb-Sr · ejemplo','plateau-classic':'Meseta Ar-Ar · ejemplo'} as Record<string,string>)[method],request:examples[method]}))};addProject(demo);router.push('/project?id='+id+'&view=laboratory')}finally{setExampleBusy(false)}}
+
   const handleSelectProject = (project: Project) => {
     setCurrentProject(project)
   }
@@ -48,7 +55,7 @@ export default function DashboardPage() {
   return (
     <main className="min-h-screen bg-gradient-to-br from-background to-secondary/20">
       {/* Header */}
-      <div className="border-b border-border bg-card shadow-sm">
+      <div className="border-b border-border bg-card shadow-sm dashboard-header">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-3">
@@ -56,7 +63,7 @@ export default function DashboardPage() {
                 <BarChart3 className="h-6 w-6 text-primary-foreground" />
               </div>
               <div>
-                <h1 className="text-3xl font-bold text-foreground">Isoplot Modernizado</h1>
+                <span className="eyebrow">GEOCRONOLOGÍA / ESPACIO CIENTÍFICO</span><h1 className="text-3xl font-bold text-foreground">Isoplot Modernizado</h1>
                 <p className="text-sm text-muted-foreground">Análisis de isótopos radiogénicos</p>
               </div>
             </div>
@@ -64,8 +71,9 @@ export default function DashboardPage() {
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <ProjectFiles />
+      <div className="dashboard-content">
+        <section className="dashboard-intro"><div><span className="eyebrow">TU LABORATORIO, EN CUALQUIER PANTALLA</span><h2>Análisis isotópico.<br/>Datos bajo control.</h2><p>Prepara tus tablas, explora los ajustes y conserva cada resultado con sus datos, convenciones y constantes. Todo en un mismo proyecto.</p><div className="mt-5"><EngineStatus/></div></div><div className="dashboard-guide"><h3>Explora un proyecto de referencia</h3><p>Revisa medias ponderadas, concordia, isócronas y mesetas con ejemplos listos para calcular.</p><Button disabled={exampleBusy} onClick={()=>void openExample()}>{exampleBusy?'Preparando…':'Abrir proyecto de ejemplo'}</Button></div></section>
+        <ProjectFiles /><OfflineSetup/>
         <p className="text-sm text-muted-foreground my-4">Edición de desarrollo · Recursos y cálculos locales · Guardar proyecto crea una copia portable verificable.</p>
         {/* Create Project Section */}
         <Card className="mb-8 border border-border">
@@ -74,7 +82,7 @@ export default function DashboardPage() {
             <CardDescription>Inicia un nuevo análisis de geocronología</CardDescription>
           </CardHeader>
           <CardContent>
-            <form onSubmit={handleCreateProject} className="flex gap-2">
+            <form onSubmit={handleCreateProject} className="flex flex-col sm:flex-row gap-2">
               <Input
                 placeholder="Nombre del proyecto..."
                 value={projectName}

@@ -1,4 +1,4 @@
-name: Validate scientific desktop foundation
+name: Validate scientific desktop and responsive web
 on:
   push:
     branches: [master, 'codex/**']
@@ -13,9 +13,35 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - run: npm run prepare:engine
+      - run: npm run prepare:web
       - run: npm test
+      - run: npm run test:engine
+      - run: node scripts/test-engine-golden.cjs
+      - run: npm run test:variants
       - run: npm run build
       - run: npm run test:desktop
+      - name: Start compiled web preview
+        run: |
+          $preview = Start-Process -FilePath node -ArgumentList 'scripts/serve-web.cjs' -WindowStyle Hidden -PassThru
+          "ISOPLOT_WEB_SERVER_PID=$($preview.Id)" | Out-File -FilePath $env:GITHUB_ENV -Append
+          for ($attempt=0; $attempt -lt 20; $attempt++) {
+            try { Invoke-WebRequest -Uri 'http://127.0.0.1:4175/' -UseBasicParsing | Out-Null; break }
+            catch { Start-Sleep -Seconds 1 }
+          }
+      - run: npm run test:web
+        env:
+          ISOPLOT_WEB_URL: http://127.0.0.1:4175
+      - run: npm run test:formats
+        env:
+          ISOPLOT_WEB_URL: http://127.0.0.1:4175
+      - run: npm run test:equivalence
+        env:
+          ISOPLOT_WEB_URL: http://127.0.0.1:4175
+      - run: npm run test:offline
+      - name: Stop owned preview
+        if: always() && env.ISOPLOT_WEB_SERVER_PID != ''
+        run: Stop-Process -Id ([int]$env:ISOPLOT_WEB_SERVER_PID) -ErrorAction SilentlyContinue
       - uses: actions/upload-artifact@v4
         if: always()
         with:

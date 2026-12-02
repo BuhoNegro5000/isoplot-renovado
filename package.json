@@ -1,21 +1,31 @@
 {
   "name": "isoplot-renovado",
-  "version": "0.2.0",
+  "version": "0.4.0",
   "private": true,
   "scripts": {
     "dev": "next dev --turbo",
-    "build": "next build",
+    "build": "node scripts/prepare-web.cjs && next build && node scripts/offline-manifest.cjs",
     "start": "electron .",
     "lint": "tsc --noEmit",
     "test": "node --experimental-strip-types --test tests/*.test.ts",
     "typecheck": "tsc --noEmit",
     "desktop": "electron .",
     "desktop:build": "npm run build && electron-builder --win portable --x64",
-    "test:desktop": "node scripts/desktop-smoke.cjs"
+    "test:desktop": "node scripts/desktop-smoke.cjs",
+    "prepare:engine": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/prepare-engine.ps1",
+    "test:engine": "node scripts/test-engine.cjs",
+    "test:engine:golden": "node scripts/test-engine-golden.cjs",
+    "prepare:web": "node scripts/prepare-web.cjs",
+    "test:variants": "node scripts/test-variants.cjs",
+    "test:web": "node scripts/test-web.cjs",
+    "test:formats": "node scripts/test-formats.cjs",
+    "test:equivalence": "node scripts/test-web-equivalence.cjs",
+    "preview": "node scripts/serve-web.cjs",
+    "test:offline": "node scripts/test-web-offline.cjs"
   },
-  "dependencies": {},
   "devDependencies": {
     "@hookform/resolvers": "^7.0.10",
+    "@playwright/test": "^1.65.1",
     "@radix-ui/react-accordion": "1.2.2",
     "@radix-ui/react-alert-dialog": "1.1.4",
     "@radix-ui/react-aspect-ratio": "1.1.1",
@@ -43,16 +53,23 @@
     "@radix-ui/react-toggle": "1.1.1",
     "@radix-ui/react-toggle-group": "1.1.1",
     "@radix-ui/react-tooltip": "1.1.6",
+    "@tailwindcss/postcss": "^4.1.13",
+    "@types/node": "^22",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
     "autoprefixer": "^10.4.20",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "1.1.1",
     "date-fns": "4.1.0",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
     "embla-carousel-react": "8.5.1",
     "input-otp": "1.4.1",
     "lucide-react": "^0.544.0",
     "next": "^16.4.6",
     "next-themes": "^0.4.6",
+    "postcss": "^8.5.34",
     "react": "19.2.3",
     "react-day-picker": "^9.0.0",
     "react-dom": "19.2.3",
@@ -62,21 +79,14 @@
     "sonner": "^1.7.1",
     "swr": "^2.2.5",
     "tailwind-merge": "^2.5.5",
+    "tailwindcss": "^3.4.17",
     "tailwindcss-animate": "^1.0.7",
+    "typescript": "5.7.3",
     "vaul": "^1.1.2",
+    "webr": "0.6.1",
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
     "zod": "^4.6.7",
-    "zustand": "^4.4.1",
-    "@playwright/test": "^1.65.1",
-    "@tailwindcss/postcss": "^4.1.13",
-    "@types/node": "^22",
-    "@types/react": "19.2.7",
-    "@types/react-dom": "19.2.3",
-    "electron": "^45.5.0",
-    "electron-builder": "^26.18.0",
-    "postcss": "^8.5.34",
-    "tailwindcss": "^3.4.17",
-    "typescript": "5.7.3"
+    "zustand": "^4.4.1"
   },
   "pnpm": {
     "overrides": {
@@ -84,7 +94,7 @@
       "@types/react-dom": "19.2.3"
     }
   },
-  "description": "AplicaciÃƒÂ³n independiente de anÃƒÂ¡lisis isotÃƒÂ³pico con trazabilidad",
+  "description": "Aplicación independiente de análisis isotópico con trazabilidad",
   "main": "desktop/main.cjs",
   "engines": {
     "node": ">=22.12"
@@ -96,7 +106,13 @@
     "files": [
       "out/**/*",
       "desktop/**/*",
-      "package.json"
+      "package.json",
+      "LICENSE",
+      "NOTICE",
+      "engine/*.json",
+      "engine/*.cjs",
+      "!out/webr/**/*",
+      "!out/engine/*-package.json"
     ],
     "directories": {
       "output": "dist"
@@ -108,11 +124,28 @@
       "signAndEditExecutable": false
     },
     "portable": {
+      "useZip": true,
       "artifactName": "ISOPLOT-${version}-Windows-x64.exe"
     },
-    "npmRebuild": false
+    "npmRebuild": false,
+    "extraResources": [
+      {
+        "from": "runtime/R",
+        "to": "R",
+        "filter": [
+          "**/*"
+        ]
+      },
+      {
+        "from": "engine",
+        "to": "engine",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ]
   },
   "author": "ISOPLOT Renovado contributors",
-  "license": "UNLICENSED",
+  "license": "GPL-3.0-only",
   "type": "module"
 }

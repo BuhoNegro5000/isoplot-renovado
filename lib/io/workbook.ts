@@ -9,6 +9,23 @@ export function readWorkbook(bytes:ArrayBuffer):SheetData[] {
     return {name,rows:XLSX.utils.sheet_to_json<unknown[]>(sheet,{header:1,raw:true,defval:null,blankrows:true}),formulaCells,uncachedFormulaCells}
   })
 }
+export function uncachedInRange(sheet:SheetData,first:number,last:number,columns:number[]):string[]{return sheet.uncachedFormulaCells.filter(address=>{const c=XLSX.utils.decode_cell(address);return c.r>=first-1&&c.r<last&&columns.includes(c.c)})}
+export function exportAnalysisWorkbook(name:string,columns:string[],data:number[][],run:unknown):ArrayBuffer {
+  const wb=XLSX.utils.book_new()
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet([columns,...data]),'Entrada')
+  const text=JSON.stringify(run),parts=Array.from({length:Math.ceil(text.length/30000)},(_,i)=>[i+1,text.slice(i*30000,(i+1)*30000)])
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet([['Parte JSON','Análisis y trazabilidad'],...parts]),'Resultado')
+  const record=run as {result?:unknown;input?:{exclusions?:{row:number;reason:string}[]};implementation?:unknown;settings?:unknown}
+  const numeric:(string|number|boolean|null)[][]=[['Parámetro','Valor']]
+  function flatten(value:unknown,key:string){if(value===null||typeof value==='string'||typeof value==='number'||typeof value==='boolean'){numeric.push([key,value]);return}if(value&&typeof value==='object')for(const [k,v]of Object.entries(value)){if(k==='plotpar')continue;flatten(v,key?key+'.'+k:k)}}
+  flatten(record.result,'')
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet(numeric),'Valores numéricos')
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet([['Fila original','Motivo de exclusión'],...(record.input?.exclusions??[]).map(e=>[e.row,e.reason])]),'Decisiones')
+  const metadata:(string|number|boolean|null)[][]=[];const resultRows=numeric.slice();numeric.length=0;flatten(record.settings,'Constantes');flatten(record.implementation,'Implementación');metadata.push(...numeric);numeric.length=0;numeric.push(...resultRows)
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet([['Campo','Valor'],...metadata]),'Constantes y motor')
+  wb.Props={Title:name,Subject:'ISOPLOT: entrada explícita y resultado trazable'}
+  return XLSX.write(wb,{type:'array',bookType:'xlsx',compression:true}) as ArrayBuffer
+}
 export function exportWorkbook(dataset:{name:string;system_type:string;data_points:{id:string;value_x:number;value_y:number;uncertainty_x:number;uncertainty_y:number;correlation?:number;sourceRow?:number;excluded?:boolean;exclusionReason?:string}[];metadata?:unknown},runs:unknown[]=[]):ArrayBuffer {
   const wb=XLSX.utils.book_new()
   const table=[['id','X','Y','sigma_X','sigma_Y','rho','source_row','excluded','exclusion_reason'],...dataset.data_points.map(p=>[p.id,p.value_x,p.value_y,p.uncertainty_x,p.uncertainty_y,p.correlation??0,p.sourceRow??null,p.excluded??false,p.exclusionReason??''])]

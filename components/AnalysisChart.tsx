@@ -1,0 +1,5 @@
+'use client'
+import {useRef} from 'react'
+import {Button} from '@/components/ui/button'
+import {Expand} from 'lucide-react'
+export default function AnalysisChart({svg}:{svg:string}){const dialog=useRef<HTMLDialogElement>(null),src='data:image/svg+xml;base64,'+btoa(unescape(encodeURIComponent(svg)));return <div><div className="flex justify-between items-center mb-2"><h3 className="font-semibold text-sm">Gráfico del análisis</h3><Button variant="outline" size="sm" onClick={()=>dialog.current?.showModal()}><Expand size={14} className="mr-2"/>Ampliar gráfico</Button></div><img className="analysis-chart" alt="Gráfico del análisis científico" src={src}/><dialog ref={dialog} className="chart-modal" aria-label="Gráfico ampliado"><form method="dialog" className="flex justify-between items-center gap-4 mb-3"><p className="text-sm">Desplázate para explorar el gráfico a tamaño completo.</p><Button variant="outline">Cerrar</Button></form><div className="overflow-auto h-[75vh]"><img className="min-w-[900px] w-full" alt="Gráfico científico a tamaño completo" src={src}/></div></dialog></div>}
